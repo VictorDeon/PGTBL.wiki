@@ -1,0 +1,3 @@
+# TBL - Team Based Learning
+
+O  TBL  é  uma  estrégia  pedagógica  embasada em  princípios  centrais  da  aprendizagem  de  adultos, com valorização da responsabilidade individual dos estudantes perante as suas equipes de trabalho e também com um componente motivacional para o estudo que  é  a  aplicação  dos  conhecimentos  adquiridos  na solução de questões relevantes no contexto da prática profissional.
