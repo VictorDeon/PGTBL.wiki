@@ -22,33 +22,41 @@
 #### Entidades e Atributos
 ***
 
-* USER:
+**USER**:
 
-  - name: str - obrigatorio - Nome do usuário
-  - identify: int - obrigatorio - Matricula do aluno ou identificador do professor
-  - last_login: date - automatico - Ultimo momento que o usuário logou
-  - created_at: date - automatico - Data de criação da conta
-  - universidade: str - obrigatorio - Universidade que o usuário faz parte
-  - contact: CONTACT - obrigatorio - Contato do usuario
-  - photo: image - opcional - Imagem do usuario
+|Atributo|Tipo|Caracteristica|Descrição|
+|--------|----|--------------|---------|
+|name|string|obrigatorio|Nome do usuário|
+|identify|integer|obrigatorio|Matricula do aluno ou identificador do professor|
+|last_login|date|automatico|Ultimo momento que o usuário logou|
+|created_at|date|automatico|Data de criação da conta|
+|university|string|obrigatorio|Universidade do usuário|
+|contact|[CONTACT](#contact)|obrigatorio|Contato do usuario|
+|photo|image|opcional|Imagem do usuario|
 
-* CONTACT:
+<a name="contact">**CONTACT**</a>:
 
-  - email: string - obrigatorio - Email do usuário
-  - phone: PHONE - opcional - Telefone do usuário
-  - address: ADDRESS - opcional - Endereço do usuário
+|Atributo|Tipo|Caracteristica|Descrição|
+|--------|----|--------------|---------|
+|email|string|obrigatorio|Email do usuário|
+|phone|[PHONE](#phone)|opcional|Telefone do usuário|
+|address|[ADDRESS](#address)|opcional|Endereço do usuário|
 
-* PHONE:
+<a name="phone">**PHONE**</a>:
 
-  - ddd: int - obrigatorio - DDD do telefone do usuário
-  - number: int - obrigatorio - Número do telefone do usuário
+|Atributo|Tipo|Caracteristica|Descrição|
+|--------|----|--------------|---------|
+|ddd|integer|obrigatorio|DDD do telefone do usuário|
+|number|integer|obrigatorio|Número do telefone do usuário|
 
-* ADDRESS:
+<a name="address">**ADDRESS**</a>:
 
-  - country: string - opcional - País do usuário
-  - state: string - obrigatorio - Estado do usuário
-  - city: string - obrigatorio - Cidade do usuário
-  - complement: string - opcional - Complemento do endereço, por exemplo, quadra, bloco, apartamento e etc...
+|Atributo|Tipo|Caracteristica|Descrição|
+|--------|----|--------------|---------|
+|country|string|opcional|País do usuário|
+|state|string|obrigatorio|Estado do usuário|
+|city|string|obrigatorio|Cidade do usuário|
+|complement|string|opcional|Complemento do endereço, por exemplo, quadra, bloco, apartamento e etc...|
 
 * TEACHER -> USER
 
