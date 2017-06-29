@@ -58,27 +58,38 @@
 |city|string|obrigatorio|Cidade do usuário|
 |complement|string|opcional|Complemento do endereço, por exemplo, quadra, bloco, apartamento e etc...|
 
-* TEACHER -> USER
+<a name="teacher">**TEACHER -> USER**</a>:
 
-  - disciplines: List<DISCIPLINE> - opcional - Disciplinas que o professor ministra
+|Atributo|Tipo|Caracteristica|Descrição|
+|--------|----|--------------|---------|
+|disciplines|List<[DISCIPLINE](#discipline)>|opcional|Disciplinas que o professor ministra|
 
-* STUDENT -> USER
+<a name="student">**STUDENT -> USER**</a>:
   
-  - absent_class: int - obrigatorio - Faltas que o aluno já teve
-  - group: GROUP - obrigatorio - Grupo na qual o estudante pertence
-  - individual_test: List<INDIVIDUAL_TEST> - Lista de provas individuais que o estudante realiza 
+|Atributo|Tipo|Caracteristica|Descrição|
+|--------|----|--------------|---------|
+|absent_class|integer|obrigatorio|Faltas que o aluno já teve|
+|group|[GROUP](#group)|obrigatorio|Grupo na qual o estudante pertence|
+|individual_test|List<[INDIVIDUAL_TEST](#individual_test)>|obrigatorio|Lista de provas individuais que o estudante realiza|
 
-* DISCIPLINE
+<a name="discipline">**DISCIPLINE**</a>:
 
-  - titulo: string - obrigatorio - Título da disciplina
-  - description: string - opcional - Descrição da disciplina
-  - course: string - obrigatorio - Curso na qual pertence a disciplina
-  - teacher: USER(TEACHER) - obrigatorio - Professor que ministra a disciplina
-  - materials: List<MATERIAL> - opcional - Materias de apoio a disciplina
-  - groups: List<GROUP> - obrigatorio - Grupos que irá participar do TBL
+|Atributo|Tipo|Caracteristica|Descrição|
+|--------|----|--------------|---------|
+|title|string|obrigatorio|Título da disciplina|
+|description|string|opcional|Descrição da disciplina|
+|course|string|obrigatorio|Curso na qual pertence a disciplina|
+|teacher|USER<[TEACHER](#teacher)>|obrigatorio|Professor que ministra a disciplina|
+|materials|List<[MATERIAL](#material)>|opcional|Materias de apoio a disciplina|
+|groups|List<[GROUP](#group)>|obrigatorio|Grupos que irá participar do TBL|
 
 * MATERIAL
 
+|Atributo|Tipo|Caracteristica|Descrição|
+|--------|----|--------------|---------|
+|||||
+|||||
+|||||
   - nome: string - obrigatorio - Nome do material de apoio da disciplina
   - description: string - opcional - Descrição do material de apoio
   - link: string - opcional - Link para algum site que possa ajudar os alunos
