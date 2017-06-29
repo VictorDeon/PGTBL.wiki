@@ -4,17 +4,34 @@
 
 * Um professor irá receber a conta de administrador do sistema.
 
-* O professor irá logar no sistemas e irá editar seus dados de perfil
+* O professor irá logar no sistemas e irá editar seus dados de perfil.
 
-* O professor irá cadastrar os alunos e montar os grupos no sistema.
+* O professor irá cadastrar os alunos e montar os grupos de alunos no sistema.
 
-* O professor irá criar as listas com suas respectivas questões.
+* O professor irá criar as listas com suas respectivas questões o peso de cada lista e inserir as respostas corretas das questões.
 
-* Na hora do prova individual o professor irá disponibilizar a lista (questionario de multipla escolha) para todos os alunos de tal hora até tal hora, sendo bloqueada ao submeter a lista ou acabar o tempo, a lista será salva com as respostas do usuário no banco e a pontuação/nota calculado automaticamente para cada aluno
+* Na hora do prova individual o professor irá disponibilizar a lista (questionario de multipla escolha) para todos os alunos de tal hora até tal hora, 
 
-* Com isso, na parte de prova em grupo a professora irá disponibilizar a mesma lista porém com o layout de raspadinhas para a equipe responder (mesma lista formatada de maneira diferente), só ha uma chance, e ao raspar tudo, aparece se a questão foi acertada ou não e caso a resposta estiver errada aparece a resposta certa com sua justificativa, repondida a questão não tem como voltar a trás, a lista fecha quando submetida, a nota é disponibilizada no final e distribuida para os integrantes do grupo, uma para o grupo.
+  - A lista fecha ao submeter ou acabar o tempo.
+  - A lista será salva com as respostas do usuário no banco.
+  - A pontuação/nota é calculado automaticamente para cada aluno.
+  - O relatorio é gerado para o professor no dashboard com as questões mais acertadas e as que mais erraram.
 
-* Ao final os alunos terão acesso a sua pontuação individual e em grupo e um link para entrar com recurso em alguma questão. O recurso será inserido no perfil da professora que dará o feedback podendo mudar a nota, que será calculado automaticamente.
+* Com isso, na parte de prova em grupo a professora irá disponibilizar a mesma lista porém com o layout de raspadinhas para a equipe responder (mesma lista formatada de maneira diferente)
+
+  - Só ha uma chance, e ao raspar tudo, aparece se a questão foi acertada ou não.
+  - Caso a resposta estiver errada aparece a resposta certa com sua justificativa.
+  - Repondida a questão não tem como voltar a trás.
+  - A lista é fecha quando submetida ou o tempo acabar.
+  - A nota é disponibilizada no final e distribuida para os integrantes do grupo, uma para o grupo.
+  - O relatorio é gerado para o professor no dashboard com as questões mais acertadas e as que mais erraram.
+
+* O professor também pode disponibilizar a prova prática que será uma questão voltada ao mercado de trabalho, algo mais prático que os alunos terão que enviar e além disso pode disponibilizar a avaliação do grupo na qual cada aluno irá distribuir uma pontuação de 0 a 100 para cada integrante.
+
+* Ao final os alunos terão acesso a sua pontuação/nota individual e em grupo
+
+  - Também terá um link para entrar com recurso em alguma questão.
+  - O recurso será inserido no perfil da professora que dará o feedback podendo mudar a nota, que será calculado automaticamente.
 
 * Quando terminar os alunos além de terem acesso a suas notas terão acesso ao rank dos grupos e o professor terá acesso ao relatorio com graficos do desempenho de cada grupo em cada questão.
 
