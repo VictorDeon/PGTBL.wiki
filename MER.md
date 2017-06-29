@@ -1,0 +1,295 @@
+# MER - Modelo Entidade Relacionamento
+### Como funciona
+***
+
+* Um professor irá receber a conta de administrador do sistema.
+
+* O professor irá logar no sistemas e irá editar seus dados de perfil
+
+* O professor irá cadastrar os alunos e montar os grupos no sistema.
+
+* O professor irá criar as listas com suas respectivas questões.
+
+* Na hora do prova individual o professor irá disponibilizar a lista (questionario de multipla escolha) para todos os alunos de tal hora até tal hora, sendo bloqueada ao submeter a lista ou acabar o tempo, a lista será salva com as respostas do usuário no banco e a pontuação/nota calculado automaticamente para cada aluno
+
+* Com isso, na parte de prova em grupo a professora irá disponibilizar a mesma lista porém com o layout de raspadinhas para a equipe responder (mesma lista formatada de maneira diferente), só ha uma chance, e ao raspar tudo, aparece se a questão foi acertada ou não e caso a resposta estiver errada aparece a resposta certa com sua justificativa, repondida a questão não tem como voltar a trás, a lista fecha quando submetida, a nota é disponibilizada no final e distribuida para os integrantes do grupo, uma para o grupo.
+
+* Ao final os alunos terão acesso a sua pontuação individual e em grupo e um link para entrar com recurso em alguma questão. O recurso será inserido no perfil da professora que dará o feedback podendo mudar a nota, que será calculado automaticamente.
+
+* Quando terminar os alunos além de terem acesso a suas notas terão acesso ao rank dos grupos e o professor terá acesso ao relatorio com graficos do desempenho de cada grupo em cada questão.
+
+***
+#### Classes
+***
+
+* User
+
+  - Teacher
+
+  - Student
+
+* Contact
+
+* Address
+
+* Phone
+
+* Discipline
+
+* Material
+
+* Group
+
+* Rank
+
+* Test
+
+  - IndividualTest
+
+  - GroupTest
+
+  - PraticalTest
+
+* DashBoard
+
+* Grade
+
+* Questions
+
+* Answer
+
+* Review
+
+***
+### Relacionamentos entre classes
+***
+
+* USER tem CONTACT:
+
+  - Um usuário tem informações de contato, e uma informação de contato pertence a um único usuário
+  - **Cardinalidade**: 1x1
+
+
+* CONTACT tem ADDRESS:
+
+  - Uma informação de contato tem um único endereço, e um endereço pertence somente a uma informação de contato
+  - **Cardinalidade**: 1x1
+
+
+* CONTACT tem PHONE:
+
+  - Uma informação de contato tem um único telefone, e um telefone pertence somente a uma informação de contato
+  - **Cardinalidade**: 1x1
+
+
+* TEACHER ministra DISCIPLINE:
+
+  - Um professor ministra várias disciplinas, porém uma disciplina pode pertencer a vários professores.
+  - **Cadinalidade**: 1xn
+
+* DISCIPLINE tem MATERIAL:
+
+  - Uma disciplina pode ter vários materias de suporte como pdfs, livros e etc..., e um material pode pertencer a várias disciplinas
+  - **Cardinalidade**: nxm
+
+
+* DISCIPLINE tem GROUP:
+
+  - Uma disciplina tem vários grupos de alunos, porém um grupo pertecem apenas a uma disciplina
+  - **Cardinalidade**: 1xn
+
+
+* GROUP tem HANK:
+
+  - Um grupo pode esta em um rank, e um rank apresenta vários grupos
+  - **Cardinalidade**: nx1
+
+
+* GROUP realiza GROUP_TEST:
+  
+  - Um grupo realiza vários testes em grupo, porém um teste em grupo pertence somente a um único grupo
+  - **Cardinalidade**: 1xn
+
+
+* GROUP_TEST tem DASHBOARD:
+  
+  - Uma prova em grupo é gerado um relatorio, e um relatorio pertence a uma prova em grupo
+  - **Cardinalidade**: 1x1
+  
+
+* GROUP realiza PRATICAL_TEST:
+  
+  - Um grupo realiza várias provas práticas, porém uma prova prática pertence somente a um único grupo
+  - **Cardinalidade**: 1xn
+
+
+* GROUP tem STUDENT:
+
+  - Um grupo tem vários estudantes, porém um estudante pode pertencer a vários grupos de disciplinas diferentes
+  - **Cardinalidade**: nxm 
+
+
+* STUDENT realiza INDIVIDUAL_TEST:
+
+  - Um estudante realiza várias provas individuais na disciplina, porém uma prova pertence a um único estudante da disciplina
+  - **Cardinalidade**: 1xn
+
+
+* INDIVIDUAL_TEST tem DASHBOARD:
+
+  - Uma prova individual é gerado um relatorio, e um relatorio pertence a uma prova individual
+  - **Cardinalidade**: 1x1
+
+
+* TEST tem GRADE:
+
+  - Uma prova tem uma nota, e uma nota pertence somente a uma prova
+  - **Cardinalidade**: 1x1
+
+
+* TEST tem QUESTION:
+
+  - Uma prova pode ter várias questões, porém uma questão pertence somente a uma prova
+  - **Cardinalidade**: 1xn
+
+
+* QUESTION tem ANSWER:
+
+  - Uma questão tem resposta, e uma resposta pertence a uma questão
+  - **Cardinalidade**: 1x1
+
+
+* QUESTION tem REVIEW:
+
+  - Uma questão poder ter várias apelações, e uma apelação pertence a um questão
+  - **Cardinalidade**: 1xn
+
+***
+#### Atributos
+***
+
+* USER:
+
+  - name: str - obrigatorio - Nome do usuário
+  - identify: int - obrigatorio - Matricula do aluno ou identificador do professor
+  - last_login: date - automatico - Ultimo momento que o usuário logou
+  - created_at: date - automatico - Data de criação da conta
+  - universidade: str - obrigatorio - Universidade que o usuário faz parte
+  - contact: CONTACT - obrigatorio - Contato do usuario
+  - photo: image - opcional - Imagem do usuario
+
+
+* CONTACT:
+
+  - email: string - obrigatorio - Email do usuário
+  - phone: PHONE - opcional - Telefone do usuário
+  - address: ADDRESS - opcional - Endereço do usuário
+
+
+* PHONE:
+
+  - ddd: int - obrigatorio - DDD do telefone do usuário
+  - number: int - obrigatorio - Número do telefone do usuário
+
+
+* ADDRESS:
+
+  - country: string - opcional - País do usuário
+  - state: string - obrigatorio - Estado do usuário
+  - city: string - obrigatorio - Cidade do usuário
+  - complement: string - opcional - Complemento do endereço, por exemplo, quadra, bloco, apartamento e etc...
+
+
+* TEACHER -> USER
+
+  - disciplines: List<DISCIPLINE> - opcional - Disciplinas que o professor ministra
+
+
+* STUDENT -> USER
+  
+  - absent_class: int - obrigatorio - Faltas que o aluno já teve
+  - group: GROUP - obrigatorio - Grupo na qual o estudante pertence
+  - individual_test: List<INDIVIDUAL_TEST> - Lista de provas individuais que o estudante realiza 
+
+
+* DISCIPLINE
+
+  - titulo: string - obrigatorio - Título da disciplina
+  - description: string - opcional - Descrição da disciplina
+  - course: string - obrigatorio - Curso na qual pertence a disciplina
+  - teacher: USER(TEACHER) - obrigatorio - Professor que ministra a disciplina
+  - materials: List<MATERIAL> - opcional - Materias de apoio a disciplina
+  - groups: List<GROUP> - obrigatorio - Grupos que irá participar do TBL
+
+
+* MATERIAL
+
+  - nome: string - obrigatorio - Nome do material de apoio da disciplina
+  - description: string - opcional - Descrição do material de apoio
+  - link: string - opcional - Link para algum site que possa ajudar os alunos
+  - file: FILE - obrigatorio - Arquivos (pdf, doc e etc...) que os alunos possam utilizar
+
+
+* GROUP
+
+  - name: string - obritagorio - Nome do grupo
+  - discipline: DISCIPLINE - obrigatorio - Disciplina na qual o grupo pertence
+  - group_tests: List<GROUP_TEST> - obrigatorio - Lista de provas teoricas em grupo
+  - pratical_tests: List<PRATICAL_TEST> - obrigatorio - Lista de provas práticas em grupo
+  - students: List<STUDENT> - obrigatorio - Lista de estudantes que faz parte do grupo
+
+
+* RANK
+
+  - groups: List<GROUP> - obrigatorio - Grupos que irão participar do rank
+
+
+* TEST
+
+  - questions: List<QUESTION> - obrigatorio - Lista de perguntas da prova
+  - grade: GRADE - opcional - Nota da prova
+
+
+* INDIVIDUAL_TEST -> TEST
+
+  - student: STUDENT - obrigatorio - Estudante que irá realizar a prova
+
+
+* GROUP_TEST -> TEST
+
+  - group: GROUP - obrigatorio - Grupo na qual a prova pertence
+
+
+* PRATICAL_TEST -> TEST
+
+  - group: GROUP - obrigatorio - Grupo na qual a prova pertence
+
+
+* DASHBOARD
+
+  - individual_test: INDIVIDUAL_TEST - obrigatorio - Prova individual
+  - group_test: GROUP_TEST - obrigatorio - Prova em grupo
+  - correct_answer: int - automatico - Número de respostas corretas da prova
+  - wrong_answer: int - automatico - Número de respostas incorretas da prova
+
+* GRADE
+
+  - grade: float - obrigatorio - Nota da prova
+
+
+* QUESTION
+
+  - correct_answer: ANSWER - obrigatorio - Resposta da questão
+  - answer: string - obrigatorio - Resposta que o usuário ou grupo inseriu
+  - reviews: List<REVIEW> - opcional - Recursos que entraram para aquela questão
+
+
+* ANSWER
+
+  - correct: int - obrigatorio - Resposta da questão
+  - description: string - obrigatorio - Justificativa da resposta
+
+* REVIEW
+
+  - description: string - obrigatorio - Justificativa para a entrada do recurso contra a questão
+  - answer: string - opcional - Resposta para a justificativa
