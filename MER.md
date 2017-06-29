@@ -22,7 +22,7 @@
 #### Entidades e Atributos
 ***
 
-**USER**:
+<a name="user">**User**</a>:
 
 |Atributo|Tipo|Caracteristica|Descrição|
 |--------|----|--------------|---------|
@@ -31,25 +31,25 @@
 |last_login|date|automatico|Ultimo momento que o usuário logou|
 |created_at|date|automatico|Data de criação da conta|
 |university|string|obrigatorio|Universidade do usuário|
-|contact|[CONTACT](#contact)|obrigatorio|Contato do usuario|
+|contact|[Contact](#contact)|obrigatorio|Contato do usuario|
 |photo|image|opcional|Imagem do usuario|
 
-<a name="contact">**CONTACT**</a>:
+<a name="contact">**Contact**</a>:
 
 |Atributo|Tipo|Caracteristica|Descrição|
 |--------|----|--------------|---------|
 |email|string|obrigatorio|Email do usuário|
-|phone|[PHONE](#phone)|opcional|Telefone do usuário|
-|address|[ADDRESS](#address)|opcional|Endereço do usuário|
+|phone|[Phone](#phone)|opcional|Telefone do usuário|
+|address|[Address](#address)|opcional|Endereço do usuário|
 
-<a name="phone">**PHONE**</a>:
+<a name="phone">**Phone**</a>:
 
 |Atributo|Tipo|Caracteristica|Descrição|
 |--------|----|--------------|---------|
 |ddd|integer|obrigatorio|DDD do telefone do usuário|
 |number|integer|obrigatorio|Número do telefone do usuário|
 
-<a name="address">**ADDRESS**</a>:
+<a name="address">**Address**</a>:
 
 |Atributo|Tipo|Caracteristica|Descrição|
 |--------|----|--------------|---------|
@@ -58,98 +58,117 @@
 |city|string|obrigatorio|Cidade do usuário|
 |complement|string|opcional|Complemento do endereço, por exemplo, quadra, bloco, apartamento e etc...|
 
-<a name="teacher">**TEACHER -> USER**</a>:
+<a name="teacher">**Teacher -> User**</a>:
 
 |Atributo|Tipo|Caracteristica|Descrição|
 |--------|----|--------------|---------|
-|disciplines|List<[DISCIPLINE](#discipline)>|opcional|Disciplinas que o professor ministra|
+|disciplines|List<[Discipline](#discipline)>|opcional|Disciplinas que o professor ministra|
 
-<a name="student">**STUDENT -> USER**</a>:
+<a name="student">**Student -> User**</a>:
   
 |Atributo|Tipo|Caracteristica|Descrição|
 |--------|----|--------------|---------|
 |absent_class|integer|obrigatorio|Faltas que o aluno já teve|
-|group|[GROUP](#group)|obrigatorio|Grupo na qual o estudante pertence|
-|individual_test|List<[INDIVIDUAL_TEST](#individual_test)>|obrigatorio|Lista de provas individuais que o estudante realiza|
+|group|[Group](#group)|obrigatorio|Grupo na qual o estudante pertence|
+|individual_test|List<[IndividualTest](#individual_test)>|obrigatorio|Lista de provas individuais que o estudante realiza|
 
-<a name="discipline">**DISCIPLINE**</a>:
+<a name="discipline">**Descipline**</a>:
 
 |Atributo|Tipo|Caracteristica|Descrição|
 |--------|----|--------------|---------|
 |title|string|obrigatorio|Título da disciplina|
 |description|string|opcional|Descrição da disciplina|
 |course|string|obrigatorio|Curso na qual pertence a disciplina|
-|teacher|USER<[TEACHER](#teacher)>|obrigatorio|Professor que ministra a disciplina|
-|materials|List<[MATERIAL](#material)>|opcional|Materias de apoio a disciplina|
-|groups|List<[GROUP](#group)>|obrigatorio|Grupos que irá participar do TBL|
+|teacher|[User](#user)<[Teacher](#teacher)>|obrigatorio|Professor que ministra a disciplina|
+|materials|List<[Material](#material)>|opcional|Materias de apoio a disciplina|
+|groups|List<[Group](#group)>|obrigatorio|Grupos que irá participar do TBL|
 
-* MATERIAL
+<a name="material">**Material**</a>:
 
 |Atributo|Tipo|Caracteristica|Descrição|
 |--------|----|--------------|---------|
-|||||
-|||||
-|||||
-  - nome: string - obrigatorio - Nome do material de apoio da disciplina
-  - description: string - opcional - Descrição do material de apoio
-  - link: string - opcional - Link para algum site que possa ajudar os alunos
-  - file: FILE - obrigatorio - Arquivos (pdf, doc e etc...) que os alunos possam utilizar
+|name|string|obrigatorio|Nome do material de apoio da disciplina|
+|description|string|opcional|Descrição do material de apoio|
+|link|string|opcional|Link para algum site que possa ajudar os alunos|
+|file|File|obrigatorio|Arquivos (pdf, doc e etc...) que os alunos possam utilizar|
 
-* GROUP
+<a name="group">**Group**</a>:
 
-  - name: string - obritagorio - Nome do grupo
-  - discipline: DISCIPLINE - obrigatorio - Disciplina na qual o grupo pertence
-  - group_tests: List<GROUP_TEST> - obrigatorio - Lista de provas teoricas em grupo
-  - pratical_tests: List<PRATICAL_TEST> - obrigatorio - Lista de provas práticas em grupo
-  - students: List<STUDENT> - obrigatorio - Lista de estudantes que faz parte do grupo
+|Atributo|Tipo|Caracteristica|Descrição|
+|--------|----|--------------|---------|
+|name|string|obrigatorio|Nome do grupo|
+|discipline|[Discipline](#discipline)|obrigatorio|Disciplina na qual o grupo pertence|
+|group_tests|List<[GroupTest](#group_test)>|obrigatorio|Lista de provas teoricas em grupo|
+|pratical_tests|List<[PraticalTest](#pratical_test)>|obrigatorio|Lista de provas práticas em grupo|
+|students|List<[Student](#student)>|obrigatorio|Lista de estudantes que faz parte do grupo|
 
-* RANK
+<a name="rank">**Rank**</a>:
 
-  - groups: List<GROUP> - obrigatorio - Grupos que irão participar do rank
+|Atributo|Tipo|Caracteristica|Descrição|
+|--------|----|--------------|---------|
+|groups|List<[Group](#group)>|obrigatorio|Grupos que irão participar do rank|
 
-* TEST
+<a name="test">**Test**</a>:
 
-  - questions: List<QUESTION> - obrigatorio - Lista de perguntas da prova
-  - grade: GRADE - opcional - Nota da prova
+|Atributo|Tipo|Caracteristica|Descrição|
+|--------|----|--------------|---------|
+|questions|List<[Question](#question)>|obrigatorio|Lista de perguntas da prova|
+|grade|[Grade](#grade)|opcional|Nota da prova|
 
-* INDIVIDUAL_TEST -> TEST
+<a name="individual_test">**IndividualTest -> Test**</a>:
 
-  - student: STUDENT - obrigatorio - Estudante que irá realizar a prova
+|Atributo|Tipo|Caracteristica|Descrição|
+|--------|----|--------------|---------|
+|student|[Student](#student)|obrigatorio|Estudante que irá realizar a prova|
 
-* GROUP_TEST -> TEST
+<a name="group_test">**GroupTest -> Test**</a>:
 
-  - group: GROUP - obrigatorio - Grupo na qual a prova pertence
+|Atributo|Tipo|Caracteristica|Descrição|
+|--------|----|--------------|---------|
+|group|[Group](#group)|obrigatorio|Grupo na qual a prova pertence|
 
-* PRATICAL_TEST -> TEST
+<a name="pratical_test">**PraticalTest -> Test**</a>:
 
-  - group: GROUP - obrigatorio - Grupo na qual a prova pertence
+|Atributo|Tipo|Caracteristica|Descrição|
+|--------|----|--------------|---------|
+|group|[Group](#group)|obrigatorio|Grupo na qual a prova pertence|
 
-* DASHBOARD
+<a name="dashboard">**Dashboard**</a>:
 
-  - individual_test: INDIVIDUAL_TEST - obrigatorio - Prova individual
-  - group_test: GROUP_TEST - obrigatorio - Prova em grupo
-  - correct_answer: int - automatico - Número de respostas corretas da prova
-  - wrong_answer: int - automatico - Número de respostas incorretas da prova
+|Atributo|Tipo|Caracteristica|Descrição|
+|--------|----|--------------|---------|
+|individual_test|[IndividualTest](#individual_test)|obrigatorio|Prova individual|
+|group_test|[GroupTest](#group_test)|obrigatorio|Prova em grupo|
+|correct_answer|integer|automatico|Número de respostas corretas da prova|
+|wrong_answer|integer|automatico|Número de respostas incorretas da prova|
 
-* GRADE
+<a name="grade">**Grade**</a>:
 
-  - grade: float - obrigatorio - Nota da prova
+|Atributo|Tipo|Caracteristica|Descrição|
+|--------|----|--------------|---------|
+|grade|float|obrigatorio|Nota da prova|
 
-* QUESTION
+<a name="question">**Question**</a>:
 
-  - correct_answer: ANSWER - obrigatorio - Resposta da questão
-  - answer: string - obrigatorio - Resposta que o usuário ou grupo inseriu
-  - reviews: List<REVIEW> - opcional - Recursos que entraram para aquela questão
+|Atributo|Tipo|Caracteristica|Descrição|
+|--------|----|--------------|---------|
+|correct_answer|[Answer](#answer)|obrigatorio|Resposta da questão|
+|answer|string|obrigatorio|Resposta que o usuário ou grupo inseriu|
+|reviews|List<[Review](#review)>|opcional|Recursos que entraram para aquela questão|
 
-* ANSWER
+<a name="answer">**Answer**</a>:
 
-  - correct: int - obrigatorio - Resposta da questão
-  - description: string - obrigatorio - Justificativa da resposta
+|Atributo|Tipo|Caracteristica|Descrição|
+|--------|----|--------------|---------|
+|correct|integer|obrigatorio|Resposta da questão|
+|description|string|obrigatorio|Justificativa da resposta|
 
-* REVIEW
+<a name="review">**Review**</a>:
 
-  - description: string - obrigatorio - Justificativa para a entrada do recurso contra a questão
-  - answer: string - opcional - Resposta para a justificativa
+|Atributo|Tipo|Caracteristica|Descrição|
+|--------|----|--------------|---------|
+|description|string|obrigatorio|Justificativa para a entrada do recurso contra a questão|
+|answer|string|opcional|Resposta para a justificativa|
 
 ***
 ### Relacionamentos entre classes
