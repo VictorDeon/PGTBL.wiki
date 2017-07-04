@@ -13,7 +13,6 @@
 1. <a href="#overview">Visão Geral</a>
 1. <a href="#profiles">Perfil do usuário</a>
 1. <a href="#features">Funcionalidades</a>
-***
 
 <a name="intro"></a>
 ## 1. Introdução
