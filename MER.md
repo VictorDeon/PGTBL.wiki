@@ -2,9 +2,7 @@
 
 O TBL será um software para melhorar a forma de avaliação em disciplinas em universidade/escolas, tendo como foco o trabalho em equipe, com isso a cada semana o aluno terá uma base de conteúdo para estudar para fazer uma avaliação individual, em grupo e um trabalho prático em grupo aplicando os conhecimentos adquiridos, o objetivo é que o software seja extensivel a qualquer disciplina.
 
-***
-#### Entidades e Atributos
-***
+## Entidades e Atributos
 
 <a name="user">**User**</a>:
 
@@ -154,9 +152,7 @@ O TBL será um software para melhorar a forma de avaliação em disciplinas em u
 |description|string|obrigatorio|Justificativa para a entrada do recurso contra a questão|
 |answer|string|opcional|Resposta para a justificativa|
 
-***
-### Relacionamentos entre classes
-***
+## Relacionamentos entre classes
 
 * USER tem CONTACT:
 
