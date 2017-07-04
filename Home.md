@@ -43,7 +43,7 @@ Este software foi produzido por um estudante da Universidade de brasília UnB do
 <a name="overview"></a>
 ## 3. Visão Geral
 
-A solução de software que será desenvolvida concentra-se em praticamente todos os passos do TBL, porém a ênfase maior é no segundo passo. Isso significa que está focado em simplificando IRAT e RAT e fornecendo maneiras para o cliente medir o desempenho das classes e gerenciar as classes.
+A solução de software que será desenvolvida concentra-se em praticamente todos os passos do TBL, porém a ênfase maior é no segundo passo. Isso significa que está focado em simplificar o IRAT e RAT e fornecer maneiras para o cliente medir o desempenho da classe e gerencia-las.
  
 Usando uma abordagem de alto nível, o cliente gerenciará estudantes, criará novas listas de exercícios, criará novas perguntas para cada lista, gerenciará a disponibilidade das listas e verá as estatísticas de cada lista. A maioria dos usuários, os estudantes, poderá responder as listas disponíveis em dois modos diferentes: individual e colaborativo (em grupo).
  
