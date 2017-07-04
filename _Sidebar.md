@@ -1,5 +1,5 @@
 # TBL
 
-* [Definição](Home)
+* [Visão do produto](Home)
 * [[Planos de gerenciamento]]
 * [[MER]]
