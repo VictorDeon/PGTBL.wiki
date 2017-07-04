@@ -1,5 +1,4 @@
-Visão do produto TBL
-=================================
+# Visão do produto TBL
 
 ## Controle de versão
 
@@ -7,9 +6,7 @@ Visão do produto TBL
 |:--:|:----:|:--------|:----------|
 |04/07/2017|0.1.0|Versão Inicial|[Victor Arnaud](https://github.com/VictorArnaud)|
 
-***
-
-## Summary
+## Sumário
 
 1. <a href="#intro">Introdução</a>
 1. <a href="#glossary">Glossário</a>
@@ -20,6 +17,8 @@ Visão do produto TBL
 
 <a name="intro"></a>
 ## 1. Introdução
+
+**INSERIR ICONE DO SOFTWARE TBL**
 
 Aprendizagem baseada em equipe ou TBL é uma estratégia de ensino de aprendizagem colaborativa que se concentra em um ciclo de três passos:
  
@@ -36,7 +35,7 @@ Este software foi produzido por um estudante da Universidade de brasília UnB do
 <a name="glossary"></a>
 ## 2. Glossário
 
-* **TBL*:* Team-based Learning.
+* **TBL**: Team-based Learning.
 * **UnB**: Universidade de Brasília, Brasil.
 * **IRAT**: Individual Readiness Assurance Test
 * **RAT**: Readiness Assurance Test
