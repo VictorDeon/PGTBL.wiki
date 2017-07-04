@@ -1,8 +1,3 @@
-# TBL
-
-* [Visão do produto](Home)
-* [[MER]]
-
 # [Team Based Learning](Home)
 ## [[Processo de engenharia de requisitos]]
 
@@ -20,6 +15,7 @@
 * [[Diagramas de classe]]
 * [[Diagramas de sequência]]
 * [[NFR]]
+* [[MER]]
 
 #### Análise:
 
