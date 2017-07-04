@@ -1,8 +1,12 @@
 # MER - Modelo Entidade Relacionamento
+
+O TBL será um software para melhorar a forma de avaliação em disciplinas em universidade/escolas, tendo como foco o trabalho em equipe, o foco é a cada semana o aluno terá uma base de conteúdo para estudar para fazer uma avaliação individual, um em grupo e um trabalho prático em grupo aplicando os conhecimentos adquiridos, o objetivo é o software seja extensivel a qualquer disciplina.
+
+***
 ### Como funciona
 ***
 
-* Um professor irá receber a conta de administrador do sistema.
+* Um professor irá se cadastrar no sistema.
 
 * O professor irá logar no sistemas e irá editar seus dados de perfil.
 
@@ -34,6 +38,19 @@
   - O recurso será inserido no perfil da professora que dará o feedback podendo mudar a nota, que será calculado automaticamente.
 
 * Quando terminar os alunos além de terem acesso a suas notas terão acesso ao rank dos grupos e o professor terá acesso ao relatorio com graficos do desempenho de cada grupo em cada questão.
+
+***
+#### Objetivos
+***
+
+* Machine Learning
+* Talvez uso de ontologias para deixar a parte de inteligencia artificial
+* Data Visualization para gráficos e relatorios de desempenho dos alunos
+* Gameficação - Rank, pontuação, level ...
+* Sistema totalmente testado
+* Documentação
+* Sistema de notificação de emails
+* Sistema de permissões eficiênte
 
 ***
 #### Entidades e Atributos
