@@ -8,7 +8,7 @@ Ideias para o aplicativo
 
 2. Uso de _ontologias_ e _web semântica_ para deixar a parte de inteligencia artificial e aprendizado de máquina mais eficiente
 
-3. __Data Visualization__ para gráficos e relatórios de desempenho dos alunos
+3. _Data Visualization_ para gráficos e relatórios de desempenho dos alunos
 
 4. Gamificação - Rank, pontuação, level ...
 
