@@ -34,6 +34,7 @@ O projeto é formado por um dois integrantes, na qual um é responsavel por duas
 |:----------:|:---:|:------------------------|
 |Victor Hugo Arnaud Deon|Gerênte de projeto|Planejamento e gerenciamento dos recursos do projeto e controle de qualidade, custo, tempo e escopo do produto.|
 |Victor Hugo Arnaud Deon|Desenvolvedor|Planejar, documentar, desenhar, desenvolver e testar o produto de software do projeto.|
+|Elaine Venson|Stakeholder|Pessoa responsável pelo gerenciamento dos requisitos e por garantir o valor do trabalho realizado através de validações e acompanhamento do trabalho.|
 |Cristiane Soares Ramos|Stakeholder|Pessoa responsável pelo gerenciamento dos requisitos e por garantir o valor do trabalho realizado através de validações e acompanhamento do trabalho.|
 
 <a name="treinamento" /></a>
