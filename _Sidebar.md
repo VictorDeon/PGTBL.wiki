@@ -30,6 +30,5 @@
 * **UX**:
   - [[Folha de Estilo]]
   - [[360 View]]
-* [[Quadro de Conhecimento]]
 * [[Product Backlog]]
 * [[Release01]]
