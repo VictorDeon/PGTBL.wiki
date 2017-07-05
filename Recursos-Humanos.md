@@ -14,7 +14,6 @@
 1. <a href="#recursos">Origem dos recursos.</a>
 1. <a href="#equipe">Equipe e Responsabilidades.</a>
 1. <a href="#treinamento">Treinamentos.</a>
-1. <a href="#acompanhamento">Acompanhamento da equipe.</a>
 
 ***
 
