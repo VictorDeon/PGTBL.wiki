@@ -7,7 +7,7 @@
 * [[Técnicas de elicitação]]
 * [[Cenários]]
 * [[Léxico]]
-* [[Canvas]]
+* [[Canvas de projeto]]
 * [[Rastreabilidade de requisitos]]
 
 #### Modelagem:
