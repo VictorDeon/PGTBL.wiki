@@ -4,7 +4,8 @@
 
 |Data|Versão|Descrição|Autor|
 |:--:|:----:|:--------|:----------|
-|04/07/2017|0.1.0|Versão Inicial|[Victor Arnaud](https://github.com/VictorArnaud)|
+|28/06/2017|0.1.0|Versão Inicial|[Victor Arnaud](https://github.com/VictorArnaud)|
+|04/07/2017|0.2.0|Definição e melhorias|[Victor Arnaud](https://github.com/VictorArnaud)|
 
 ## Definição
 
