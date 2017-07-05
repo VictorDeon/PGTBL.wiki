@@ -1,4 +1,4 @@
-# Resultado da sprint 01
+## Sumário
 
 1. <a href="#relato">Relato da Sprint.</a>
 1. <a href="#fechamento">Fechamento da Sprint.</a>
