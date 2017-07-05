@@ -7,6 +7,7 @@
 * [[Concepção]]
 * [[Cenários]]
 * [[Léxico]]
+* [[Canvas]]
 
 #### Modelagem:
 
@@ -19,7 +20,6 @@
 
 #### Análise:
 
-* [[Canvas]]
 * [[Planos de gerenciamento]]
 * [[Visão do produto]]
 
