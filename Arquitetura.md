@@ -1,0 +1,49 @@
+## 1 Objetivos
+
+O objetivo desse tópico é apresentar e detalhar a arquitetura que será utilizada na plataforma TBL. Dessa maneira, visa-se atingir um entendimento mútuo entre os desenvolvedores do projeto, de forma que seja entendida a estrutura utilizada para desenvolver o software, além das consequências que a escolha de tal arquitetura implica.
+
+Este tópico visa estabelecer de forma clara as especificidades sobre as decisões arquiteturais para que as consequências diminuam os riscos e que qualquer pessoa consiga evoluir e manter o software. O desenvolvedor que ler esse documento obterá uma visão geral de como esse software está estruturado.
+
+## 2 Representação Arquitetural
+
+A arquitetura utilizada no projeto será o estilo arquitetural **cliente servidor**.
+
+### 2.1 Cliente
+
+A camada cliente será nosso [Frontend](https://github.com/TeamBasedLearning/Frontend) implementado utilizando o framework [Angular4](https://angular.io/) da google e utilizando o framework [Bootstrap](http://getbootstrap.com/) criando pelo twitter para melhorar o layout das aplicações.
+
+#### 2.1.1 Pacotes Significativos do Ponto de Vista da Arquitetura
+
+IMAGEM DA ESTRUTURA DE PACOTES
+
+Os pacotes do frontend signficativos estão dentro da pasta src/app e são:
+
+EM CONSTRUÇÃO...
+
+### 2.2 Servidor
+
+A camada de servidor será nosso [Backend](https://github.com/TeamBasedLearning/Backend), será implementado utilizando o framework [Django](https://www.djangoproject.com/) na versão 1.11 que no momento é a mais atual, porém usaremos o [Django Rest Framework](http://www.django-rest-framework.org/) que é um conjunto de ferramentas poderoso e flexível para a construção de APIs da Web criadas com o Django, essa API será a comunicação entre o cliente e o servidor, na qual o servidor irá cria-lo e o cliente irá consumi-lo.
+
+#### 2.2.1 Pacotes Significativos do Ponto de Vista da Arquitetura
+
+IMAGEM DA ESTRUTURA DE PACOTES
+
+Os pacotes do backend signficativos são:
+
+* **model**: faz interface com o banco de dados, é responsável por leitura, validação e escrita de dados.
+* **view**: contém a camada lógica do sistema e a comunicação com a API.
+* **serializers**: contém a transformação dos dados da model em objetos serializaveis pela API, no caso JSON
+* **urls**: São as rotas onde ficará disponivel cada modela da API no navegador
+* **admin**: contém a instancia da model que fará parte do sistema de administração do django, lá pode-se fazer CRUD das models.
+* **app**: arquivo que contém informações da aplicação do django.
+* **tests**: contém os testes unitários feitos no sistema.
+* **factories**: contém as fábricas de objetos do sistema.
+* **migrations**: pasta com todas as migrações das modelos para o banco, são os SQLs.
+
+### 2.3 Modelo
+
+DIAGRAMA QUE REPRESENTE A ARQUITETURA
+
+## 3 Qualidade
+
+A arquitetura utilizada no sistema afeta diretamente sua capacidade de manutenção, facilitando-a, já que sua implementação estará devidamente organizada, separando o que é lógica de negocio, ou backend, do que é iterface, frontend.
