@@ -1,9 +1,3 @@
-## Histórico de versões
-
-|Data|Versão|Descrição|Autor|
-|:----------:|:---:|:------------------------|:------------------------------------------------:|
-|04/07/2017|0.1.0|Gerando a estrutura do arquivo|[Victor Arnaud](https://github.com/VictorArnaud)|
-
 ## Definição
 
 O framework de modelagem i* (i-estrela), originalmente proposto por Yu, trata da modelagem de contextos organizacionais tomando como base os relacionamentos de dependência entre os atores participantes.
