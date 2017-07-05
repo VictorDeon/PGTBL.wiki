@@ -200,13 +200,16 @@ Este sistema tem como objetivo inovar a forma como as escolas/universidades ensi
  
 ### 4.2. Recursos do Produto
  
+Nesta seção, os recursos do sistema serão descritos usando uma abordagem de alto nível.
+
 |Recurso|Descrição|
 |:-----:|:--------|
-|Autenticação de usuário|O usuário pode cadastrar, logar e deslogar do sistema a qualquer momento|
-|Perfil|O usuário pode atualizar suas informações pessoais|
-|TBL|Usuário utilizar de todos os benefícios da metodologia do TBL|
-|Rank|Rank de grupos e Hall da Fama por semestre dos grupos que ficarem em primeiro lugar|
-|Relatório|O professor terá um dashboard com gráficos de desempenho dos alunos nas avaliações passadas|
+|Administrar Disciplinas e alunos|O professor pode adicionar, remover, criar e editar disciplinas e turmas e disponibilizar a senha de acesso a elas para os alunos entrarem. além de poder remover estudantes da turma ou da disciplina e adiciona-lo em outras turmas e disciplinas de sua autoria e gerenciar suas notas.|
+|Criar conta|O professor e os alunos pode criar sua contas no sistema, apenas passando seus dados pessoas como nome, email, senha, e usuario, porém o aluno terá como usuário sua mátricula na escola ou universidade|
+|Gerenciar dados pessoais|O usuário poderá editar sua senha e dados pessoais do usuário conforme necessário.|
+|Funcionalidades do TBL|Funcionalidades relacionadas as fases de preparação, garantia de preparo ou RAT, Aplicação de conceitos e avaliação em pares|
+|Relatorio|O professor terá um dashboard com relatorios do desempenho dos alunos em cada questão da avaliação, tendo um feedback para o que ele deve focar mais nas aulas.|
+|Rank e Gameficação|Terá também um rank de grupos, na qual o primeiro colocado ficará exposto no **Hall da Fama** que será visto por novos alunos dos próximos semestres, não há rank individual por que o objetivo não é a competição e sim a colaboração.|
  
 <a name="restricoes"></a>
 ## 5. Restrições
