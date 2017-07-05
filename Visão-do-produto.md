@@ -5,6 +5,7 @@
 |Data|Versão|Descrição|Autor|
 |:--:|:----:|:--------|:----------|
 |04/07/2017|0.1.0|Versão Inicial|[Victor Arnaud](https://github.com/VictorArnaud)|
+|05/07/2017|0.2.0|Modificando a visão geral do projeto|[Victor Arnaud](https://github.com/VictorArnaud)|
 
 ## Sumário
 
