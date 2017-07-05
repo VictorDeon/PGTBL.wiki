@@ -12,7 +12,7 @@
 
 #### Modelagem:
 
-* [[i*]]
+* [[Framework i*]]
 * [[Modelo de dominio]]
 * [[Diagramas de classe]]
 * [[Diagramas de sequência]]
