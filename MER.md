@@ -1,5 +1,13 @@
 # MER - Modelo Entidade Relacionamento
 
+## Controle de versão
+
+|Data|Versão|Descrição|Autor|
+|:--:|:----:|:--------|:----------|
+|04/07/2017|0.1.0|Versão Inicial|[Victor Arnaud](https://github.com/VictorArnaud)|
+
+## Definição
+
 O TBL será um software para melhorar a forma de avaliação em disciplinas em universidade/escolas, tendo como foco o trabalho em equipe, com isso a cada semana o aluno terá uma base de conteúdo para estudar para fazer uma avaliação individual, em grupo e um trabalho prático em grupo aplicando os conhecimentos adquiridos, o objetivo é que o software seja extensivel a qualquer disciplina.
 
 ## Entidades e Atributos
