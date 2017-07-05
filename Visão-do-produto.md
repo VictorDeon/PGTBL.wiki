@@ -24,13 +24,13 @@ O projeto TBL ou Team Based Learning é um modelo educacional já empregado em v
  
 ### 1.2 Escopo
  
-O objetivo inicial do projeto é a aplicação do software em disciplinas da UnB de medição e análise e Requisito de Software, substituído o método tradicional de ensino e avaliação, tornando o processo mais prazeroso, tanto para o aluno quanto para o professor através dessa tecnologia.
+O objetivo inicial do projeto é a aplicação do software na disciplina da UnB de Medição e Análise, substituído o método tradicional de ensino e avaliação, tornando o processo mais prazeroso, tanto para o aluno quanto para o professor através dessa tecnologia.
  
 O sistema terá um design atrativo e será responsável por todo o processo do TBL desde a preparação até a avaliação em pares. Futuramente a aplicação terá um sistema de machine learning e Gamificação além de ser extensível a qualquer disciplina ou curso tanto superior como ensino médio.
  
 ### 1.3 Visão Geral
  
-O documento está organizado de maneira que o leitor consiga extrair o máximo de informações possíveis, de forma coesa. Para isso, primeiramente são mostradas as necessidades e motivações que levaram à criação do software. Após isso, são detalhados os aspectos referentes aos envolvidos no projeto, definindo a equipe de desenvolvimento e a de gestão, além de apresentar como o software afetará os usuários. Concluindo, são apresentados os recursos e as funcionalidades que o software possuirá além de sua arquitetura, assim como os requisitos necessários para a documentação de tal software.
+O documento está organizado de maneira que o leitor consiga extrair o máximo de informações possíveis, de forma coesa. Para isso, primeiramente são mostradas as necessidades e motivações que levaram à criação do software. Após isso, são detalhados os aspectos referentes aos envolvidos no projeto, definindo a equipe de desenvolvimento e a de gestão, além de apresentar como o software afetará os usuários. Concluindo, são apresentados os recursos e as funcionalidades que o software possuirá, entre outras coisas.
  
 ### 1.4 Definições, Acrônimos e Abreviações
  
@@ -48,7 +48,7 @@ A maioria das definições relacionadas ao software se encontra na página: [[L�
  
 ### 2.1 Oportunidade de negócio
  
-Inicialmente o software vai ser voltado para fins educacionais, sendo implantado em universidades e colégios públicos, pois o TBL cria um barreira que deve ser quebrada que é sair do comodismo da avaliação e ensino tradicional, ou seja, provas, na qual o aluno tende a estudar na véspera da prova e consegue passar na matéria sem aprender o conteúdo, e substituir pelo modelo de ensino baseado em equipes ou Team Based Learning. Futuramente talvez possa haver algum retorno financeiro.
+Inicialmente o software vai ser voltado para fins educacionais, sendo implantado em universidades e colégios públicos, pois o TBL cria uma barreira que deve ser quebrada, que é sair do comodismo da avaliação e ensino tradicional, ou seja, provas e slides, na qual o aluno tende a estudar na véspera da prova e consegue passar na matéria sem aprender o conteúdo, e substituir pelo modelo de ensino baseado em equipes ou Team Based Learning.
  
 ### 2.2 Descrição do problema
  
@@ -64,11 +64,11 @@ IMAGEM DO FISHBONE
   </tr>
   <tr>
     <td>que afeta</td>
-    <td>futuros profissionais ou alunos.</td>
+    <td>futuros profissionais.</td>
   </tr>
   <tr>
     <td>cujo impacto é</td>
-    <td>Devido o baixo investimento em educação de qualidade por parte do governo, os alunos não se motivam a aprender, eles apenas buscam um diploma, aumentando o índice de desigualdade social e gerando profissionais pouco preparados para o mercado de trabalho.</td>
+    <td>Os alunos não se motivam a aprender, eles apenas buscam um diploma, aumentando o índice de desigualdade social e gerando profissionais pouco preparados para o mercado de trabalho.</td>
   </tr>
   <tr>
     <td>e uma boa solução seria</td>
@@ -84,7 +84,7 @@ IMAGEM DO FISHBONE
   </tr>
   <tr>
     <td>Para</td>
-    <td>professores</td>
+    <td>instituições</td>
   </tr>
   <tr>
     <td>que</td>
@@ -123,21 +123,10 @@ IMAGEM DO FISHBONE
  
 |Nome|Descrição|
 |:---|:-------|
-|Professores|Pessoas que procuram um meio para melhorar o ensino e preparar seus alunos para o mercado.|
+|Professor|Pessoas que procuram um meio para melhorar o ensino e preparar seus alunos para o mercado.|
 |Alunos|Pessoas que procurar aperfeiçoar seus conhecimento e se preparar para o mercado|
  
-### 3.3 Ambiente do Usuário
- 
-O software poderá ser utilizado por meio de navegadores como:
- 
-* Google Chrome;
-* Mozilla Firefox;
- 
-Pode ser usado tanto em dispositivos móveis como em desktops.
- 
-Futuramente terá aplicativos tanto em IOS quanto em Android do TBL.
- 
-### 3.4 Perfis dos Usuários
+### 3.3 Perfis dos Usuários
  
 <table>
   <tr>
@@ -153,7 +142,7 @@ Futuramente terá aplicativos tanto em IOS quanto em Android do TBL.
   </tr>
   <tr>
     <td>Responsabilidades:</td>
-    <td>gerenciamento das disciplinas e alunos usando o sistema. O professor também é responsável por criar e gerenciar listas e avaliações.</td>
+    <td>gerenciamento das disciplinas e alunos usando o sistema baseado no TBL. O professor também é responsável por criar e gerenciar listas e avaliações.</td>
   </tr>
   <tr>
     <td>Critérios de Sucesso:</td>
@@ -207,8 +196,6 @@ Não foi encontrada nenhum site que automatiza as tarefas do Team Based Learning
  
 ### 4.1 Perspectiva do produto
  
-Este sistema tem como objetivo inovar a forma como as empresas obtêm informações relevantes das pessoas e serve também como uma forma rápida de divulgar o trabalho.
- 
 Este sistema tem como objetivo inovar a forma como as escolas/universidades ensinam seus alunos através do TBL, fazendo com que eles tenham uma preparação mais adequada para atuar no mercado, tendo a participação ativa dos alunos e aprimorando seu trabalho em equipe.
  
 ### 4.2. Recursos do Produto
@@ -242,7 +229,7 @@ O sistema deve ter cobertura de testes - mínimo de 90%;
  
 * **Arquitetura**: O sistema deve seguir a arquitetura MVC - Model-View-Controller.
  
-* **Suportabilidade**: O sistema poderá ser acessado em computadores pessoais - notebook, desktop – utilizando-se de um serviço de internet. Sendo uma aplicação Web compatível com os principais sistemas operacionais (Linux, Mac, Windows), acessada através do browser ou então através do navegador de um dispositivo móvel.
+* **Suportabilidade**: O sistema poderá ser acessado em computadores pessoais - notebook, desktop – utilizando-se de um serviço de internet. Sendo uma aplicação Web compatível com os principais sistemas operacionais (Linux, Mac, Windows), acessada através do browser ou então através do navegador de um dispositivo móvel, futuramente também terá acesso a aplicativos Android e IOS.
  
 * **Qualidade**: O sistema deve seguir uma folha de estilo a ponto de o código ser legivel e de fácil manutenção, tendo como base boas práticas de programação, o sistema deve ter baixo acoplamento e alta coesão além de ser modularizado focando na flexibilidade e manutenção do mesmo.
  
@@ -250,4 +237,4 @@ O sistema deve ter cobertura de testes - mínimo de 90%;
  
 * **Desempenho**: Por ser um sistema web o software necessita de uma conexão estável com a internet para seu funcionamento. A velocidade da internet tem impacto direto no desempenho da aplicação, sendo necessário uma velocidade suficiente para processar as informações e executar as funcionalidades do sistema.
  
-* **Segurança**: O sistema deve se comprometer em apresentar informações confiáveis para o usuário do sistema, entretanto dependerá diretamente dos demais usuários, uma vez que o conteúdo apresentado será de autoria destes e o sistema deve apresentar uma boa percentagem de cobertura de testes e bastante encapsulamento de código, além de ter um sistema de autenticação seguro e eficiente.
+* **Segurança**: O sistema deve se comprometer em apresentar informações confiáveis para o usuário do sistema, entretanto dependerá diretamente dos demais usuários, uma vez que o conteúdo apresentado será de autoria destes e o sistema deve apresentar uma boa percentagem de cobertura de testes e bastante encapsulamento de código, além de ter um sistema de autenticação e autorização seguro e eficiente.
