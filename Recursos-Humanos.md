@@ -5,7 +5,7 @@
 |Data|Versão|Descrição|Autor|
 |:----------:|:---:|:------------------------|:------------------------------------------------:|
 |04/07/2017|0.1.0|Começando plano de recursos humano|[Victor Arnaud](https://github.com/VictorArnaud)|
-|04/07/2017|1.0.0|Finalizando plano de recursos humanos|[Victor Arnaud](https://github.com/VictorArnaud)|
+|04/07/2017|1.0.0|Finalizando a primeira versão do documento|[Victor Arnaud](https://github.com/VictorArnaud)|
 |04/07/2017|1.1.0|Sumario, Melhorando algumas partes|[Victor Arnaud](https://github.com/VictorArnaud)|
 
 ***
