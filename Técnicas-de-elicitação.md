@@ -1,4 +1,9 @@
-# Concepção
+## Histórico de versões
+
+|Data|Versão|Descrição|Autor|
+|:----------:|:---:|:------------------------|:------------------------------------------------:|
+|04/07/2017|0.1.0|Gerando o documento de técnicas de elicitação|[Victor Arnaud](https://github.com/VictorArnaud)|
+|05/07/2017|1.0.0|Versão inicial das técnicas de elicitação|[Victor Arnaud](https://github.com/VictorArnaud)|
 
 ## Brainstorm
 
