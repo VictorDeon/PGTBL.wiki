@@ -9,7 +9,7 @@ Trata-se de uma estratégia reconhecida para compreender as interações entre a
 |**Objetivo**|Descrever como funciona o registro do professor e do aluno no software|
 |**Atores**|Professor e Aluno|
 |**Recursos**|Software|
-|**Episódios**|O professor entra na url do software, cadastra sua conta, utilizando o formulario de professor, com seus dados pessoais como nome, email, identificador único e universidade e o aluno também fará o mesmo processo porém no formulario de aluno, esse formulario terá um campo para escolher qual disciplina o aluno irá cursar qual professor e qual a turma, podendo ter mais de uma, e o identificador único é sua matricula, com isso o sistema irá devolver a conta para que o professor ou o aluno passa logar no sistema, a disciplina pode ser trocada no decorrer dos semestres e o professor poderá editar/criar/deletar novas disciplinas|
+|**Episódios**|O professor entra na url do software, cadastra sua conta, utilizando o formulario de professor, com seus dados pessoais como nome, email, identificador único e universidade e o aluno também fará o mesmo processo porém no formulario de aluno, esse formulario terá um campo para escolher qual disciplina o aluno irá cursar qual professor e qual a turma, podendo ter mais de uma, e o identificador único é sua matricula, com isso o sistema irá devolver a conta para que o professor ou o aluno passa logar no sistema, o aluno pode sair ou trocar a disciplina/turma no decorrer dos semestres e o professor poderá editar/criar/deletar novas disciplinas e pode retirar/inserir novos alunos na disciplina/turma|
 
 ### Cenário 02
 
