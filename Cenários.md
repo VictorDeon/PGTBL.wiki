@@ -9,18 +9,18 @@ Trata-se de uma estratégia reconhecida para compreender as interações entre a
 |**Objetivo**|Descrever como funciona o registro do professor e do aluno no software|
 |**Atores**|Professor e Aluno|
 |**Recursos**|Software|
-|**Episódios**|O professor entra na url do software, cadastra sua conta, utilizando o formulario de professor, com seus dados pessoais como nome, email, identificador único e universidade e o aluno também fará o mesmo processo porém no formulario de aluno, esse formulario terá um campo para escolher qual disciplina o aluno irá cursar, podendo ter mais de uma, e o identificador único é sua matricula, com isso o sistema irá devolver a conta para que o professor ou o aluno passa logar no sistema|
+|**Episódios**|O professor entra na url do software, cadastra sua conta, utilizando o formulario de professor, com seus dados pessoais como nome, email, identificador único e universidade e o aluno também fará o mesmo processo porém no formulario de aluno, esse formulario terá um campo para escolher qual disciplina o aluno irá cursar qual professor e qual a turma, podendo ter mais de uma, e o identificador único é sua matricula, com isso o sistema irá devolver a conta para que o professor ou o aluno passa logar no sistema, a disciplina pode ser trocada no decorrer dos semestres e o professor poderá editar/criar/deletar novas disciplinas|
 
 ### Cenário 02
 
 |||
 |-----|-----|
-|**Título**|Disciplina|
-|**Contexto**|Criação da disciplina|
-|**Objetivo**|Descrever como funciona a criação da disciplina pelo professor no software|
+|**Título**|Disciplina e turmas|
+|**Contexto**|Criação da disciplina e das turmas|
+|**Objetivo**|Descrever como funciona a criação da disciplina pelo professor no software e suas turmas|
 |**Atores**|Professor|
 |**Recursos**|Software|
-|**Episódios**|O professor autenticado no sistema irá criar a disciplina que irá ministrar e disponibilizar para que os alunos se cadastre e usufruir do TBL|
+|**Episódios**|O professor autenticado no sistema irá criar a disciplina com suas respectivas turmas que irá ministrar aula e disponibilizar para que os alunos se cadastre e usufruir do TBL|
 
 ### Cenário 03
 
@@ -65,3 +65,58 @@ Trata-se de uma estratégia reconhecida para compreender as interações entre a
 |**Atores**|Professor e Aluno|
 |**Recursos**|Software|
 |**Episódios**|No dia da avaliação o professor irá disponibilizar a avaliação individual _IRAT_ para os alunos responderem, a avaliação é de multipla escolha na qual o aluno poderá distribuir pontos entre as 4 opções tendo 4 pontos para isso e terá um tempo limite para responder, o aluno pederá voltar nas perguntas anteriores ou deixar em branco, esgotando esse tempo o professor irá disponibilizar a avaliação em grupo _RAT_ na qual os alunos dos grupos irão se reunir e responder a avaliação, também terá um tempo e somente um aluno do grupo precisa submeter a avaliação, ela será de multipla escolha também e será de raspadinha, porém não há distribuição de ponto, os alunos tem que chegar em um consenso de qual resposta está correta e raspar a opção que eles acham correta, assim que raspar a opção o software irá dar um feedback dizendo se está certo ou errado e porque disso, tendo esse feedback as outras opções serão bloqueadas e o aluno irá para a próxima questão até finalizar. Assim que terminarem as avaliações serão fechadas e só o professor terá acesso a elas.|
+
+### Cenário 07
+
+|||
+|-----|-----|
+|**Título**|Relatorio|
+|**Contexto**|Professor irá receber um relatorio no seu dashboard|
+|**Objetivo**|Descrever como o software gera o relatorio e disponibiliza para o professor|
+|**Atores**|Professor|
+|**Recursos**|Software|
+|**Episódios**|Assim que o IRAT e o RAT forem submetidos o professor irá receber um relatorio em forma de gráfico com a quantidade de acertos e erros em cada questão da prova, tendo um feedback para verifica no que os alunos estão tendo dificuldades e tirar suas duvidas em aula para que eles possam realizar a avaliação prática.|
+
+### Cenário 08
+
+|||
+|-----|-----|
+|**Título**|Avaliação prática|
+|**Contexto**|Professor irá criar e disponibilizar a avaliação prática|
+|**Objetivo**|Descrever como funciona a criação e disponibilização da avaliação prática em grupo|
+|**Atores**|Professor|
+|**Recursos**|Software|
+|**Episódios**|O professor irá criar um pequeno contexto real de aplicação dos conhecimentos adquiridos com a preparação e avaliações para que o grupo possa resolver, o contexto será disponibilizado pelo professor no software durante a aula para os grupos de alunos aplicarem seus conhecimentos, também terá um tempo para mandar o documento com a resposta dos alunos.|
+
+### Cenário 08
+
+|||
+|-----|-----|
+|**Título**|Avaliação em pares|
+|**Contexto**|Professor irá criar e disponibilizar a avaliação em pares|
+|**Objetivo**|Descrever como funciona a criação e disponibilização da avaliação em pares ao alunos|
+|**Atores**|Professor e Aluno|
+|**Recursos**|Software|
+|**Episódios**|Assim que os IRAT, RAT e avaliação prática terminar o professor irá disponibilizar uma avaliação para que os alunos do grupo se avaliem, cada aluno irá distribuir uma quantidade de pontos estipulada pelo professor a cada um dos membros do grupo e o por que dos pontos inserido falando o que devem melhorar ou os pontos negativos do aluno avaliado e esses pontos vai somar a nota final de cada um dos alunos, esse feedback será disponibilizado para cada aluno em seu perfil, obviamente sem aparece quem mandou, essa avaliação será disponibilizada somente duas vezes uma no meio do semestre e outra no final.|
+
+### Cenário 09
+
+|||
+|-----|-----|
+|**Título**|Notas, rank|
+|**Contexto**|O software irá disponibilizar as notas de cada aluno, o relatorio para o professor e o rank de grupos|
+|**Objetivo**|Descrever como o software irá disponibilizar as notas de cada aluno, o relatorio para o professor e o rank de grupos|
+|**Atores**|Professor e Aluno|
+|**Recursos**|Software|
+|**Episódios**|Duas vezes no semestre o software irá atualizar a planilha de notas de cada aluno com as notas individuais IRAT, notas do grupo RAT, notas do grupo na avaliação prática e as notas do aluno avaliado pelos colegas, com isso ele irá calcular a média da turma e a nota final de cada aluno pela matricula dele, com isso o software irá disponibilizar o rank de grupos na qual o primeiro lugar ao final do semestre ficara no hall da fama para servir de exemplo nos próximos semestres para os próximos alunos|
+
+### Cenário 09
+
+|||
+|-----|-----|
+|**Título**|Final do semestre|
+|**Contexto**|As atividades finais do professor no final do semestre|
+|**Objetivo**|Como realizar as atividades ao finalizar o semestre|
+|**Atores**|Professor|
+|**Recursos**|Software|
+|**Episódios**|No final do semestre o professor irá retirar os alunos da turma e da disciplina para deixar vago novos alunos no próximo semestre, os alunos irá perder o cadastro na disciplina tendo que se cadastrar em uma nova disciplina pesquisando ela.|
