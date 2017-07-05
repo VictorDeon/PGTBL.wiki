@@ -19,6 +19,7 @@
 
 #### Análise:
 
+* [[Canvas]]
 * [[Planos de gerenciamento]]
 * [[Visão do produto]]
 
