@@ -13,7 +13,6 @@
 #### Modelagem:
 
 * [[Framework i*]]
-* [[Modelo Entidade Relacionamento]]
 * [[Diagramas de classe]]
 * [[Diagramas de sequência]]
 * [[Framework NFR]]
