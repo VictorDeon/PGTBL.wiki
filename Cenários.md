@@ -81,6 +81,17 @@ Trata-se de uma estratégia reconhecida para compreender as interações entre a
 
 |||
 |-----|-----|
+|**Título**|Recurso|
+|**Contexto**|Alunos entraram com recurso em algum questão|
+|**Objetivo**|Descreve como é o processo para entrar em recurso|
+|**Atores**|Professor e Aluno|
+|**Recursos**|Software|
+|**Episódios**|Assim que terminar as avaliações IRAT e RAT, os alunos já receberam um feedback das respostas da avaliação, caso algum aluno discorde da resposta ele deve enviar ao professor um recurso com o número da questão, e a justificativa do por que a questão deve ser anulada, o professor irá receber esse recurso e avaliar, se for viavel ele irá mudar a nota dos alunos se não for nada acontece.|
+
+### Cenário 09
+
+|||
+|-----|-----|
 |**Título**|Avaliação prática|
 |**Contexto**|Professor irá criar e disponibilizar a avaliação prática|
 |**Objetivo**|Descrever como funciona a criação e disponibilização da avaliação prática em grupo|
@@ -88,7 +99,7 @@ Trata-se de uma estratégia reconhecida para compreender as interações entre a
 |**Recursos**|Software|
 |**Episódios**|O professor irá criar um pequeno contexto real de aplicação dos conhecimentos adquiridos com a preparação e avaliações para que o grupo possa resolver, o contexto será disponibilizado pelo professor no software durante a aula para os grupos de alunos aplicarem seus conhecimentos, também terá um tempo para mandar o documento com a resposta dos alunos.|
 
-### Cenário 08
+### Cenário 10
 
 |||
 |-----|-----|
@@ -99,7 +110,7 @@ Trata-se de uma estratégia reconhecida para compreender as interações entre a
 |**Recursos**|Software|
 |**Episódios**|Assim que os IRAT, RAT e avaliação prática terminar o professor irá disponibilizar uma avaliação para que os alunos do grupo se avaliem, cada aluno irá distribuir uma quantidade de pontos estipulada pelo professor a cada um dos membros do grupo e o por que dos pontos inserido falando o que devem melhorar ou os pontos negativos do aluno avaliado e esses pontos vai somar a nota final de cada um dos alunos, esse feedback será disponibilizado para cada aluno em seu perfil, obviamente sem aparece quem mandou, essa avaliação será disponibilizada somente duas vezes uma no meio do semestre e outra no final.|
 
-### Cenário 09
+### Cenário 11
 
 |||
 |-----|-----|
@@ -110,7 +121,7 @@ Trata-se de uma estratégia reconhecida para compreender as interações entre a
 |**Recursos**|Software|
 |**Episódios**|Duas vezes no semestre o software irá atualizar a planilha de notas de cada aluno com as notas individuais IRAT, notas do grupo RAT, notas do grupo na avaliação prática e as notas do aluno avaliado pelos colegas, com isso ele irá calcular a média da turma e a nota final de cada aluno pela matricula dele, com isso o software irá disponibilizar o rank de grupos na qual o primeiro lugar ao final do semestre ficara no hall da fama para servir de exemplo nos próximos semestres para os próximos alunos|
 
-### Cenário 09
+### Cenário 12
 
 |||
 |-----|-----|
