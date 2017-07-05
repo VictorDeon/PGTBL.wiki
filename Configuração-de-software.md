@@ -18,7 +18,7 @@
 
 ***
 
-<a name="objetivos" />
+<a name="objetivos" /></a>
 ## 1. Objetivos
 
 Neste documento serão abordados os tópicos relacionados à gerência e configuração da aplicação a ser implementada. Além da política de branches a ser utilizada, serão explanados abaixo informações sobre as ferramentas a serem utilizadas tanto para o versionamento do código quanto para a integração contínua e deploy do projeto.
