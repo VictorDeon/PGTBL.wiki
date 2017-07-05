@@ -1,10 +1,3 @@
-## Histórico de versões
-
-|Data|Versão|Descrição|Autor|
-|:----------:|:---:|:------------------------|:------------------------------------------------:|
-|04/07/2017|0.1.0|Gerando o processo de engenharia de requisitos|[Victor Arnaud](https://github.com/VictorArnaud)|
-|05/07/2017|1.0.0|Processo pronto|[Victor Arnaud](https://github.com/VictorArnaud)|
-
 ## Abordagem
 
 Dentro da Engenharia de software vários modelos definem as etapas necessárias para se construir um software, mas, todos têm algo em comum: uma etapa dedicada a compreensão dos problemas a serem solucionados e a definição de o quê será feito.
