@@ -16,7 +16,7 @@
 * [[Modelo de dominio]]
 * [[Diagramas de classe]]
 * [[Diagramas de sequência]]
-* [[NFR]]
+* [[Framework NFR]]
 * [[MER]]
 
 #### Análise:
