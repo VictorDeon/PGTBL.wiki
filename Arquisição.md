@@ -5,7 +5,7 @@
 |Data|Versão|Descrição|Responsavel|
 |:--:|:----:|:--------|:----------|
 |04/07/2017|0.1.0|Iniciando o documento|[Victor Arnaud](https://github.com/VictorArnaud)|
-|04/07/2017|1.0.0|Finalizando a primeira versão do documento|[Victor Arnaud](https://github.com/VictorArnaud)|
+|04/07/2017|0.2.0|Criação do template para o documento|[Victor Arnaud](https://github.com/VictorArnaud)|
 
 ***
 
