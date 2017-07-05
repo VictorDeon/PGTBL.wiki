@@ -1,102 +1,202 @@
 # Visão do produto TBL
-
-## Controle de versão
-
-|Data|Versão|Descrição|Autor|
-|:--:|:----:|:--------|:----------|
-|04/07/2017|0.1.0|Versão Inicial|[Victor Arnaud](https://github.com/VictorArnaud)|
-|05/07/2017|0.2.0|Modificando a visão geral do projeto|[Victor Arnaud](https://github.com/VictorArnaud)|
-
+ 
 ## Sumário
-
-1. <a href="#intro">Introdução</a>
-1. <a href="#glossary">Glossário</a>
-1. <a href="#overview">Visão Geral</a>
-1. <a href="#profiles">Perfil do usuário</a>
-1. <a href="#features">Funcionalidades</a>
-
-<a name="intro"></a>
+ 
+1. <a href="#introducao">Introdução</a>
+1. <a href="#posicionamento">Posicionamento</a>
+1. <a href="#stakeholders">Descrição dos Envolvidos e dos Usuários</a>
+1. <a href="#produto">Visão Geral do Produto</a>
+1. <a href="#restricoes">Restrições</a>
+ 
+<a name="introducao"></a>
 ## 1. Introdução
-
-Aprendizagem baseada em equipe ou TBL é uma estratégia de ensino de aprendizagem colaborativa que se concentra em um ciclo de três passos:
  
-* **Preparação**: Basicamente a professora irá disponibilizar de artigos e livros para estudo que será a preparação para a próxima avaliação;
+Este documento tem como objetivo definir o que é a plataforma TBL, bem como suas aplicações e funcionalidades. Para isso, será feito um detalhamento do projeto, citando as inovações que a plataforma oferece.
  
-* **Avaliações em classe**: A primeira avaliação é individual e a segunda em grupo para testar o conhecimento adquirido na preparação;
+Dessa maneira, visa-se que o leitor, seja ele usuário do sistema ou um investidor, consiga entender a proposta da plataforma, além das funcionalidades oferecidas.
  
-* **Pequeno projeto centrado na aplicação**: Aplicar todo o conhecimento adquirido em um contexto real do tópico proposto.
-
-<a name="glossary"></a>
-## 2. Glossário
-
+[[Canvas de projeto]]
+ 
+### 1.1 Finalidade
+ 
+O projeto TBL ou Team Based Learning é um modelo educacional já empregado em várias universidades que modifica a forma de aprendizado e avaliação tradicional, que ainda é empregado em muitas universidade e escolas. A finalidade do software é que a aplicação do TBL se torne algo mais fácil e constante, tornando o processo mais prazeroso, tanto para o aluno quanto para o professor através dessa tecnologia.
+ 
+### 1.2 Escopo
+ 
+O objetivo inicial do projeto é a aplicação do software em disciplinas da UnB de medição e análise e Requisito de Software, substituído o método tradicional de ensino e avaliação, tornando o processo mais prazeroso, tanto para o aluno quanto para o professor através dessa tecnologia.
+ 
+O sistema terá um design atrativo e será responsável por todo o processo do TBL desde a preparação até a avaliação em pares. Futuramente a aplicação terá um sistema de machine learning e Gamificação além de ser extensível a qualquer disciplina ou curso tanto superior como ensino médio.
+ 
+### 1.3 Visão Geral
+ 
+O documento está organizado de maneira que o leitor consiga extrair o máximo de informações possíveis, de forma coesa. Para isso, primeiramente são mostradas as necessidades e motivações que levaram à criação do software. Após isso, são detalhados os aspectos referentes aos envolvidos no projeto, definindo a equipe de desenvolvimento e a de gestão, além de apresentar como o software afetará os usuários. Concluindo, são apresentados os recursos e as funcionalidades que o software possuirá além de sua arquitetura, assim como os requisitos necessários para a documentação de tal software.
+ 
+### 1.4 Definições, Acrônimos e Abreviações
+ 
+A maioria das definições relacionadas ao software se encontra na página: [[Léxico]]
+ 
 * **TBL**: Team-based Learning.
 * **UnB**: Universidade de Brasília, Brasil.
 * **RAT**: Radiness Assurance Test ou Garantia de preparo
-* **IRAT**: Individual Readiness Assurance Test
+* **iRAT**: Individual Readiness Assurance Test
 * **gRAT**: Group Readiness Assurance Test
 * **FGA:** Faculdade do Gama, campus de engenharia da UnB.
-
-<a name="overview"></a>
-## 3. Visão Geral
-
-Em relação aos grupo tem que ser de 5 a 7 pessoas e o professor forma os grupos e não os alunos
-
-### 3.1 Atividades:
-
-![TBL](https://user-images.githubusercontent.com/14116020/27849597-b49f2126-6124-11e7-9a48-b48f4885ca76.png)
-
-#### 3.1.1 Preparação: 
  
-* Etapa responsável por estudos individuais e pré classe pelos alunos.
+<a name="posicionamento"></a>
+## 2. Posicionamento
  
-* Os estudantes devem ser responsáveis por se prepararem individualmente para o trabalho em grupo (leituras prévias ou outras atividades definidas pelo professor com antecedência, tais como assistir à realização de um experimento, a uma conferência, a um filme, realizar entrevista, entre outras).
+### 2.1 Oportunidade de negócio
  
-#### 3.1.2 Garantia de preparo ou RAT: 
+Inicialmente o software vai ser voltado para fins educacionais, sendo implantado em universidades e colégios públicos, pois o TBL cria um barreira que deve ser quebrada que é sair do comodismo da avaliação e ensino tradicional, ou seja, provas, na qual o aluno tende a estudar na véspera da prova e consegue passar na matéria sem aprender o conteúdo, e substituir pelo modelo de ensino baseado em equipes ou Team Based Learning. Futuramente talvez possa haver algum retorno financeiro.
  
-* **RAT**: _Readiness assurance test_ (Avaliação de garantia de preparo) que deve ser realizado de maneira individual iRAT e depois em grupo gRAT. Esta etapa as atividades desenvolvidas buscam checar e garantir que o estudante está preparado e pronto para resolver testes individual, em grupo e aplicar os conhecimentos na etapa seguinte do TBL que é a aplicação de conceitos.
+### 2.2 Descrição do problema
  
-* **iRAT**: Respondido individualmente sem consulta ou qualquer material, consiste de 10 a 20 questões de múltipla escolha contemplando os conceitos mais relevantes das leituras ou das atividades indicadas previamente, cada questão vai ter um número x de alternativas e o aluno poderá distribuir pontos entre as alternativas, por exemplo se a questão tem 4 alternativas e ele ta em duvida entre a alternativa A e C ele pode distribuir seus 4 pontos em 2 na A e 2 na C, se a resposta correta for a C ele ganha 2 pontos dos 4 e a somatória de todos os pontos dividido pelo total de pontos da prova é calculado a nota do aluno nessa avaliação.
+IMAGEM DO FISHBONE
  
-* **gRAT**: Respondido em grupo sem consulta ou qualquer material, consiste das mesmas questões do iRAT, terá feedbacks imediatos da resposta certa, porém ele pode ir raspando até acertar, se acertar de primeira recebe pontuação total, 4 se for o número de alternativas existentes, a resposta porém a cada erro a pontuação da questão cai um ponto se ele raspar todas as alternativa terá nota zero na questão, o somatório de todos os pontos dividido pelo total é calculado a nota do grupo nessa avaliação.
+<table>
+  <tr>
+    <td colspan="2"><b>Descrição do problema</b></td>
+  </tr>
+  <tr>
+    <td>O problema seria:</td>
+    <td>forma ineficiente de ensino e avaliação do conhecimento do aluno.</td>
+  </tr>
+  <tr>
+    <td>que afeta</td>
+    <td>futuros profissionais ou alunos.</td>
+  </tr>
+  <tr>
+    <td>cujo impacto é</td>
+    <td>Devido o baixo investimento em educação de qualidade por parte do governo, os alunos não se motivam a aprender, eles apenas buscam um diploma, aumentando o índice de desigualdade social e gerando profissionais pouco preparados para o mercado de trabalho.</td>
+  </tr>
+  <tr>
+    <td>e uma boa solução seria</td>
+    <td>de forma simples e com um design atrativo e gamificado, criar uma plataforma para que as escolas e universidades possa modificar a forma de ensino e avaliação tendo a participação ativa dos alunos, gerando profissionais capacitados e que saibam trabalhar em equipe.</td>
+  </tr>
+</table>
  
-* **Apelação**: As equipes podem recorrer a apelação no caso de não concordar com a resposta indicado como correta, todo apelo deve ser feito acompanhado de argumentação, sugestão de melhoria e com consulta a fontes bibliográficas pertinentes. A equipe deve também propor o novo formato e a resposta correta da questão.
+### 2.3 Declaração da Posição do Produto
  
-* **Feedback pelo professor**: O professor, buscando clarear conceitos fundamentais, oferece feedback a todos simultaneamente, de acordo com as questões que mais gerou dificuldade nas equipes e nos alunos. Ao final desta etapa, os estudantes devem estar confiantes a respeito dos conceitos fundamentais e poderão aplicá-los para resolver problemas mais complexos que serão oferecidos na etapa de aplicação do conhecimento, que se segue numa atividade de TBL.
+<table>
+  <tr>
+    <td colspan="2"><b>Declaração da Posição do Produto</b></td>
+  </tr>
+  <tr>
+    <td>Para</td>
+    <td>professores</td>
+  </tr>
+  <tr>
+    <td>que</td>
+    <td>desejam melhorar a forma de ensino e aprendizado, motivando os alunos a participarem mais das aulas, estudarem com mais constância e aprenderem a trabalhar em equipe</td>
+  </tr>
+  <tr>
+    <td>O TBL</td>
+    <td>é um sistema web</td>
+  </tr>
+  <tr>
+    <td>Que</td>
+    <td>torna possível a aplicação do modelo de Team Based Learning em universidade e escolas que desejam melhorar a educação de seus alunos.</td>
+  </tr>
+  <tr>
+    <td>Diferente de</td>
+    <td>outras formas de avaliação como provas e trabalhos</td>
+  </tr>
+  <tr>
+    <td>Nosso produto</td>
+    <td>Visa tornar o ensino algo mais prazeroso para o professor e para o aluno, preparando ele para o mercado de trabalho.</td>
+  </tr>
+</table>
  
-#### 3.1.3 Aplicação de conceitos:
+<a name="stakeholders"></a>
+## 3. Descrição dos Envolvidos e dos Usuários
  
-* Aplicação do conhecimento (conceitos) adquiridos por meio da resolução de situações problemas ou cenários relevantes e presentes na prática profissional diária do estudante, ou seja problemas reais que ele pode enfrentar, preparando eles para o que o mercado cobra, deve ocupar a maior parte da carga horária.
+### 3.1 Resumo dos Envolvidos
  
-* Conclui-se, assim, um módulo ou unidade educacional em TBL.
+|Nome|Descrição|Responsabilidade|Representante|
+|:---|:-------|:----------------|:------------|
+|Scrum master|Gerenciam o projeto e a equipe|Elaboram os planos de projeto, Monitoram o andamento do projeto, Revisam o projeto, Auxiliam a equipe de desenvolvimento a seguir a metodologia|Victor Arnaud|
+|Time|Desenvolvem o sistema|Documentação e código|Victor Arnaud|
+|Product owner|Requisitou o sistema|Fornece e valida os requisitos do sistema, avalia o andamento do produto a cada release e tem um acompanhamento constante do projeto.|Elaine Venson, Cristiane Soares Ramos|
  
-Tem-se também no meio do semestre e no final dele **avaliação em pares**, cada integrante da equipe irá avaliar os outros integrantes da equipe, será disponibilizado uma pontuação máxima para cada membro distribuir entre os outros membros da equipe e um campo para dizer o porque da pontuação podendo inserir feedback para o colega de equipe, essa avaliação não precisa se identificar ela será anônima e a pontuação fará parte da nota individual de cada membro da equipe.
+### 3.2 Resumo dos Usuários
  
-Por exemplo tem 5 membros na equipe, então cada membro terá 100 pontos para distribuir entre os 5 membros, logo pode dar 20 pontos para cada se todos trabalharam de forma igual ou se um membro trabalhou menos de 10 pontos a ele e 30 para o que trabalhou mais, no final soma-se os pontos de cada membro e se der 100 ponto o membro ganha nota máxima, se passar de 100 ele ganha nota máxima mas um bônus, e se tiver menos de 100 ganha a nota proporcional à pontuação.
-
-<a name="profiles"></a>
-## 4. Usuários do sistema
-
-* **Professor**: Responsável pelo gerenciamento das disciplinas e alunos usando o sistema. O professor também é responsável por criar e gerenciar listas.
-
-* **Estudantes**: Responsável por responder IRATs e RATs e fazer a prova prática.
-
-<a name="features"></a>
-## 5. Funcionalidades
-
-Nesta seção, os recursos do sistema serão descritos usando uma abordagem de alto nível. Esta seção não está focada em descrever o design.
+|Nome|Descrição|
+|:---|:-------|
+|Professores|Pessoas que procuram um meio para melhorar o ensino e preparar seus alunos para o mercado.|
+|Alunos|Pessoas que procurar aperfeiçoar seus conhecimento e se preparar para o mercado|
  
-* **Administrar alunos**: O professor pode confirmar os alunos que solicitaram o acesso ao sistema, remover estudantes do sistema, gerenciar notas e dados dos alunos, para cada classe. Isso estará disponível em uma única página, visível apenas para o professor.
+### 3.3 Ambiente do Usuário
  
-* **Criar conta**: O aluno pode criar uma conta no sistema usando como entrada a matrícula da UnB, senha e disciplina disponibilizada pelos professores. Caso um aluno se cadastre, o professor pode ou não aceitar o aluno no sistema. O professor ao se cadastrar não precisa especificar a disciplina, já que é ele quem cria.
+O software poderá ser utilizado por meio de navegadores como:
  
-* **Gerenciar dados pessoais**: O usuário poderá editar sua senha e dados pessoais do usuário conforme necessário.
+* Google Chrome;
+* Mozilla Firefox;
  
-* **Criar avaliação IRAT/RAT**: O professor pode criar uma avaliação para um problema que está sendo discutido nas aulas. Cada avaliação pode ter um número considerável de perguntas a serem respondidas, dependendo de cada situação. Então, o professor pode mudar a disponibilidade da lista, permitindo que os alunos vejam ou não a lista. A avaliação terá dois modos e um tempo para resolver cada um, o primeiro modo será o IRAT que será de múltipla escolha tendo 4 opções e teŕa distribuição de pontos de 1 até 4, podendo distribuir em cada elemento da questão, porém só terá um item certo dos 4, o resultado será a somatória de pontos dos itens corretos da avaliação, acabando o tempo irá ter o segundo modo que é a avaliação em grupo RAT que somente um dos membros do grupo irá responder, será também múltipla escolha porém de raspadinhas quando uma opção for raspada irá mostrar o feedback se acertou ou errou e o porque disso, não podera voltar atrás em alguma questão já que quando raspado o sistema bloqueia as outras opções.
+Pode ser usado tanto em dispositivos móveis como em desktops.
  
-* **Responder avaliação**: Os alunos podem selecionar a avaliação a ser respondida. Cada aluno então responderá a uma avaliação em um modo IRAT com caixa de tempo. Uma vez que deu a  hora, todas as questões restantes serão invalidadas e a lista mudará seu modo para RAT. Neste modo, apenas um de cada grupo de alunos responderá à lista usando o sistema. Cada grupo irá colaborar para encontrar uma resposta para escolher do sistema.
+Futuramente terá aplicativos tanto em IOS quanto em Android do TBL.
  
-* **Mostrar estatísticas**: O professor terá acesso a uma lista de estatísticas de cada lista que foi publicada e respondida, como um gráfico das perguntas acertadas e falhadas para que o professor tenha uma ideia de onde ele deve focar mais, a média de notas dos alunos no IRAT, a média de notas dos grupos no RAT.
+### 3.4 Perfis dos Usuários
  
-* **Mostrar notas**: Os alunos assim que terminar as avaliações terá suas notas publicadas automaticamente pelo sistema, que contabiliza a pontuação de cada avaliação, o RAT será uma para o grupo todo e o IRAT. Já o trabalho prático a nota será inserida pela professora devido ao trabalho entregue, a nota final será calculado automaticamente e disponibilizado em uma tabela para os alunos mostrando somente a matrícula.
+<table>
+  <tr>
+    <td colspan="2"><b>Professores.</b></td>
+  </tr>
+  <tr>
+    <td>Representantes:</td>
+    <td>Professores</td>
+  </tr>
+  <tr>
+    <td>Descrição:</td>
+    <td>Pessoas que busca melhorar o ensino e a forma de avaliação das escolas e universidades.</td>
+  </tr>
+  <tr>
+    <td>Responsabilidades:</td>
+    <td>gerenciamento das disciplinas e alunos usando o sistema. O professor também é responsável por criar e gerenciar listas e avaliações.</td>
+  </tr>
+  <tr>
+    <td>Critérios de Sucesso:</td>
+    <td>Permite que os alunos possam aprender de uma maneira mais ativa e colaborativa</td>
+  </tr>
+  <tr>
+    <td>Envolvimento:</td>
+    <td>Alto</td>
+  </tr>
+</table>
  
-* **Ranking**: Cada usuário no sistema pode ver uma página de ranking, que apresenta o desempenho geral da classe usando um método de classificação. Então, esta página pode ser filtrada para mostrar uma classificação para cada lista, o rank será apena para os grupos tendo uma competição entre eles, assim que terminar o semestre o grupo primeiro do rank será inserido no hall da fama da disciplina, que todo semestre vai ter um grupo inserido para servir de exemplo.
+<table>
+  <tr>
+    <td colspan="2"><b>Alunos.</b></td>
+  </tr>
+  <tr>
+    <td>Representantes:</td>
+    <td>Alunos</td>
+  </tr>
+  <tr>
+    <td>Descrição:</td>
+    <td>Pessoas que queiram aprender e se preparar para o mercado de trabalho de forma colaborativa e não competitiva</td>
+  </tr>
+  <tr>
+    <td>Responsabilidades:</td>
+    <td>Fazer todas as atividades relacionadas ao TBL.</td>
+  </tr>
+  <tr>
+    <td>Critérios de Sucesso:</td>
+    <td>Aprender as disciplinas e se sentir preparado para atuar no mercado.</td>
+  </tr>
+  <tr>
+    <td>Envolvimento:</td>
+    <td>Alto</td>
+  </tr>
+</table>
+ 
+### 3.5 Principais necessidades dos usuários ou dos envolvidos
+ 
+|Necessidade|Prioridade|Preocupações|Solução Proposta|Solução Atual|
+|:----------|:--------:|:-----------|:---------------|:------------|
+|Gerenciar as aulas|Alta|Consegui gerenciar as aulas através do TBL|Software que ajude na aplicação da metodologia|Ensino com pouca participação do aluno e avaliação ineficiente do conhecimento dos alunos.|
+|Aprender disciplinas|Alta|Os alunos devem sair das universidades preparados para o mercado de trabalho e das escolas preparados para a universidade|Software que faça o aluno ser mais ativo nas aulas e aprenda a trabalhar em equipe|Alunos pouco preparados para o mercado de trabalho|
+ 
+###  3.6 Alternativas e concorrência
+ 
+Não foi encontrada nenhum site que automatiza as tarefas do Team Based Learning, apenas artigos, livros e sites ensinando como aplicar o TBL dentro das universidades e escolas usando apenas papel e caneta.
