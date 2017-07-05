@@ -7,6 +7,7 @@
 1. <a href="#stakeholders">Descrição dos Envolvidos e dos Usuários</a>
 1. <a href="#produto">Visão Geral do Produto</a>
 1. <a href="#restricoes">Restrições</a>
+1. <a href="#qualidade">Requisitos de qualidade</a>
  
 <a name="introducao"></a>
 ## 1. Introdução
@@ -58,7 +59,7 @@ IMAGEM DO FISHBONE
     <td colspan="2"><b>Descrição do problema</b></td>
   </tr>
   <tr>
-    <td>O problema seria:</td>
+    <td>O problema seria</td>
     <td>forma ineficiente de ensino e avaliação do conhecimento do aluno.</td>
   </tr>
   <tr>
@@ -200,3 +201,53 @@ Futuramente terá aplicativos tanto em IOS quanto em Android do TBL.
 ###  3.6 Alternativas e concorrência
  
 Não foi encontrada nenhum site que automatiza as tarefas do Team Based Learning, apenas artigos, livros e sites ensinando como aplicar o TBL dentro das universidades e escolas usando apenas papel e caneta.
+
+<a name="produto"></a>
+## 4. Visão Geral do Produto
+ 
+### 4.1 Perspectiva do produto
+ 
+Este sistema tem como objetivo inovar a forma como as empresas obtêm informações relevantes das pessoas e serve também como uma forma rápida de divulgar o trabalho.
+ 
+Este sistema tem como objetivo inovar a forma como as escolas/universidades ensinam seus alunos através do TBL, fazendo com que eles tenham uma preparação mais adequada para atuar no mercado, tendo a participação ativa dos alunos e aprimorando seu trabalho em equipe.
+ 
+### 4.2. Recursos do Produto
+ 
+|Recurso|Descrição|
+|:-----:|:--------|
+|Autenticação de usuário|O usuário pode cadastrar, logar e deslogar do sistema a qualquer momento|
+|Perfil|O usuário pode atualizar suas informações pessoais|
+|TBL|Usuário utilizar de todos os benefícios da metodologia do TBL|
+|Rank|Rank de grupos e Hall da Fama por semestre dos grupos que ficarem em primeiro lugar|
+|Relatório|O professor terá um dashboard com gráficos de desempenho dos alunos nas avaliações passadas|
+ 
+<a name="restricoes"></a>
+## 5. Restrições
+ 
+### 5.1 Restrições de implementação
+ 
+A proposta do serviço ofertado que é abrangida nesse documento, envolve a utilização de certos recursos que necessitam de um navegador. De modo que tais recursos implicam em certas limitações do produto, estas limitações seriam:
+ 
+* O usuário deve dispor de um provedor de internet;
+* O usuário deve dispor de um navegador;
+ 
+Futuramente o software também estará disponível em IOS e Android, logo o usuário deve dispor também de um telefone Android ou IOS.
+ 
+### 5.2 Restrições de confiabilidade
+ 
+O sistema deve ter cobertura de testes - mínimo de 90%;
+ 
+<a name="qualidade"></a>
+## 6 Requisitos de Qualidade
+ 
+* **Arquitetura**: O sistema deve seguir a arquitetura MVC - Model-View-Controller.
+ 
+* **Suportabilidade**: O sistema poderá ser acessado em computadores pessoais - notebook, desktop – utilizando-se de um serviço de internet. Sendo uma aplicação Web compatível com os principais sistemas operacionais (Linux, Mac, Windows), acessada através do browser ou então através do navegador de um dispositivo móvel.
+ 
+* **Qualidade**: O sistema deve seguir uma folha de estilo a ponto de o código ser legivel e de fácil manutenção, tendo como base boas práticas de programação, o sistema deve ter baixo acoplamento e alta coesão além de ser modularizado focando na flexibilidade e manutenção do mesmo.
+ 
+* **Usabilidade**: O sistema deve ser responsivo, adaptando-se à plataforma que o usuário estiver utilizando e o design deve ser fácil de usar e aprender e seguir todos as heurísticas de usabilidade.
+ 
+* **Desempenho**: Por ser um sistema web o software necessita de uma conexão estável com a internet para seu funcionamento. A velocidade da internet tem impacto direto no desempenho da aplicação, sendo necessário uma velocidade suficiente para processar as informações e executar as funcionalidades do sistema.
+ 
+* **Segurança**: O sistema deve se comprometer em apresentar informações confiáveis para o usuário do sistema, entretanto dependerá diretamente dos demais usuários, uma vez que o conteúdo apresentado será de autoria destes e o sistema deve apresentar uma boa percentagem de cobertura de testes e bastante encapsulamento de código, além de ter um sistema de autenticação seguro e eficiente.
