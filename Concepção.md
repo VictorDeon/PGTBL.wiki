@@ -12,27 +12,27 @@ Ideias para o aplicativo
 
 4. **Gamificação** - Rank, pontuação, level ...
 
-5. Sistema totalmente testado para evitar erros futuros (teste unitario, integração, usabilidade, stress e etc...)
+5. Sistema totalmente testado para evitar erros futuros (teste unitário, integração, usabilidade, stress e etc...)
 
 6. Utilização de boas práticas de programação, principalmente folha de estilo.
 
 7. Documentação bem feita
 
-8. Sistema de notifição pelo software e por email
+8. Sistema de notificação pelo software e por email
 
 9. Sistema de permissões eficiênte
 
 11. Para disciplinas de exatas aplicação de **data sciense**
 
-10. Criação de uma API para o backend utilizando Django Rest Framework para desacoplar do frontend que será utilizando o framework Angular2 da google podendo muda-lo e reaproveitar o backend
+10. Criação de uma API para o backend utilizando Django Rest Framework para desacoplar do frontend que será utilizando o framework Angular2 da google podendo mudá-lo e re-aproveitar o backend
 
-11. Criação de apps multiplataformas para  o software utilizando a tecnologia NativeScript do framework da Google Angular2
+11. Criação de apps multiplataforma para  o software utilizando a tecnologia NativeScript do framework da Google Angular2
 
 12. Aplicações de padrões de projeto para organização do mesmo utilizando as boas práticas de orientação a objeto definidas pelo SOLID e GRASPs
 
 13. Automatizar processos de deploy utilizando Docker e TravisCI
 
-14. Utilizar de ferramentas de analise estática como Codeclimate para analisar a qualidade do código, bloqueando novas funcionalidades caso não siga a folha de estilo corretamente.
+14. Utilizar de ferramentas de análise estática como Codeclimate para analisar a qualidade do código, bloqueando novas funcionalidades caso não siga a folha de estilo corretamente.
 
 15. Avaliação da segurança do software utilizando técnicas de ethical hacker
 
