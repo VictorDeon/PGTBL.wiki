@@ -9,7 +9,7 @@ Trata-se de uma estratégia reconhecida para compreender as interações entre a
 |**Objetivo**|Descrever como funciona o registro do professor e do aluno no software|
 |**Atores**|Professor e Aluno|
 |**Recursos**|Software|
-|**Episódios**|O professor e o aluno entra na url do software, cadastra sua conta, com seus dados pessoais como nome, email, identificador único, no caso do aluno é a matrícula e universidade, com isso o sistema irá devolver a conta para que o professor ou o aluno passa logar no sistema|
+|**Episódios**|O professor e o aluno entra na url do software, cadastra sua conta, com seus dados pessoais como nome, email, identificador único, no caso do aluno é a matrícula e universidade, com isso o sistema irá devolver a conta para que o professor ou o aluno passa logar no sistema.|
  
 ### Cenário 02
  
@@ -20,7 +20,7 @@ Trata-se de uma estratégia reconhecida para compreender as interações entre a
 |**Objetivo**|Descrever como funciona a criação da disciplina pelo professor no software e suas turmas|
 |**Atores**|Professor|
 |**Recursos**|Software|
-|**Episódios**|O professor autenticado no sistema irá criar a disciplina com suas respectivas turmas que irá ministrar aula e disponibilizar para que os alunos se cadastre e usufruir do TBL|
+|**Episódios**|O professor autenticado no sistema irá criar a disciplina com suas respectivas turmas que irá ministrar aula e disponibilizar para que os alunos se cadastre para usufruir do TBL|
  
 ### Cenário 03
  
