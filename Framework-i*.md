@@ -14,7 +14,7 @@ Podemos ler suas dependências da seguinte forma: Ator1 depende do ator2 para at
  
 De acordo com a legenda os atores são divididos em 3 que são os agentes, posições e papeis, no caso um agente ocupa uma posição e realiza um papel, tendo como relação de dependência as metas, tarefas, recursos e _softgoals_
 
-_Softgoals_ são os requisitos não funcionais definido no [[NFR]]
+_Softgoals_ são os requisitos não funcionais definido no [[Framework NFR]]
  
 ## Modelo SD (modelo de dependências estratégicas)
  
