@@ -4,7 +4,7 @@
 #### Elicitação:
 
 * [[5W2H]]
-* [[Concepção]]
+* [[Técnicas de elicitação]]
 * [[Cenários]]
 * [[Léxico]]
 * [[Canvas]]
