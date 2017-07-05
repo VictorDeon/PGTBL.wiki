@@ -19,7 +19,7 @@
 O foco principal da sprint 01 foi dar o pontapé inicial no projeto e tinha como objetivo a documentação do projeto
 
 <a name="fechamento" /></a>
-## 2. Fechamento da Sprint
+## 2. Fechamento da Sprint e Revisão
 
 ### 2.1 Legenda:
 
@@ -28,8 +28,9 @@ O foco principal da sprint 01 foi dar o pontapé inicial no projeto e tinha como
 
 ### 2.2 Status das Histórias de usuário
 
-![issues1](https://cloud.githubusercontent.com/assets/14116020/23112956/59087b08-f713-11e6-84b4-160f0fd66d16.png)
-![issues2](https://cloud.githubusercontent.com/assets/14116020/23112953/5904a0d2-f713-11e6-9bcd-568ba793ed2d.png)
+
+|Issue|Condição|
+|:---------------|:---------------|
 
 ### 2.3 Pontuação
 
