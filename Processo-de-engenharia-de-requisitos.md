@@ -1,10 +1,9 @@
-# Processo de Engenharia de Requisitos
-
 ## Histórico de versões
 
 |Data|Versão|Descrição|Autor|
 |:----------:|:---:|:------------------------|:------------------------------------------------:|
 |04/07/2017|0.1.0|Gerando o processo de engenharia de requisitos|[Victor Arnaud](https://github.com/VictorArnaud)|
+|05/07/2017|1.0.0|Processo pronto|[Victor Arnaud](https://github.com/VictorArnaud)|
 
 ## Abordagem
 
