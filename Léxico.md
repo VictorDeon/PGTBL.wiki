@@ -1,10 +1,3 @@
-## Histórico de versões
-
-|Data|Versão|Descrição|Autor|
-|:----------:|:---:|:------------------------|:------------------------------------------------:|
-|04/07/2017|0.1.0|Gerando os léxicos e a estrutura do arquivo|[Victor Arnaud](https://github.com/VictorArnaud)|
-|05/07/2017|1.0.0|Primeira versão dos léxicos|[Victor Arnaud](https://github.com/VictorArnaud)|
-
 ## Definição
 
 O principal objetivo dos léxicos é a identificação de palavras ou frases peculiares ao meio social da aplicação sob estudo.
