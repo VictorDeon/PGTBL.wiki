@@ -1,15 +1,12 @@
 # MER - Modelo Entidade Relacionamento
 
-## Controle de versão
+O Modelo Entidade Relacionamento (também chamado Modelo ER, ou simplesmente MER), como o nome sugere, é um modelo conceitual utilizado na Engenharia de Software para descrever os objetos (entidades) envolvidos em um domínio de negócios, com suas características (atributos) e como elas se relacionam entre si (relacionamentos).
 
-|Data|Versão|Descrição|Autor|
-|:--:|:----:|:--------|:----------|
-|28/06/2017|0.1.0|Versão Inicial|[Victor Arnaud](https://github.com/VictorArnaud)|
-|04/07/2017|0.2.0|Definição e melhorias|[Victor Arnaud](https://github.com/VictorArnaud)|
+Em geral, este modelo representa de forma abstrata a estrutura que possuirá o banco de dados da aplicação. Obviamente, o banco de dados poderá conter várias outras entidades, tais como chaves e tabelas intermediárias, que podem só fazer sentido no contexto de bases de dados relacionais.
 
-## Definição
+A partir das informações obtidas, esse modelo conceitual será utilizado para orientar o desenvolvimento propriamente dito, fornecendo informações sobre os aspectos relacionados ao domínio do projeto em questão.
 
-O TBL será um software para melhorar a forma de avaliação em disciplinas em universidade/escolas, tendo como foco o trabalho em equipe, com isso a cada semana o aluno terá uma base de conteúdo para estudar para fazer uma avaliação individual, em grupo e um trabalho prático em grupo aplicando os conhecimentos adquiridos, o objetivo é que o software seja extensivel a qualquer disciplina.
+[devmedia](http://www.devmedia.com.br/modelo-entidade-relacionamento-mer-e-diagrama-entidade-relacionamento-der/14332)
 
 ## Entidades e Atributos
 
