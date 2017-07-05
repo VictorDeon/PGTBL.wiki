@@ -1,4 +1,4 @@
-## Planejamento da sprint 01
+## Sumário
 
 1. <a href="#objetivos">Objetivos.</a>
 1. <a href="#tamanho">Tamanho da sprint</a>
