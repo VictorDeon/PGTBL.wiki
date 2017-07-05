@@ -33,7 +33,7 @@ A milestone correspondente a esta sprint se encontra <a href="">aqui</a>.
 
 * Histórias Técnicas
 
-  * [#X](../issues/X) - Nome da issue</a>
+  * [#X](../issues/X) - Nome da issue
 
 <a name="pontuacao" /></a>
 ## Pontuação da sprint
