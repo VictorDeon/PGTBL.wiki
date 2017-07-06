@@ -42,7 +42,7 @@ Os pacotes do backend signficativos são:
 
 ### 2.3 Modelo
 
-DIAGRAMA QUE REPRESENTE A ARQUITETURA
+![arquitetura](https://user-images.githubusercontent.com/14116020/27890244-cdb9fd22-61c7-11e7-9b1d-2c3f2827e531.png)
 
 ## 3 Qualidade
 
