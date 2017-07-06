@@ -3,8 +3,6 @@
 1. [Técnicas de programação](#tecprog)
 2. [Comentários e Docstrings](#comentarios)
 3. [Clean Code](#cleancode)
-4. [Exemplo de um código bem feito](#exemplo)
-
 
 <a name="tecprog"></a>
 ## 1. Técnicas de programação
