@@ -2,16 +2,10 @@
 
 * [Boas práticas de programação](tecprog)
 * [SOLID](solid)
-* [PEP8 - Python](#pep8)
-  - [Indentação](#identacao)
-  - [Tabulação](#tabulacao)
-  - [Comprimento máximo de linhas](#linhas)
-  - [Linhas em branco](#branco)
-  - [Imports](#imports)
-  - [Expressões](#expressoes)
-  - [Argumentos](#argumentos)
-  - [Múltiplos comandos](#comandos)
-  - [Armazenamento de funções](#funcoes)
+* [PEP8](pep8)
+* [Code clean](#cleancode)
+* [Testes](#testes)
+* [Debbuging](#debbuging)
 
 <a name="pep8"></a>
 ## PEP 8
