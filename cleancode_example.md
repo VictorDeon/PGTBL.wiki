@@ -1,5 +1,12 @@
 # Exemplo das técnicas especificadas
 
+* [Arquivo principal](#main)
+* [Arquivo de exceções](#validations)
+* [Arquivo Erastotenes que o cliente terá acesso](#generator)
+* [Arquivo com a parte lógica do Erastotenes](#calculator)
+* [Arquivo com os testes unitários](#tests)
+
+<a name="main"></a>
 ## Arquivo principal: main.py
 
 ```py
@@ -25,6 +32,7 @@ if __name__ == '__main__':
     main()
 ```
 
+<a name="validations"></a>
 ## Arquivo de exceções: validations_exception.py
 
 ```py
@@ -41,6 +49,7 @@ class InvalidInsertedNumberException(Exception):
         Exception.__init__(self, "Inserted number must be integer and greater than 2")
 ```
 
+<a name="generator"></a>
 ## Arquivo principal do Erastotenes que o cliente terá acesso: prime_numbers_generator.py
 
 ```py
@@ -82,7 +91,8 @@ class PrimeNumbersGenerator(object):
         return prime_numbers_calculator.calculate()
 ```
 
-## Arquivo com a parte lógica do Erastotenes: 
+<a name="calculator"></a>
+## Arquivo com a parte lógica do Erastotenes: prime_numbers_calculator.py
 
 ```py
 from eratostenes.validations_exception import InvalidInsertedNumberException
@@ -175,6 +185,7 @@ class PrimeNumbersCalculator(object):
         return potential_prime_list
 ```
 
+<a name="tests"></a>
 ## Testes do sistema: /tests/test_prime_number_generator.py
 
 ```py
