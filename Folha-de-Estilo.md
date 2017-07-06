@@ -6,224 +6,264 @@
 
 ## 1. Formatação do Código
 
-### 1.1 Indentação
+#### 1.1 Indentação
 
-Use o padrão usado pelo "Python-mode" do Emacs: 4 espaços por nível de indentação. Para código realmente antigo que você não quer bagunçar, você pode continuar a usar 8 espaços. O Python-mode automaticamente detecta o nível de indentação predominante em um arquivo e segue este padrão.
+* 4 espaços por nível de identação.
 
-### 1.2 Tabulações ou espaços
+#### 1.2 Tabulações ou espaços
 
-Nunca misture tabulações e espaços. A forma mais popular de indentar código em Python é somente com espaços. A segunda forma mais popular é somente com tabulações. Código com uma mistura dos dois deve ser convertido para usar somente espaços. (No Emacs, selecione o buffer inteiro e digite ESC-x untabify). Passando a opção -t para o interpretador Python, faz com que ele emita avisos sobre código que misture ilegalmente tabulações e espaços. Com -tt esses avisos se tornam erros. Essas opções são altamente recomendadas! Para projetos novos, recomenda-se usar somente espaços. Muitos editores têm opções para tornar isso mais fácil.
+* Nunca misture tabulações e espaços.
 
-### 1.3 Comprimento máximo de linhas
+* A forma mais popular de indentar código em Python é somente com espaços.
 
-Ainda há por aí muitos monitores limitados a linhas de 80 colunas (além disso, limitando as janelas a 80 caracteres, permite ter várias janelas abertas, lado a lado). As quebras de linha padrão nesses monitores é horrível, portante, limite todas as linhas a um máximo de 79 caracteres. (o Emacs quebra as linhas que têm exatamente 80 caracteres). Para longos blocos de texto (docstrings ou comentários), limitar o comprimento a 72 colunas é recomendado.
+#### 1.3 Comprimento máximo de linhas:
 
-A melhor maneira de continuar linhas longas é usando a continuação implícita, entre parênteses, colchetes e chaves. Se necessário, você pode adicionar um par extra de parênteses em volta de uma expressão, mas, às vezes, uma barra invertida fica melhor. Tome o cuidado de indentar a linha adequadamente. O Python-mode do Emacs faz isso automaticamente. Exemplo: 
+* Limite de linhas de 79 colunas ou caracteres.
+
+* Caso algo passe de 80, quebre com uma barra invertida **\** e continue na linha de baixo no mesmo nível de identação.
 
 ```py
     class Rectangle(Blob):
 
-        def __init__(self, width, height,
-                     color='black', emphasis=None, highlight=0):
+        def __init__(self, width, height, color='black',
+                     emphasis=None, highlight=0):
+
+            
             if width == 0 and height == 0 and \
                color == 'red' and emphasis == 'strong' or \
                highlight > 100:
+
                 raise ValueError, "sorry, you lose"
+
             if width == 0 and height == 0 and (color == 'red' or
                                                emphasis is None):
+
                 raise ValueError, "I don't think so"
+
             Blob.__init__(self, width, height,
                           color, emphasis, highlight)
 ```
 
-### 1.4 Linhas em branco
+* Tente ao máximo armazenar condicionais complexos ou fluxos complexos em variáveis ou métodos para simplifica-lá.
 
-Separe funções e definições de classe com duas linhas em branco. Métodos dentro de uma classe devem ser separados com uma única linha em branco. Linhas extras podem ser usadas (esporadicamente) para separar grupos de funções relacionadas e podem ser omitidas entre grupos relacionados de linhas, como por exemplo, métodos que sejam sobrescritas em subclasses. Quando linhas em branco são usadas para separar métodos, deve haver também uma linha em branco entre a linha 'class' e o primeiro método da classe. Use linhas em branco para separar blocos lógicos dentro de métodos e funções. Python aceita o caractere control-L (^L) como espaço em branco; o Emacs (e algumas ferramentas de impressão) tratam esses caracteres como quebra de página, então você pode usá-los para separar páginas de seções relacionadas no seu arquivo. 
+#### 1.4 Linhas em branco
 
-### 1.5 Import
+* Separe funções e definições de classe com duas linhas em branco.
 
-Imports devem sempre ser feitos em linhas separadas, por exemplo: 
+* Métodos dentro de uma classe devem ser separados com uma única linha em branco.
 
-incorreto: 
+* Quando linhas em branco são usadas para separar métodos, deve haver também uma linha em branco entre a linha 'class' e o primeiro método da classe ou seus atributos.
+
+* Use linhas em branco para separar blocos lógicos dentro de métodos e funções.
+
+#### 1.5 Import
+
+* Imports devem sempre ser feitos em linhas separadas, por exemplo: 
 
 ```py
 # incorreto
 import sys, os
-```
 
-correto: 
-
-```py
 # correto
 import sys
 import os
-```
-
-Mas não há problema algum em usar:
-
-```py
 from types import StringType, ListType
 ```
 
-Imports devem ser sempre colocados no topo do arquivo, logo depois de quaisquer comentários ou docstrings, e antes de constantes ou globais. Eles devem ser agrupados seguindo a ordem:
+* Imports devem ser sempre colocados no topo do arquivo, logo depois de quaisquer comentários ou docstrings, e antes de constantes ou globais. Eles devem ser agrupados seguindo a ordem:
 
-1. módulos da biblioteca padrão
-2. módulos grandes relacionados entre si (por exemplo, todos os módulos de e-mail usados pela aplicação)
-3. módulos específicos da aplicação 
+  1. módulos da biblioteca padrão
+  2. módulos grandes relacionados entre si (por exemplo, todos os módulos de e-mail usados pela aplicação)
+  3. módulos específicos da aplicação 
 
-Você deve colocar uma linha em branco separando cada grupo de módulos.
-
-Quando importar uma classe de um módulo de mesmo nome, não há problemas em usar:
+* Quando importar uma classe de um módulo de mesmo nome, não há problemas em usar:
 
 ```py
 from MyClass import MyClass
 from foo.bar.YourClass import YourClass
 ```
 
-No entanto, se isso causar conflitos com nomes, use: 
+* No entanto, se isso causar conflitos com nomes, use, mas somente se tiver conflito: 
 
 ```py
 import MyClass
 import foo.bar.YourClass
 ```
 
-### 1.6 Espaços em expressões e instruções
-
-Guido odeia espaços nos seguintes lugares:
-
-Imediatamente antes e após parêntese, colchete ou chave, como em: 
+#### 1.6 Espaços em expressões e instruções
 
 ```py
-spam( ham[ 1 ], { eggs: 2 } )
-```
+# Errado:
+food_list( meat[ 1 ], { eggs: 2 } )
+if x == 4 :
+if(x == 4):
+food_list (1)
+dictionary ['key'] = my_list [index]
+x             = 2
+long_variable = 3
 
-Sempre escreva assim:
-
-```py
-spam(ham[1], {eggs: 2})
-```
-
-Logo antes de uma vírgula, ponto-e-vírgula ou dois-pontos: 
-
-```py
-if x == 4 : print x , y ; x , y = y , x
-```
-
-Sempre escreva assim:
-
-```py
-if x == 4: print x, y; x, y = y, x
-```
-
-Logo antes do parêntese que abre a lista de argumentos de uma função, como em: 
-
-```py
-spam (1)
-```
-
-Sempre escreva:
-
-```py
-spam(1)
-```
-
-Imediatamente antes da chave que abre um índice, como em: 
-
-```py
-dict ['key'] = list [index]
-```
-
-Sempre escreva:
-
-```py
-dict['key'] = list[index]
-```
-
-Mais do que um espaço em volta de algum operador, para alinhar os operandos: 
-
-```py
-x             = 1
-y             = 2
+# Certo:
+food_list(meat[1], {eggs: 2})
+if x == 4:
+if x == 4:
+food_list(1)
+dictionary['key'] = my_list[index]
+x = 2
 long_variable = 3
 ```
 
-Escreva:
+#### 1.7 Expressões
+
+* Sempre circunde os seguintes operadores binários com um único espaço de cada lado: $=, ==, <, >, !=, <>, <=, >=, in, not in, is, and, or, not$
+
+* Para qualquer operação de $+, -, /, *, //, %, ...$ use espaços entre os operadores.
+
+* Não use espaços entre o parentese  e a operação ou entre parenteses aninhados: $((x * y) + (x + y))$
+
+* Para expressões com parenteses $((x - y) * (x * y)) / (x + y)$ use espaço entre um parente e outro.
+
+* Use sempre variáveis em minúsculo (x) evite misturar x com X.
+
+* Exemplo de uma boa expressão:
 
 ```py
-x = 1
-y = 2
-long_variable = 3
+x = ((x + y) * (x * z)) / ((x // 2 - x % 2) + y)
 ```
 
-### 1.7 Outras recomendações
+#### 1.8 Argumentos
 
-Sempre circunde os seguintes operadores binários com um único espaço de cada lado: =, ==, <, >, !=, <>, <=, >=, in, not in, is, and, or, not
+* Não use espaços ao redor do sinal de igual (=) quando usado para indicar um valor padrão de um argumento. 
 
-Use o seu julgamento na hora de inserir espaços entre operadores aritméticos. Exemplos: 
+* Use espaço entre uma virgula e o próximo argumento
 
 ```py
-i = i+1
-submitted = submitted + 1
-x = x*2 - 1
-hypot2 = x*x + y*y
-c = (a+b) * (a-b)
-c = (a + b) * (a - b)
+# Errado:
+def subtration(x,y = 0):
+    return x - y
+
+# Certo:
+def subtration(x, y=0):
+    return x - y
 ```
 
-Não use espaços ao redor do sinal de igual (=) quando usado para indicar um valor padrão de um argumento. Faça assim, por exemplo: 
+### 1.9 Múltiplos comandos:
+
+* Não use múltiplos comandos na mesma linha
 
 ```py
-def complex(real, imag=0.0):
-    return magic(r=real, i=imag)
-```
-
-### 1.8 Múltiplos comandos na mesma linha são desencorajados: 
-
-Não faça:
-
-```py
-if foo == 'blah': do_blah_thing()
+# Errado:
+if name == 'joao': do_something()
 do_one(); do_two(); do_three()
-```
 
-E sim:
-
-```py
-if foo == 'blah':
-    do_blah_thing()
+# Certo:
+if name == 'joao':
+    do_something()
 
 do_one()
 do_two()
 do_three()
 ```
 
+* Para inserir uma função em outra função, evite usar o lambda a menos que seja uma expressão muito simples e se usar armazene em uma variável antes.
+
+```py
+# Certo:
+def subtration(x, y):
+    return x - y
+
+sum = (lambda x, y: x + y)
+
+def math(subtration(x, y), sum(x, y), ...):
+   # Implementação
+```
+
+* Para casos do range(inicio, fim, incremento) use uma variável para armazenar o fluxo e use constantes para armazenar os número mágicos:
+
+```py
+INITIAL = 0
+END = 20
+INCREMENT = 2
+numbers = range(INITIAL, END, INCREMENT)
+for number in numbers:
+    print(number, end=' ')
+```
+
 <a name="comentarios"></a>
 ## 2. Comentários
 
-Comentários que contradizem o código são piores do que nenhum comentário. Sempre tenha como prioridade manter os comentários atualizados com as mudanças no código! Comentários devem sempre ser frases completas e sua primeira letra deve ser maiúscula, a menos que ele comece com um identificador que começa com uma letra minúscula.
+```py
+# Correct
+# wrong
+#Wrong
+#wrong
+```
+* **Comentar linha individual**:
 
-Se um comentário for curto, o ponto final deve ser omitido. Comentários grandes normalmente consistem de um ou mais parágrafos e sentenças completas, estas sim devem terminar com ponto.
+  - Quando a linha de código é extremamente complicada e não há como simplificar
+  - Quando registrar um erro já ocorrido em uma linha
 
-Você deve usar dois espaços depois do ponto final de uma frase, permitindo que o Emacs ajuste a linha de maneira consistente.
+```py
+# This line do this...
+```
 
-Programadores de países que não têm o inglês como língua nativa: escrevam seus comentários em inglês, a menos que você tenha 120% de certeza de que o código jamais será lido por pessoas que não falam sua língua.
+* **Comentar paragrafo de código**:
 
-Comentários em bloco devem ser indentados no mesmo nível do código a que se referem. Cada linha deve começar com # e um espaço (a menos que o texto dentro do comentário seja indentado). Parágrafos dentro de um bloco devem ser separados por uma linha contendo uma única tralha #. O bloco inteiro deve ser separado por uma linha em branco no topo e embaixo.
+  - No máximo duas linhas e escreve o por que em vez de como,
+  - Utilize o comentário para preparar o leitor para o que vem a seguir,
+  - Se for por motivo de performace, deixe claro o beneficio
 
-Comentários na mesma linha devem ser usados esporadicamente. Devem ser separados do comando por pelo menos dois espaços. Como outros comentários, devem começar com uma tralha e um espaço. Não faça comentários em coisas óbvias. Eles distraem mais do que ajudam.
+* **Comentar declaração de variáveis**:
+
+  - Descrever aspectos da variável que o nome não consegue representar,
+  - Por exemplo, unidade de medida, o intervalo permitido para valores númericos, documentar variáveis globais
+  - Devem ser separados da variável por pelo menos dois espaços.
+
+* **Comentar estruturas de controle**:
+
+    - Para estruturas de decisão como if e case, pode-se comentar o motivo da decisão e um resumo do resultado obtido,
+    - No caso de loops, pode ser indicado o seu propósito, inclua sempre antes da estrutura de controle
+
+* Sempre tenha como prioridade manter os comentários atualizados com as mudanças no código, e sempre comente em ingles!
 
 <a name="docstring"></a>
 ## 3. Docstrings
 
-Escreva docstrings para todo módulo, função, classe e método público. Elas não são necessárias para métodos "privados", mas é recomendável ter um comentário que explique o que ele faz. Este comentário deve estar logo após a declaração.
+* Escreva docstrings para todo módulo, função, classe e método público. Elas não são necessárias para métodos "privados", mas é recomendável ter um comentário que explique o que ele faz. Este comentário deve estar logo após a declaração.
 
-A PEP 257 descreve as convenções usadas para docstrings. As mais importantes a lembrar são que deve sempre usar aspas triplas (string multiline) mesmo que a dosctring ocupe apenas uma linha (facilita uma possível expansão posterior) e que as aspas triplas que finalizam uma dosctring em múltiplas linhas deve estar em uma linha separada.
+* A **PEP 257** descreve as convenções usadas para docstrings. As mais importantes a lembrar são que deve sempre usar aspas triplas (string multiline) mesmo que a dosctring ocupe apenas uma linha (facilita uma possível expansão posterior) e que as aspas triplas que finalizam uma dosctring em múltiplas linhas deve estar em uma linha separada.
 
 ```py
-"""Return a foobang
-
-Optional plotz says to frobnicate the bizbaz first.
-"""
+def function(x, y):
+    """
+    | Short description
+    |
+    | Long description
+    |
+    | Parameters:
+    |
+    |    @param x: Short description
+    |    @type x: integer
+    |
+    |    @param y: Short description
+    |    @type y: string
+    |
+    | Return:
+    |
+    |    Short description of return
+    |
+    | Exception:
+    |
+    |    @expection TypeError: Short description
+    |    @expection AssertError: Short description
+    |
+    | Example:
+    |
+    |    >>> x = function(10, 20)
+    |    30
+    |    >>> x = function(30, 40)
+    |    70
+    """
+    return something
 ```
 
 <a name="nomes"></a>
