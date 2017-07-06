@@ -7,8 +7,6 @@
 |04/07/2017|0.1.0|Iniciando documento|[Victor Arnaud](https://github.com/VictorArnaud)|
 |04/07/2017|1.0.0|Finalizando primeira versão do documento|[Victor Arnaud](https://github.com/VictorArnaud)|
 
-***
-
 ## Sumário
 
 1. <a href="#objetivos">Objetivos.</a>
@@ -16,8 +14,6 @@
 1. <a href="#tabela">Tabela dos riscos encontrados</a>
 1. <a href="#qualificacao">Qualificação dos riscos</a>
 1. <a href="#controle">Controle de riscos</a>
-
-***
 
 <a name="objetivos" /></a>
 ## 1. Objetivos
@@ -56,7 +52,6 @@ Todos os riscos encontrados que podem prejudicar de alguma forma o projeto.
 |Baixa utilização do sistema|Menor integração entre os usuários da aplicação|Falta de divulgação|
 |Alta utilização do sistema|Sobrecarregamento dos servidores da aplicação|Pouco investimento nos servidores|
 |Arquitetura não estar sólida para a construção do sistema|Possibilidade de a aplicação não conseguir ser construída e entregue|Falta de priorização e comprometimento|
-
 
 <a name="qualificacao" /></a>
 ## 4. Qualificação dos riscos
