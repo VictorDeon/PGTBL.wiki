@@ -122,5 +122,51 @@ def function(x, y):
     |    >>> x = function(30, 40)
     |    70
     """
+
     return something
+```
+
+```py
+"""
+This file is responsible to do something
+"""
+
+class MyClass(object):
+    """
+    This class is responsible to do something
+    """
+
+    def my_method(self, x, y):
+        """
+        | Short description
+        |
+        | Long description
+        |
+        | Parameters:
+        |
+        |    @param x: Short description
+        |    @type x: integer
+        |
+        |    @param y: Short description
+        |    @type y: string
+        |
+        | Return:
+        |
+        |    @return: Short description of return
+        |    @rtype: integer
+        |
+        | Exception:
+        |
+        |    @expection TypeError: Short description
+        |    @expection AssertError: Short description
+        |
+        | Example:
+        |
+        |    >>> x = my_class.my_method(10, 20)
+        |    30
+        |    >>> x = my_class.my_method(30, 40)
+        |    70
+        """
+
+        return something
 ```
