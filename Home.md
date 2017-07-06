@@ -71,6 +71,7 @@ Os documentos abaixos são de leitura obrigatória para quem irá contribuir com
   - [[Diagrama de classe]]: Tem toda estrutura de classes do projeto em forma de diagrama.
   - [[Configuração de software]]: Verificar como funciona a politica de branchs e issues.
   - [Folha de estilo - PEP8](pep8): Folha de estilo do python.
+  - [Folha de estilo - eslint](eslint): Folha de estilo do javascript.
   - [Boas práticas de programação](tecprog): Algumas técnicas de programação importantes para deixar o código limpo.
   - [[SOLID]]: Boas práticas dentro da orientação a objeto
   - [Testes](testes): Como funciona e roda o pytest e como realizar o TDD.
