@@ -14,7 +14,7 @@ A camada cliente será nosso [Frontend](https://github.com/TeamBasedLearning/Fro
 
 #### 2.1.1 Pacotes Significativos do Ponto de Vista da Arquitetura
 
-IMAGEM DA ESTRUTURA DE PACOTES
+![frontend_package](https://user-images.githubusercontent.com/14116020/27895828-fde3491c-61eb-11e7-8be9-d3725dd6a2ad.png)
 
 Os pacotes do frontend signficativos estão dentro da pasta src/app e são:
 
@@ -26,7 +26,7 @@ A camada de servidor será nosso [Backend](https://github.com/TeamBasedLearning/
 
 #### 2.2.1 Pacotes Significativos do Ponto de Vista da Arquitetura
 
-IMAGEM DA ESTRUTURA DE PACOTES
+![backend_package](https://user-images.githubusercontent.com/14116020/27895834-08b8d578-61ec-11e7-9fe7-5ff4e40957dc.png)
 
 Os pacotes do backend signficativos são:
 
@@ -38,6 +38,7 @@ Os pacotes do backend signficativos são:
 * **app**: arquivo que contém informações da aplicação do django.
 * **tests**: contém os testes unitários feitos no sistema.
 * **factories**: contém as fábricas de objetos do sistema.
+* **__init__**: É o arquivo que define que sua pasta é um pacote python
 * **migrations**: pasta com todas as migrações das modelos para o banco, são os SQLs.
 
 ### 2.3 Modelo
