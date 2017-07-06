@@ -53,7 +53,7 @@ Para garantir esse compromisso, todas as ferramentas utilizadas dão suporte ao 
 
 ### 3.3 Política de versionamento dos artefatos
 
-Todos os artefatos devem informar sua versão atual no seguinte formato: **X.Y.Z**, descrito abaixo:
+Todos os artefatos de gerênciamento devem informar sua versão atual no seguinte formato: **X.Y.Z**, descrito abaixo:
 
 * **X**: Apenas incrementa quando há mudanças estruturais ou conceituais relevantes para o entendimento do documento.
 
@@ -64,3 +64,5 @@ Todos os artefatos devem informar sua versão atual no seguinte formato: **X.Y.Z
 * **Y**: Apenas incrementa quando é realizada a alteração ou adição de alguma informação no documento.
 
 * **Z**: Apenas incrementa quando são realizadas correções de grafia ou alterações que não alterem semanticamente o documento.
+
+Outros artefatos devem ser gerênciado através do controle de versão do github
