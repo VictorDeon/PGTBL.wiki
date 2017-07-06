@@ -1,3 +1,5 @@
+# [PEP8](https://www.python.org/dev/peps/pep-0008/)
+
 ## Sumário
 
 1. [Indentação](#identacao)
@@ -13,22 +15,20 @@
 11. [Identificadores](#identificadores)
 12. [Recomendações](#recomendacoes)
 
-## [PEP8](https://www.python.org/dev/peps/pep-0008/)
-
 <a name="identacao"></a>
-### Indentação
+## Indentação
 
 * 4 espaços por nível de identação.
 
 <a name="tabulacao"></a>
-### Tabulações ou espaços
+## Tabulações ou espaços
 
 * Nunca misture tabulações e espaços.
 
 * A forma mais popular de indentar código em Python é somente com espaços.
 
 <a name="linhas"></a>
-### Comprimento máximo de linhas:
+## Comprimento máximo de linhas:
 
 * Limite de linhas de 79 colunas ou caracteres.
 
@@ -50,7 +50,7 @@
 * Tente ao máximo armazenar condicionais complexos ou fluxos complexos em variáveis ou métodos para simplifica-lá.
 
 <a name="branco"></a>
-### Linhas em branco
+## Linhas em branco
 
 * Separe funções e definições de classe com duas linhas em branco.
 
@@ -61,7 +61,7 @@
 * Use linhas em branco para separar blocos lógicos dentro de métodos e funções.
 
 <a name="import"></a>
-### Import
+## Import
 
 * Imports devem sempre ser feitos em linhas separadas, por exemplo: 
 
@@ -95,7 +95,7 @@ import MyClass
 import foo.bar.MyClass
 ```
 
-### Espaços em expressões e instruções
+## Espaços em expressões e instruções
 
 ```py
 # Wrong:
@@ -118,7 +118,7 @@ long_variable = 3
 ```
 
 <a name="expressoes"></a>
-### Expressões
+## Expressões
 
 * Sempre circunde os seguintes operadores binários com um único espaço de cada lado: $=, ==, <, >, !=, <>, <=, >=, in, not in, is, and, or, not$
 
@@ -135,7 +135,7 @@ x = ((x + y) * (x * z)) / ((x // 2 - x % 2) + y)
 ```
 
 <a name="argumentos"></a>
-### Argumentos
+## Argumentos
 
 * Não use espaços ao redor do sinal de igual (=) quando usado para indicar um valor padrão de um argumento. 
 
@@ -152,7 +152,7 @@ def subtration(x, y=0):
 ```
 
 <a name="comandos"></a>
-### Múltiplos comandos
+## Múltiplos comandos
 
 * Não use múltiplos comandos na mesma linha
 
@@ -171,7 +171,7 @@ do_three()
 ```
 
 <a name="funcoes"></a>
-### Armazenamento de funções
+## Armazenamento de funções
 
 * Para inserir uma função em outra função, evite usar o lambda a menos que seja uma expressão muito simples e se usar armazene em uma variável antes.
 
@@ -198,7 +198,7 @@ for number in numbers:
 ```
 
 <a name="nomes"></a>
-### Nomes
+## Nomes
 
 #### Nomes de Pacotes/Pastas:
 
@@ -239,7 +239,7 @@ Os pacotes devem também seguir a mesma base dos módulos, totalmente_em_minúsc
 * Nunca use os caracteres 'l' (L minúsculo), 'O' (o maiúsculo) ou 'I' (i maiúsculo) sozinhos como nomes de variáveis. Em algumas fontes, esses caracteres são indistinguíveis dos números um e zero. Quando tentado a usar somente 'l', use 'L'.
 
 <a name="identificadores"></a>
-### Identificadores
+## Identificadores
 
 * Adicionalmente, as seguintes formas de usar underscores antes ou depois do identificador são reconhecidas.
 
@@ -252,7 +252,7 @@ Os pacotes devem também seguir a mesma base dos módulos, totalmente_em_minúsc
 * **\_\_dois_underscores_no_início_e_no_fim\_\_**: atributos ou objetos especiais, como \_\_init\_\_ , \_\_import\_\_ ou \_\_file\_\_ . As vezes estes podem ser definidos pelo usuário para disparar alguma ação especial (sobrecarga de operadores, por exemplo).  
 
 <a name="recomendacoes"></a>
-### Recomendações ao Programar
+## Recomendações ao Programar
 
 Comparações com singletons, como None, False e True devem sempre ser feitas com "is" ou "is not". Além disso, cuidado para não escrever "if x" quando o que você deseja é "if x is not None", como ao testar se uma variável ou argumento que tem um valor padrão de None, teve outro valor atribuído.
 
