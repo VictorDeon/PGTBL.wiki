@@ -10,6 +10,12 @@ Aprendizagem baseada em equipe ou TBL é uma estratégia de ensino aprendizagem 
  
 * **Pequeno projeto centrado na aplicação**: Aplicar todo o conhecimento adquirido em um contexto real do tópico proposto.
 
+## Sumário
+
+1. [Como funciona](#funcionamento)
+2. [Open Source: Leitura Obrigatória](#opensource)
+
+<a name="funcionamento"></a>
 ## Como funciona?
 
 Em relação aos grupo tem que ser de 5 a 7 pessoas e o professor forma os grupos e não os alunos
@@ -45,3 +51,28 @@ Em relação aos grupo tem que ser de 5 a 7 pessoas e o professor forma os grupo
 Tem-se também no meio do semestre e no final dele **avaliação em pares**, cada integrante da equipe irá avaliar os outros integrantes da equipe, será disponibilizado uma pontuação máxima para cada membro distribuir entre os outros membros da equipe e um campo para dizer o porque da pontuação podendo inserir feedback para o colega de equipe, essa avaliação não precisa se identificar ela será anônima e a pontuação fará parte da nota individual de cada membro da equipe.
  
 Por exemplo tem 5 membros na equipe, então cada membro terá 100 pontos para distribuir entre os 5 membros, logo pode dar 20 pontos para cada se todos trabalharam de forma igual ou se um membro trabalhou menos de 10 pontos a ele e 30 para o que trabalhou mais, no final soma-se os pontos de cada membro e se der 100 ponto o membro ganha nota máxima, se passar de 100 ele ganha nota máxima mas um bônus, e se tiver menos de 100 ganha a nota proporcional à pontuação.
+
+Os documentos abaixos são de leitura obrigatória para quem irá contribuir com o software.
+
+## Open Source
+
+* **Documentos importantes para leitura**:
+
+  - [[Visão do Produto]]: Uma visão global do produto.
+  - [[Canvas de projeto]]: Uma visão simplificada do projeto.
+  - [[Cenários]]: Mostra os principais cenários que a pessoa que irá usar o software irá passar.
+  - [[Framework i*]]: Diagrama dos cenários, exemplificando as depêndencias entre um e outro.
+  - [[Diagrama de Sequência]]: Exemplifica em alto nível o fluxo de atividades no uso do software.
+  - [[Framework NFR]]: Diagrama dos principais caracteristicas não funcionais do software.
+
+* **Para quem irá contribuir**: além dos documentos acima, procure saber sobre as issues, releases e leia principalmente os arquivos abaixo.
+
+  - [[Arquitetura]]: Como funciona a arquitetura do software
+  - [[Diagrama de classe]]: Tem toda estrutura de classes do projeto em forma de diagrama.
+  - [[Configuração de software]]: Verificar como funciona a politica de branchs e issues.
+  - [PEP8](pep8): Folha de estilo do python.
+  - [Boas práticas de programação](tecprog): Algumas técnicas de programação importantes.
+  - [SOLID](solid): Boas práticas dentro da orientação a objeto
+  - [Clean Code](cleancode): Como deixar seu código limpo e legivel.
+  - [Testes](testes): Como funciona e roda o pytest e como realizar o TDD.
+  - [Debbuging](debbuging): Como debugar código python
