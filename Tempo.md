@@ -9,8 +9,6 @@
 |05/07/2017|1.1.0|Inserção da EAP|[Victor Arnaud](https://github.com/VictorArnaud)|
 |05/07/2017|1.2.0|Inserção da primeira versão do cronograma|[Victor Arnaud](https://github.com/VictorArnaud)|
 
-***
-
 ## Sumário
 
 1. <a href="#objetivos">Objetivos.</a>
@@ -20,8 +18,6 @@
 1. <a href="#cronograma">Desenvolvimento do Cronograma.</a>
 1. <a href="#controle">Controle do Cronograma.</a>
 
-***
-
 <a name="objetivos" /></a>
 ## 1. Objetivos
 
@@ -29,6 +25,8 @@ Este documento tem como finalidade estabelecer como será o gerenciamento do tem
 
 <a name="processo" /></a>
 ## 2. Processo de gerenciamento de tempo
+
+![processo_tempo](https://user-images.githubusercontent.com/14116020/27896103-07aed2ac-61ee-11e7-8247-4eafb136fdbd.png)
 
 Lidar com o gerenciamento de tempo em um projeto está diretamente ligado a garantir que os objetivos sejam alcançados da melhor forma possível, isto é, deve-se concluir com sucesso todas as atividades necessárias para se realizar o projeto.
 
