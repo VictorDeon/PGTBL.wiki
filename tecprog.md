@@ -51,14 +51,10 @@ Oferece um conjunto de técnicas para prevenir potenciais problemas de código e
 
 
 <a name="comentarios"></a>
-## 2. Comentários
+## 2. Comentários e Docstring
 
-```py
-# Correct
-# wrong
-#Wrong
-#wrong
-```
+Sempre tenha como prioridade manter os comentários atualizados com as mudanças no código, e sempre comente em ingles!
+
 * **Comentar linha individual**:
 
   - Quando a linha de código é extremamente complicada e não há como simplificar
@@ -81,62 +77,35 @@ Oferece um conjunto de técnicas para prevenir potenciais problemas de código e
     - Para estruturas de decisão como if e case, pode-se comentar o motivo da decisão e um resumo do resultado obtido,
     - No caso de loops, pode ser indicado o seu propósito, inclua sempre antes da estrutura de controle
 
-* Sempre tenha como prioridade manter os comentários atualizados com as mudanças no código, e sempre comente em ingles!
+* **Docstrings**:
 
-<a name="docstring"></a>
-## 3. Docstrings
+  - Escreva docstrings para todo módulo, função, classe e método público.
 
-* Escreva docstrings para todo módulo, função, classe e método público. Elas não são necessárias para métodos "privados", mas é recomendável ter um comentário que explique o que ele faz. Este comentário deve estar logo após a declaração.
+  - Elas não são necessárias para métodos "privados", mas é recomendável ter um comentário que explique o que ele faz.
 
-* A **PEP 257** descreve as convenções usadas para docstrings. As mais importantes a lembrar são que deve sempre usar aspas triplas (string multiline) mesmo que a dosctring ocupe apenas uma linha (facilita uma possível expansão posterior) e que as aspas triplas que finalizam uma dosctring em múltiplas linhas deve estar em uma linha separada.
+  - Este comentário deve estar logo após a declaração do método privado.
 
-```py
-def function(x, y):
-    """
-    | Short description
-    |
-    | Long description
-    |
-    | Parameters:
-    |
-    |    @param x: Short description
-    |    @type x: integer
-    |
-    |    @param y: Short description
-    |    @type y: string
-    |
-    | Return:
-    |
-    |    @return: Short description of return
-    |    @rtype: integer
-    |
-    | Exception:
-    |
-    |    @expection TypeError: Short description
-    |    @expection AssertError: Short description
-    |
-    | Example:
-    |
-    |    >>> x = function(10, 20)
-    |    30
-    |    >>> x = function(30, 40)
-    |    70
-    """
-
-    return something
-```
-
+* **Exemplo de uso de docstring e comentarios**:
 ```py
 """
 This file is responsible to do something
 """
+
+from package.module import SomeClass
+
 
 class MyClass(object):
     """
     This class is responsible to do something
     """
 
-    def my_method(self, x, y):
+    my_class_variable = 0
+
+    # Contructor of class
+    def __init__(self, something):
+        self.my_object_variable = something
+
+    def my_public_method(self, x, y):
         """
         | Short description
         |
@@ -167,6 +136,11 @@ class MyClass(object):
         |    >>> x = my_class.my_method(30, 40)
         |    70
         """
-
+  
+        something = self.__my_private_method(x)
         return something
+
+    def __my_private_method(self, x):
+        # This method does something by passing the parameter x and returning y
+        return y
 ```
