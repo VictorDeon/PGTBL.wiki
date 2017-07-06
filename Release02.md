@@ -31,4 +31,5 @@
 
 * [AVM Agile](avm_release02)
 * [Postmortem](postmortem_release02)
+* [Relatórios](relatorios_release02)
 * [Notas de Release](notas_de_release2)
