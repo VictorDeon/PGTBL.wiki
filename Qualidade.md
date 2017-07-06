@@ -7,22 +7,22 @@
 |04/07/2017|0.1.0|Iniciando documento|[Victor Arnaud](https://github.com/VictorArnaud)|
 |04/07/2017|1.0.0|Finalizando a primeira versão do documento|[Victor Arnaud](https://github.com/VictorArnaud)|
 
-***
-
 ## Sumário
 
 1. <a href="#objetivos">Objetivos.</a>
+1. <a href="#processo">Processo de medição GQM.</a>
 1. <a href="#metricas">Métricas de Qualidade.</a>
 1. <a href="#criterios">Critérios de Qualidade.</a>
 1. <a href="#ferramentas">Ferramentas utilizadas.</a>
 1. <a href="#controle">Monitoramento e Controle da Qualidade.</a>
 
-***
-
 <a name="objetivos" /></a>
 ## 1. Objetivos
 
 A finalidade deste documento é descrever decisões que dizem respeito ao planejamento, a garantia e o controle de qualidade do produto de software proposto.
+
+<a name="processo" /></a>
+## 2. Processo de medição GQM
 
 <a name="metricas" /></a>
 ## 2. Métricas de Qualidade
