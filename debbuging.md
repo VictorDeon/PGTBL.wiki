@@ -28,10 +28,11 @@ Depuração é o processo de identificar a causa raiz de um erro e corrigi-lo.
 
 Você pode utilizar de alguma IDE, porém não é necessário com o pdb
 
-pdb é python debbuger que serve para debugar seus códigos
+**pdb** é python debbuger que serve para debugar seus códigos
 
 **bugs**: são problemas na lógica de programação, não levanta exceção, são os problemas mais dificeis de arruma e é culpa do programador que fez a lógica errada, o a variavel fez algo diferente
-Comandos pdb
+
+#### Comandos do pdb
 
 |Comando|Descrição|
 |-------|---------|
