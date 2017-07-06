@@ -54,7 +54,7 @@ IMAGEM DO VELOCITY
 <a name="metricas" /></a>
 ## 6. Métricas coletadas
 
-### 6.1 GPA
+### 6.1 GPA e Complexidade Ciclomática
 
 IMAGEM DO GPA
 
@@ -65,6 +65,10 @@ IMAGEM DA COBERTURA DE CÓDIGO
 ### 6.3 CHURN
 
 IMAGEM DO CHURN
+
+### 6.5 Conhecimento
+
+QUADRO DE CONHECIMENTO DAS TECNOLOGIAS
 
 <a name="relatorios" /></a>
 ## 7. Relatórios
@@ -86,5 +90,5 @@ IMAGEM DO CHURN
 
 ### 7.4 Custos e aquisições
 
-|Item a ser adquirido|Necessidade/Finalidade|Valor(R$)|Quantidade|Total(R$)|Fornecedor|
-|:------------------:|:--------------------:|:-------:|:--------:|:-------:|:--------:|
+|Item adquirido|Necessidade/Finalidade|Valor(R$)|Quantidade|Total(R$)|Fornecedor|
+|:------------:|:--------------------:|:-------:|:--------:|:-------:|:--------:|
