@@ -52,7 +52,7 @@ Inicialmente o software vai ser voltado para fins educacionais, sendo implantado
  
 ### 2.2 Descrição do problema
  
-IMAGEM DO FISHBONE
+![fishbone](https://user-images.githubusercontent.com/14116020/27890240-c7f4bd50-61c7-11e7-8595-db1095e27490.png)
  
 <table>
   <tr>
