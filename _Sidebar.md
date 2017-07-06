@@ -4,10 +4,10 @@
 #### Elicitação:
 
 * [[5W2H]]
-* [[Técnicas de elicitação]]
 * [[Cenários]]
 * [[Léxico]]
 * [[Canvas de projeto]]
+* [[Técnicas de elicitação]]
 * [[Rastreabilidade de requisitos]]
 
 #### Modelagem:
