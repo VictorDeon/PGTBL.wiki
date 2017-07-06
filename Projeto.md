@@ -8,15 +8,11 @@
 |04/07/2017|1.0.0|Finalizando a primeira versão do documento|[Victor Arnaud](https://github.com/VictorArnaud)|
 |04/07/2017|1.0.1|Alteração do controle de versão|[Victor Arnaud](https://github.com/VictorArnaud)|
 
-***
-
 ## Sumário
 
 1. <a href="#objetivo">Objetivo.</a>
 1. <a href="#ferramentas">Ferramentas.</a>
 1. <a href="#controle">Controle de mudanças.</a>
-
-***
 
 <a name="objetivo" /></a>
 ## 1. Objetivo
