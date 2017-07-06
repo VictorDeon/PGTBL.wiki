@@ -18,7 +18,15 @@ A camada cliente será nosso [Frontend](https://github.com/TeamBasedLearning/Fro
 
 Os pacotes do frontend signficativos estão dentro da pasta src/app e são:
 
-EM CONSTRUÇÃO...
+* **app.component**: É o componente principal do app, o angular é _single page aplication_ ou _SPA_, logo ele precisa do component que irá ser sua página principal.
+* **app.module**: Aqui vai ser a comunicação entre os modulos ou apps do angular, podendo liberar a visualização para outros apps ou deixar privado entre outros recursos, ele que monta o aplicativo e seus componentes, cada app irá ter seu modulo e o modulo global iŕa juntar tudo.
+* **main**: É o ponto de entrada principal do seu aplicativo, na qual irá compilar o aplicativo.
+* **app.routes**: É onde é mapeado as rotas do aplicativo, o angular é SPA, logo ele irá carregar uma única vez todo o css e etc..
+* **Components**: na pasta principal é inserido os componentes globais do sistema, como botão, formularios e etc...
+* **pipes**: são como se fosse helpers ou filtros que serão utilizados em variáveis de template com o caracter | ele ajuda a fazer algo, como filtrar um campo, e etc...
+* **services**: É como se fosse as controllers do mvc, ela é responsavel pela comunicação dos components com a API
+* **componets do app1 e app2**: são os componentes de um determinado app ou modulo
+* **app.config**: Aqui fica algumas variáveis globais para o componente usar, por exemplo, a rota da API, ou alguma string e etc...
 
 ### 2.2 Servidor
 
