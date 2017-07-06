@@ -33,7 +33,6 @@ Lidar com o gerenciamento de tempo em um projeto está diretamente ligado a gara
 
 Seguindo o PMBOK 5° edição, serão realizadas as seguintes etapas no processo de gerenciamento do tempo durante o projeto: 
 
-* Planejamento e gerenciamento do cronograma; 
 * Definir atividades; 
 * Sequenciar as atividades;
 * Estimar os recursos das atividades; 
@@ -56,7 +55,7 @@ A Estrutura Analítica do Projeto ou EAP, foi utilizada como entrada do processo
 <a name="sequencia" /></a>
 ## 4. Sequenciamento das Atividades e Durações
 
-Este é um processo fundamental responsável pela estabelecimento de uma relação cronológica entre as atividades previamente definidas. Permite que a equipe de gerenciamento saiba qual deve ser a ordem das atividades durante a execução, além de permitir antecipar certos pontos críticos ou atrasos.
+Este é um processo fundamental responsável pela estabelecimento de uma relação cronológica entre as atividades previamente definidas. Permite que a equipe de gerenciamento saiba qual deve ser a ordem das atividades durante a execução, além de permitir antecipar certos pontos críticos ou atrasos. Uma ferramenta útil seria criar um processo BPM.
 
 <a name="cronograma" /></a>
 ## 5. Desenvolvimento do Cronograma
