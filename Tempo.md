@@ -6,6 +6,7 @@
 |:--:|:----:|:--------|:----------|
 |04/07/2017|0.1.0|Iniciando documento|[Victor Arnaud](https://github.com/VictorArnaud)|
 |04/07/2017|1.0.0|Finalizando primeira versão do documento|[Victor Arnaud](https://github.com/VictorArnaud)|
+|05/07/2017|1.1.0|Inserção da EAP|[Victor Arnaud](https://github.com/VictorArnaud)|
 
 ***
 
@@ -50,7 +51,7 @@ A partir do momento em que se há esses pacotes bem definidos, tem-se uma base s
 
 A Estrutura Analítica do Projeto ou EAP, foi utilizada como entrada do processo fornecendo os pacotes de trabalho previamente discutidos. Esses pacotes foram então decompostos de maneira a gerar suas respectivas atividades.
 
-IMAGEM DA EAP
+![eap](https://user-images.githubusercontent.com/14116020/27890242-caeb4498-61c7-11e7-996a-523cb1797e8d.png)
 
 <a name="sequencia" /></a>
 ## 4. Sequenciamento das Atividades e Durações
