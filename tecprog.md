@@ -1,8 +1,7 @@
 ## Sumário
 
 1. [Técnicas de programação](#tecprog)
-2. [Comentários](#comentarios)
-3. [Docstring](#docstring)
+2. [Comentários e Docstrings](#comentarios)
 
 <a name="tecprog"></a>
 ## 1. Técnicas de programação
@@ -86,6 +85,7 @@ Sempre tenha como prioridade manter os comentários atualizados com as mudanças
   - Este comentário deve estar logo após a declaração do método privado.
 
 * **Exemplo de uso de docstring e comentarios**:
+
 ```py
 """
 This file is responsible to do something
