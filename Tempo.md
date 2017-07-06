@@ -7,6 +7,7 @@
 |04/07/2017|0.1.0|Iniciando documento|[Victor Arnaud](https://github.com/VictorArnaud)|
 |04/07/2017|1.0.0|Finalizando primeira versão do documento|[Victor Arnaud](https://github.com/VictorArnaud)|
 |05/07/2017|1.1.0|Inserção da EAP|[Victor Arnaud](https://github.com/VictorArnaud)|
+|05/07/2017|1.2.0|Inserção da primeira versão do cronograma|[Victor Arnaud](https://github.com/VictorArnaud)|
 
 ***
 
