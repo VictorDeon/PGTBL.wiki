@@ -1,0 +1,1 @@
+redirecionar para o link da página de release do projeto
