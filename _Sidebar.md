@@ -13,8 +13,8 @@
 #### Modelagem:
 
 * [[Framework i*]]
-* [[Diagramas de classe]]
-* [[Diagramas de sequência]]
+* [[Diagrama de classe]]
+* [[Diagrama de sequência]]
 * [[Framework NFR]]
 * [[MER]]
 
