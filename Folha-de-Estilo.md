@@ -1,7 +1,8 @@
 ## Sumário
 
-1. [Formatação de código](#formatacao_de_codigo)
-2. [Comentários](#comentarios)
+1. [Particularidades do python](#particularidades)
+2. [Boas práticas de programação](#praticas)
+3. [SOLID](#solid)
 
 ## 1. Formatação do Código
 
