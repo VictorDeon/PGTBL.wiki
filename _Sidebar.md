@@ -26,7 +26,7 @@
 ## [[Processo de desenvolvimento]]
 
 * [[Arquitetura]]
-* [[Folha de Estilo]]
+* [[pep8]]
 * [[Product Backlog]]
 * [[Release01]]
 * [[Release02]]
