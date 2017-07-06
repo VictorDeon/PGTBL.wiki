@@ -8,16 +8,12 @@
 |04/07/2016|1.0.0|Finalizando a primeira versão do documento|[Victor Arnaud](https://github.com/VictorArnaud)|
 |05/07/2016|1.1.0|Adicionando o estilo dos commits na política de branchs|[Victor Arnaud](https://github.com/VictorArnaud)|
 
-***
-
 ## Sumário
 
 1. <a href="#objetivos">Objetivos.</a>
 1. <a href="#pratica">Práticas de Gerência de Configuração Adotadas.</a>
 1. <a href="#ferramentas">Ferramentas Utilizadas.</a>
 1. <a href="#branchs">Política de branchs.</a>
-
-***
 
 <a name="objetivos" /></a>
 ## 1. Objetivos
