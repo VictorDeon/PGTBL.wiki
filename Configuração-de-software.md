@@ -6,6 +6,7 @@
 |:--:|:----:|:--------|:----------|
 |04/07/2016|0.1.0|Iniciando documento|[Victor Arnaud](https://github.com/VictorArnaud)|
 |04/07/2016|1.0.0|Finalizando a primeira versão do documento|[Victor Arnaud](https://github.com/VictorArnaud)|
+|04/07/2016|1.1.0|Adicionando o estilo dos commits na política de branchs|[Victor Arnaud](https://github.com/VictorArnaud)|
 
 ***
 
