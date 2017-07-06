@@ -8,6 +8,7 @@
 1. <a href="#velocity">Velocity.</a>
 1. <a href="#retro">Retrospectiva da sprint.</a>
 1. <a href="#metricas">Métricas Coletadas.</a>
+1. <a href="#relatorios">Relatórios</a>
 
 <a name="relato" /></a>
 ## 1. Relato da Sprint
@@ -64,3 +65,26 @@ IMAGEM DA COBERTURA DE CÓDIGO
 ### 6.3 CHURN
 
 IMAGEM DO CHURN
+
+<a name="relatorios" /></a>
+## 7. Relatórios
+
+### 7.1 Tempo
+
+|Ajustes no cronograma|Impactor|Medida tomada|
+|---------------------|--------|-------------|
+
+### 7.2 Escopo
+
+|Mudanças no escopo|Impacto|
+|:-----------------|-------|
+
+### 7.3 Riscos
+
+|Riscos ocorridos|Impacto|Estratégia de controle|Resultado|
+|:---------------|-------|----------------------|---------|
+
+### 7.4 Custos e aquisições
+
+|Item a ser adquirido|Necessidade/Finalidade|Valor(R$)|Quantidade|Total(R$)|Fornecedor|
+|:------------------:|:--------------------:|:-------:|:--------:|:-------:|:--------:|
