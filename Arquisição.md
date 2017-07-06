@@ -7,16 +7,12 @@
 |04/07/2017|0.1.0|Iniciando o documento|[Victor Arnaud](https://github.com/VictorArnaud)|
 |04/07/2017|0.2.0|Criação do template para o documento|[Victor Arnaud](https://github.com/VictorArnaud)|
 
-***
-
 ## Sumário
 
 1. <a href="#objetivos">Objetivos.</a>
 1. <a href="#descricao">Descrição dos processos e procedimentos de gerenciamento de aquisição.</a>
 1. <a href="#registro">Registro de aquisições.</a>
 1. <a href="#recursos">Recursos para aquisição</a>
-
-***
 
 <a name="objetivos" /></a>
 ## 1. Objetivo
@@ -26,6 +22,8 @@ O objetivo deste plano é descrever formalmente o processo de aquisição de rec
 <a name="descricao" /></a>
 ## 2. Descrição dos processos e procedimentos de gerenciamento de aquisição
  
+![processo_aquisicao](https://user-images.githubusercontent.com/14116020/27897904-7089770e-61f9-11e7-84c0-6a20625c90fb.png)
+
 ### 2.1 Identificação da necessidade de aquisição
 
 Uma vez identificada a necessidade de aquisição de um determinado bem ou serviço para o projeto, o membro que fez esta identificação deve relatar aos demais integrantes a necessidade desta aquisição e justificar a escolha da mesma.
