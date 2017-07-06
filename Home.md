@@ -70,9 +70,9 @@ Os documentos abaixos são de leitura obrigatória para quem irá contribuir com
   - [[Arquitetura]]: Como funciona a arquitetura do software
   - [[Diagrama de classe]]: Tem toda estrutura de classes do projeto em forma de diagrama.
   - [[Configuração de software]]: Verificar como funciona a politica de branchs e issues.
-  - [PEP8](pep8): Folha de estilo do python.
-  - [Boas práticas de programação](tecprog): Algumas técnicas de programação importantes.
-  - [SOLID](solid): Boas práticas dentro da orientação a objeto
-  - [Clean Code](cleancode): Como deixar seu código limpo e legivel.
+  - [Folha de estilo - PEP8](pep8): Folha de estilo do python.
+  - [Boas práticas de programação](tecprog): Algumas técnicas de programação importantes para deixar o código limpo.
+  - [[SOLID]]: Boas práticas dentro da orientação a objeto
   - [Testes](testes): Como funciona e roda o pytest e como realizar o TDD.
   - [Debbuging](debbuging): Como debugar código python
+  - [Exemplo](cleancode_example): Exemplo aplicando práticamente todas as técnicas especificadas.
