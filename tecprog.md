@@ -2,6 +2,9 @@
 
 1. [Técnicas de programação](#tecprog)
 2. [Comentários e Docstrings](#comentarios)
+3. [Clean Code](#cleancode)
+4. [Exemplo de um código bem feito](#exemplo)
+
 
 <a name="tecprog"></a>
 ## 1. Técnicas de programação
@@ -48,30 +51,6 @@ Oferece um conjunto de técnicas para prevenir potenciais problemas de código e
 
 * **Assuma o pior**: Sempre assuma que o pior pode acontecer no seu código e prepare-o para suportar esses eventos.
 
-* **Composição de método**: Os métodos devem ser simplificados chamando outros métodos dentro dele, cada qual fazendo algo especifico
-
-* **Métodos explicativos**: Os métodos devem encapsula alguma operação dentro de outro método que seja não muito clara, normalmente são operações associadas a um comentario que explique ela.
-
-* **Métodos como condicionais**: Criar um método ou atributo que encapsula uma expressão booleana para obter condicionais mais claros
-
-* **Evitar estruturas encadeadas**: Para cada estrutura de controle (if, switch, laços) crie um método para simplificar e não deixar elas encadeadas
-
-* **Cláusulas guarda**: Criar um **return if condicao(): ...** para que não precise criar um else sem nada
-
-* **Objeto Método**: Criar uma classe que encapsula uma operação complexa simplificando a original (cliente), basicamente toda a implementação ficará nessa classe nova e a classe que o cliente irá usar só tem os métodos necessários para o cliente saber, o padrão de projeto adapter faz isso.
-
-* **Evite flags como argumentos**: Para casos que tenha que passar flags de comparação como argumento para usar no if crie uma função para cada condição do if e retorne o resultado
-
-* **Objeto como parâmetro**: Quando tiver passando vários argumentos passados para o construtor de uma classe, verifique se esses argumentos podem ser transformados em variáveis de instancia de outra classe para ser usado nela.
-
-* **Parâmetros como variáveis de instáncia**: Localizar parâmetros muito utilizados pelos métodos de uma classe e transformá-lo em variável de instância  da propria classe (self.variavel).
-
-* **Maximizar coesão**: Quebrar uma classe que não segue principios da responsabilidade única.
-
-* **Delegação de tarefa**: Transferir um método que utiliza dados de uma classe B para a classe B, se o método da classe A usa muitos dados da classe B, então provavelmente ele deve ser um método da classe B e não da A.
-
-* **Objeto centralizador**: Criar uma classe que encapsula uma operação com alta dependencia entre classes, será um intermediario que fará a relação entre duas classes para diminuir o acoplamento de ambas, essa classe deve centralizar a comunicação dos objetos
-
 <a name="comentarios"></a>
 ## 2. Comentários e Docstring
 
@@ -107,63 +86,29 @@ Sempre tenha como prioridade manter os comentários atualizados com as mudanças
 
   - Este comentário deve estar logo após a declaração do método privado.
 
-* **Exemplo de uso de docstring e comentarios**:
+<a name="cleancode"></a>
+## 3. Clean Code
 
-```py
-"""
-This file is responsible to do something
-"""
+* **Composição de método**: Os métodos devem ser simplificados chamando outros métodos dentro dele, cada qual fazendo algo especifico
 
-from package.module import SomeClass
+* **Métodos explicativos**: Os métodos devem encapsula alguma operação dentro de outro método que seja não muito clara, normalmente são operações associadas a um comentario que explique ela.
 
+* **Métodos como condicionais**: Criar um método ou atributo que encapsula uma expressão booleana para obter condicionais mais claros
 
-class MyClass(object):
-    """
-    This class is responsible to do something
-    """
+* **Evitar estruturas encadeadas**: Para cada estrutura de controle (if, switch, laços) crie um método para simplificar e não deixar elas encadeadas
 
-    my_class_variable = 0
+* **Cláusulas guarda**: Criar um **return if condicao(): ...** para que não precise criar um else sem nada
 
-    # Contructor of class
-    def __init__(self, something):
-        self.my_object_variable = something
+* **Objeto Método**: Criar uma classe que encapsula uma operação complexa simplificando a original (cliente), basicamente toda a implementação ficará nessa classe nova e a classe que o cliente irá usar só tem os métodos necessários para o cliente saber, o padrão de projeto adapter faz isso.
 
-    def my_public_method(self, x, y):
-        """
-        | Short description
-        |
-        | Long description
-        |
-        | Parameters:
-        |
-        |    @param x: Short description
-        |    @type x: integer
-        |
-        |    @param y: Short description
-        |    @type y: string
-        |
-        | Return:
-        |
-        |    @return: Short description of return
-        |    @rtype: integer
-        |
-        | Exception:
-        |
-        |    @expection TypeError: Short description
-        |    @expection AssertError: Short description
-        |
-        | Example:
-        |
-        |    >>> x = my_class.my_method(10, 20)
-        |    30
-        |    >>> x = my_class.my_method(30, 40)
-        |    70
-        """
-  
-        something = self.__my_private_method(x)
-        return something
+* **Evite flags como argumentos**: Para casos que tenha que passar flags de comparação como argumento para usar no if crie uma função para cada condição do if e retorne o resultado
 
-    def __my_private_method(self, x):
-        # This method does something by passing the parameter x and returning y
-        return y
-```
+* **Objeto como parâmetro**: Quando tiver passando vários argumentos passados para o construtor de uma classe, verifique se esses argumentos podem ser transformados em variáveis de instancia de outra classe para ser usado nela.
+
+* **Parâmetros como variáveis de instáncia**: Localizar parâmetros muito utilizados pelos métodos de uma classe e transformá-lo em variável de instância  da propria classe (self.variavel).
+
+* **Maximizar coesão**: Quebrar uma classe que não segue principios da responsabilidade única.
+
+* **Delegação de tarefa**: Transferir um método que utiliza dados de uma classe B para a classe B, se o método da classe A usa muitos dados da classe B, então provavelmente ele deve ser um método da classe B e não da A.
+
+* **Objeto centralizador**: Criar uma classe que encapsula uma operação com alta dependencia entre classes, será um intermediario que fará a relação entre duas classes para diminuir o acoplamento de ambas, essa classe deve centralizar a comunicação dos objetos
