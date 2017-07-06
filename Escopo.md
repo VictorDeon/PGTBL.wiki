@@ -4,16 +4,14 @@
 |:--:|:----:|:--------|:----------|
 |04/07/2016|0.1.0|Iniciando documento|[Victor Arnaud](https://github.com/VictorArnaud)|
 |04/07/2016|1.0.0|Finalizando a primeira versão do documento|[Victor Arnaud](https://github.com/VictorArnaud)|
-
-***
+|06/07/2016|1.0.0|Inserindo processo do escopo|[Victor Arnaud](https://github.com/VictorArnaud)|
 
 ## Sumário
 
 1. <a href="#objetivos">Objetivos.</a>
 1. <a href="#planejamento">Planejamento do Escopo.</a>
 1. <a href="#controle">Controle e Monitoramento do Escopo</a>
-
-***
+1. <a href="#processo">Processo Completo</a>
 
 <a name="objetivos" /></a>
 ## 1. Objetivos
@@ -67,3 +65,8 @@ Qualquer solicitação de mudança do escopo de projeto deverá ser analisada pe
 1. Analisar impactos
 1. Validar mudanças com o cliente
 1. Realizar mudanças
+
+<a name="processo" /></a>
+## 4. Processo completo
+
+![processo_escopo](https://user-images.githubusercontent.com/14116020/27897309-ec3c5ff0-61f5-11e7-824c-cbe643d14f67.png)
