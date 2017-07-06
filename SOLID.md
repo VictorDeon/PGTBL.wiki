@@ -1,5 +1,3 @@
-## SOLID
-
 * **Alta coesão**: É fator de qualidade de projeto e representa que cada classe tem sua respectiva responsabilidade bem definida
 
 * **Baixo acoplamento**: é fator de qualidade em um projeto que busca a medida de interdependência entre modulos, modulos com baixo acoplamento são mais independentes
