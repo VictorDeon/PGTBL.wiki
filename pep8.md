@@ -4,16 +4,18 @@
 2. [Tabulação](#tabulacao)
 3. [Comprimento máximo de linhas](#linhas)
 4. [Linhas em branco](#branco)
-5. [Imports](#imports)
+5. [Imports](#import)
 6. [Expressões](#expressoes)
 7. [Argumentos](#argumentos)
 8. [Múltiplos comandos](#comandos)
 9. [Armazenamento de funções](#funcoes)
-10. [Nomes](#names)
+10. [Nomes](#nomes)
+11. [Identificadores](#identificadores)
+12. [Recomendações](#recomendacoes)
 
 ## [PEP8](https://www.python.org/dev/peps/pep-0008/)
 
-<a name="tabulação"></a>
+<a name="identacao"></a>
 ### Indentação
 
 * 4 espaços por nível de identação.
