@@ -8,14 +8,12 @@
 |04/07/2017|1.0.0|Finalizando a primeira versão do documento|[Victor Arnaud](https://github.com/VictorArnaud)|
 |04/07/2017|1.1.0|Sumario, Melhorando algumas partes|[Victor Arnaud](https://github.com/VictorArnaud)|
 
-***
+## Sumário
 
 1. <a href="#objetivos">Objetivo.</a>
 1. <a href="#recursos">Origem dos recursos.</a>
 1. <a href="#equipe">Equipe e Responsabilidades.</a>
 1. <a href="#treinamento">Treinamentos.</a>
-
-***
 
 <a name="objetivos" /></a>
 ## 1. Objetivo
