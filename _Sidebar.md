@@ -26,9 +26,7 @@
 ## [[Processo de desenvolvimento]]
 
 * [[Arquitetura]]
-* **UX**:
-  - [[Folha de Estilo]]
-  - [[360 View]]
+* [[Folha de Estilo]]
 * [[Product Backlog]]
 * [[Release01]]
 * [[Release02]]
