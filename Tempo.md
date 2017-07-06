@@ -8,6 +8,7 @@
 |04/07/2017|1.0.0|Finalizando primeira versão do documento|[Victor Arnaud](https://github.com/VictorArnaud)|
 |05/07/2017|1.1.0|Inserção da EAP|[Victor Arnaud](https://github.com/VictorArnaud)|
 |05/07/2017|1.2.0|Inserção da primeira versão do cronograma|[Victor Arnaud](https://github.com/VictorArnaud)|
+|05/07/2017|1.3.0|Inserção do processo|[Victor Arnaud](https://github.com/VictorArnaud)|
 
 ## Sumário
 
