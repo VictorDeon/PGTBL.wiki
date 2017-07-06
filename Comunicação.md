@@ -7,8 +7,6 @@
 |04/07/2017|0.1.0|Iniciando plano de comunicação|[Victor Arnaud](https://github.com/VictorArnaud)|
 |04/07/2017|1.0.0|Finalizando a primeira versão do documento|[Victor Arnaud](https://github.com/VictorArnaud)|
 
-***
-
 ## Sumário
 
 1. <a href="#objetivo">Objetivo.</a>
@@ -16,8 +14,6 @@
 1. <a href="#ferramentas">Ferramentas utilizadas para comunicação.</a>
 1. <a href="#estrategia">Estratégia de comunicação.</a>
 1. <a href="#comunicacao">Comunicação interna.</a>
-
-***
 
 <a name="objetivo" /></a>
 ## 1. Objetivo
