@@ -11,7 +11,7 @@ Programação defensiva é o reconhecimento de que os programas terão problemas
 
 Oferece um conjunto de técnicas para prevenir potenciais problemas de código e tem como objetivo produzir códigos resilientes que respondam adequadamente em situações inesperadas e que seja compreensivel e fácil de dar manutenção
 
-* **Estilo e Desing**: Comentarios (linhas, paragrafos, funções e estruturas de controle), nomes de variáveis, métodos e classes significativas, [[Folha de Estilo]]
+* **Estilo e Desing**: Comentarios (linhas, paragrafos, funções e estruturas de controle), nomes de variáveis, métodos e classes significativas
 
 * **Priorizar a clareza ao inves da concisão**: Tornar o código um livro e sempre priorize a simplicidade do código
 
