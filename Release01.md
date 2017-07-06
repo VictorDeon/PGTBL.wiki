@@ -1,9 +1,3 @@
-# Release 01
-
-* [[AVM Agile]]
-* [[Postmortem]]
-* [[Notas de Release]]
-
 ## Sprint01
 
 * [[Planejamento da sprint 01]]
@@ -33,3 +27,9 @@
 
 * [[Planejamento da sprint 06]]
 * [[Resultado da sprint 06]]
+
+## Finalização da Release
+
+* [[AVM Agile]]
+* [[Postmortem]]
+* [[Notas de Release]]
