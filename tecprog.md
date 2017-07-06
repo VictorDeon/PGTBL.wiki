@@ -158,7 +158,7 @@ Sempre tenha como prioridade manter os comentários atualizados com as mudanças
 
         def calcula():
             # Implementação do Crivo de erastotones
-```
+    ```
 
 * **Evite flags como argumentos**: Para casos que tenha que passar flags de comparação como argumento para usar no if crie uma função para cada condição do if e retorne o resultado
 
