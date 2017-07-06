@@ -9,6 +9,7 @@
 7. [Argumentos](#argumentos)
 8. [Múltiplos comandos](#comandos)
 9. [Armazenamento de funções](#funcoes)
+10. [Nomes](#names)
 
 ## [PEP8](https://www.python.org/dev/peps/pep-0008/)
 
@@ -195,74 +196,61 @@ for number in numbers:
 ```
 
 <a name="nomes"></a>
-## 4. Nomes e Identificadores
+### Nomes
 
-As convenções usadas em nomes na biblioteca padrão são um pouco bagunçadas e díficilmente vamos conseguir torná-las consistentes. Mesmo assim, vamos a algumas regras.
+#### Nomes de Pacotes/Pastas:
 
-### 4.1 Estilos de nomes
+Os pacotes devem também seguir a mesma base dos módulos, totalmente_em_minúsculas e snake_case.
 
-Há uma série de diferentes estilos usados para identificadores. É bom saber reconhecer qual estilo está sendo usado, independentemente do que está sendo feito. Os estilos mais comuns são:
+#### Nomes de Módulos/Arquivos:
 
-```
-"minúsculas_separadas_com_underscore"
-"MAIÚSCULAS_SEPARADAS_COM_UNDERSCORE"
-"PalavrasComeçandoPorMaíusculas"
-"nome!ComeçandoPorMinúscula"
-"Palavras_Começando_Por_Maiúsculas_E_Underscore" (horrível!)
-```
+* Módulos devem ter nomes totalmente_em_minúsculas e snace_case.
 
-Há ainda o costume de usar um prefixo curto para agrupar nomes relacionados. Por exemplo, a função os.stat() retorna uma tupla cujos ítens têm nomes como st_mode, st_size, st_mtime e assim port diante. A biblioteca X11 usa um X como prefixo para todas suas funções públicas. Este estilo não é muito comum em Python, porque, geralmente, atributos e nomes de métodos já são prefixados por um objeto, e funções, por um módulo.
+* Módulos que contenham uma única classe podem ter o mesmo nome da classe (como no módulo StringIO, por exemplo).
 
-Adicionalmente, as seguintes formas de usar underscores antes ou depois do identificador são reconhecidas.
+* Como nomes de módulos são mapeados para nomes de arquivos, e alguns sistemas de arquivo não apenas desprezam maiúsculas e minúsculas como também reduzem o comprimento do nome, é importante que eles sejam escolhidos de forma a serem curtos e não entrar em conflito com outros módulos. Isso não é um problema em sistemas Unix ou Linux, mas pode ser um problema se o código for usado em Mac ou Windows.
+
+#### Nomes de Classes
+
+* Quase sem exceção, nomes de classe devem usar o padrão de PalavrasComeçandoPorMaiúscula, exceto no caso de classes para uso interno, que devem começar com um underscore.
+        
+#### Nomes de Funções:
+
+* **Funções globais**: Exportadas por um módulo podem usar tanto o padrão PalavrasComeçandoPorMaiúscula, quanto totalmente em minúsculas ou minúsculas_separadas_por_underscore). Não há nenhuma preferência clara, mas o primeiro estilo costuma ser mais usado para funções que provêm mais funcionalidade, enquanto o segundo é usado por funções mais simples.
+        
+* **Variáveis Globais**: Variáveis globais devem ser usadas somente dentro do módulo. As convenções são as mesmas para funções. Módulos que são projetados para ser usados com 'from M import *' devem ter suas globais com um underscore como prefixo, para evitar que sejam exportadas.
+        
+#### Nomes de Métodos
+
+* Vale o mesmo para as funções. Use dois underscores quando for importante que apenas a classe atual acesse um atributo. (mas tenha em mente que isso não torna o método realmente privado. 
+
+#### Nomes de Variáveis e atribútos
+
+* Nomes de variáveis/atributos deve ser totalmente_em_minusculo e snake_case
+
+* **Atributos privados** devem ter dois underscores no começo e nenhum no fim, apenas a classe atual acesse.
+
+* **Atributos não-públicos** devem ter um underscore no começo e nenhum no fim, evita de serem exportadas.
+
+* **Atributos públicos** não devem ter underscores nem no começo, nem no fim, a menos que eles entrem em conflito com palavras reservadas, caso em que um único underscore no fim é preferível a um no começo, ou a uma pronúncia diferente, como class_ ao invés de klass. 
+
+* Nunca use os caracteres 'l' (L minúsculo), 'O' (o maiúsculo) ou 'I' (i maiúsculo) sozinhos como nomes de variáveis. Em algumas fontes, esses caracteres são indistinguíveis dos números um e zero. Quando tentado a usar somente 'l', use 'L'.
+
+<a name="identificadores"></a>
+### Identificadores
+
+* Adicionalmente, as seguintes formas de usar underscores antes ou depois do identificador são reconhecidas.
 
 * **\_underscore_no_inicio**: costuma indicar que o atributo é de uso interno. ("from M import *" não importa objetos cujos nomes comecem com \_ )
 
 * **underscore_no_fim\_**: usado para evitar conflitos com palavras-chave.por exemplo: "Tkinter.Toplevel(master, class\_='ClassName')".
 
-* **\_\_dois_underscores_no_início**: atributo privado da classe ( classe.__atributo é convertido para classe.__classe__atributo ).
+* **\_\_dois_underscores_no_início**: atributo privado da classe.
 
-* **\_\_dois_underscores_no_início_e_no_fim\_\_**: atributos ou objetos especiais, como \_\_init\_\_ , \_\_import\_\_ ou \_\_file\_\_ . As vezes estes podem ser definidos pelo usuário para disparar alguma ação especial (sobrecarga de operadores, por exemplo). 
-
-### 4.2 Convenções para Nomes:
-        
-Nomes a evitar Nunca use os caracteres 'l' (L minúsculo), 'O' (o maiúsculo) ou 'I' (i maiúsculo) sozinhos como nomes de variáveis. Em algumas fontes, esses caracteres são indistinguíveis dos números um e zero. Quando tentado a usar somente 'l', use 'L'.
-
-#### Nomes de Módulos
-
-* Módulos devem ter nomes ou em PalavrasComeçandoPorMaíusculas ou totalmente_em_minúsculas. Módulos que contenham uma única classe podem ter o mesmo nome da classe (como no módulo StringIO, por exemplo). Módulos que exportam apenas funções são normalmente nomeados em minúsculas. Como nomes de módulos são mapeados para nomes de arquivos, e alguns sistemas de arquivo não apenas desprezam maiúsculas e minúsculas como também reduzem o comprimento do nome, é importante que eles sejam escolhidos de forma a serem curtos e não entrar em conflito com outros módulos. Isso não é um problema em sistemas Unix ou Linux, mas pode ser um problema se o código for usado em Mac ou Windows.
-
-* Há uma convenção surgindo de que quando uma extensão escrita em C ou C++ tem um módulo em Python que ofereça uma interface de alto nível, este módulo deve ter o nome em PalavrasComeçandoPorMaiúsculas, enquanto o módulo em C/C++ deve ter o nome todo em minúsculas, começando por um underscore (_socket, por exemplo).
-
-#### Nomes de Classes
-
-* Quase sem exceção, nomes de classe devem usar o padrão de PalavrasComeçandoPorMaiúscula, exceto no caso de classes para uso interno, que devem começar com um underscore.
-
-#### Nomes de Exceptions
-
-* Se um módulo define uma única exception usada para todos os tipos de erro, ela é geralmente chamada "error" ou "Error".
-        
-#### Nomes de Funções
-
-* Funções globais, exportadas por um módulo podem usar tanto o padrão PalavrasComeçandoPorMaiúscula, quanto totalmente em minúsculas ou minúsculas_separadas_por_underscore). Não há nenhuma preferência clara, mas o primeiro estilo costuma ser mais usado para funções que provêm mais funcionalidade, enquanto o segundo é usado por funções mais simples.
-        
-* Variáveis Globais Variáveis globais devem ser usadas somente dentro do módulo. As convenções são as mesmas para funções. Módulos que são projetados para ser usados com 'from M import *' devem ter suas globais com um underscore como prefixo, para evitar que sejam exportadas.
-        
-#### Nomes de Métodos
-
-* Vale o mesmo para as funções. Use dois underscores quando for importante que apenas a classe atual acesse um atributo. (mas tenha em mente que isso não torna o método realmente privado. Um usuário insistente ainda pode acessá-lo de diversas formas, através do atributo \_\_dict\_\_ por exemplo). 
-
-### 4.3 Herança
-
-Decida sempre se os métodos de uma classe e as variáveis de uma instância serão públicos ou não. Em geral, nunca torne variáveis públicas, a menos que você esteja implementando algum tipo de registro. Decida ainda se os atributos serão privados ou não. A diferença entre eles é que atributos privados são aqueles que jamais terão utilidade para uma subclasse, enquanto os públicos podem ter. É prudente projetar suas classes tendo a possibilidade de herança em mente. 
-
-### 4.4 Atributos privados e publicos
-
-Atributos privados devem ter dois underscores no começo e nenhum no fim. Atributos não-públicos devem ter um underscore no começo e nenhum no fim.
-
-Atributos públicos não devem ter underscores nem no começo, nem no fim, a menos que eles entrem em conflito com palavras reservadas, caso em que um único underscore no fim é preferível a um no começo, ou a uma pronúncia diferente, como class_ ao invés de klass. 
+* **\_\_dois_underscores_no_início_e_no_fim\_\_**: atributos ou objetos especiais, como \_\_init\_\_ , \_\_import\_\_ ou \_\_file\_\_ . As vezes estes podem ser definidos pelo usuário para disparar alguma ação especial (sobrecarga de operadores, por exemplo).  
 
 <a name="recomendacoes"></a>
-## 5. Recomendações ao Programar
+### Recomendações ao Programar
 
 Comparações com singletons, como None, False e True devem sempre ser feitas com "is" ou "is not". Além disso, cuidado para não escrever "if x" quando o que você deseja é "if x is not None", como ao testar se uma variável ou argumento que tem um valor padrão de None, teve outro valor atribuído.
 
@@ -270,68 +258,39 @@ Classes são sempre preferidas à strings, como em exceptions. Módulos ou pacot
 
 ```py
 class MessageError(Exception):
-    """Base class for errors in the email package."""
+    """
+    Base class for errors in the email package.
+    """
 ```
-
-Use métodos do objeto string ao invés do módulo string, a menos que seja exigida compatibilidade com versões de Python anteriores à 2.0. Os métodos são muito mais rápidos e têm a mesma API de strings Unicode.
 
 Evite fatiar strings quando verificando prefixos ou sufixos. Use os métodos startswith() e endswith(), que são mais eficientes e menos sujeitos a erro. Por exemplo:
 
-Não use:
-
 ```py
+# Wrong
 if foo[:3] == 'bar':
-```
 
-E sim:
-
-```py
+# Correct
 if foo.startswith('bar'):
 ```
 
-A exceção é se existir a necessidade do seu código de funcionar com versões de Python anteriores à 1.5.2.
-
 Comparações de tipo de objetos devem sempre usar isinstance() ao invés de comparar tipos diretamente. Exemplo:
 
-Não use:
-
 ```py
+# Wrong
 if type(obj) is type(1):
-```
 
-E sim:
-
-```py
+# Correct
 if isinstance(obj, int):
 ```
 
-Quando estiver verificando se o objeto é uma string, lembre-se que ele também pode ser uma string unicode! Em Python 2.3, str e unicode têm uma classe base em comum, basestring, então você pode simplesmente escrever:
+Com sequências (strings, listas, tuples), tenha em mente o fato de que, quando vazias, elas são falsas em um contexto booleano, portanto, **"if not sequence"** ou **"if sequence"** são preferíveis a **"if len(sequence)"** ou **"if not len(sequence)"**.
+
+Não compare valores booleanos com True e False usando ==
 
 ```py
-if isinstance(obj, basestring):
-```
-
-Em Python 2.2 o módulo types tem o tipo StringTypes para o mesmo propósito:
-
-```py
-from types import StringTypes
-if isinstance(obj, StringTypes):
-```
-
-Com seqüências (strings, listas, tuples), tenha em mente o fato de que, quando vazias, elas são falsas em um contexto booleano, portanto, "if not seq" ou "if seq" são preferíveis a "if len(seq)" ou "if not len(seq)".
-
-Não use strings que dependam de uma quantia significativa de espaços no começo ou no fim. A quantidade desses espaços é visualmente indistinguível e alguns editores até mesmo a ajustam.
-
-Não compare valores booleanos com True e False usando == (o tipo Bool é novo em Python 2.3)
-
-Não use
-
-```py
+# Wrong
 if greeting == True:
-```
 
-E sim
-
-```py
+# Correct
 if greeting:
 ```
