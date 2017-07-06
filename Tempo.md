@@ -62,7 +62,7 @@ Este é um processo fundamental responsável pela estabelecimento de uma relaç�
 
 Após adquirir conhecimento sobre as atividades que devem ser feitas e suas relações de dependência e estimar as durações das mesmas, deve-se sequenciá-las em um documento que consiste no cronograma. O mesmo é extremamente importante para dar uma visibilidade geral sobre o projeto. Além disso, o cronograma consiste na principal forma de monitoramento e controle referente ao escopo de tempo do projeto.
 
-IMAGEM DO CRONOGRAMA
+![cronograma](https://user-images.githubusercontent.com/14116020/27892331-69b9c22c-61d5-11e7-903f-d2a5671a22fe.png)
 
 <a name="controle" /></a>
 ## 6. Controle do Cronograma
