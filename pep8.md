@@ -10,8 +10,7 @@
 8. [Múltiplos comandos](#comandos)
 9. [Armazenamento de funções](#funcoes)
 
-<a name="pep8"></a>
-## PEP 8
+## [PEP8](https://www.python.org/dev/peps/pep-0008/)
 
 <a name="tabulação"></a>
 ### Indentação
