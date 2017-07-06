@@ -5,7 +5,7 @@
 1. <a href="#introducao">Introdução.</a>
 1. <a href="#evm">EVM.</a>
 
-<a name="introducao" />
+<a name="introducao" /></a>
 ## Introdução
 
 De acordo com o artigo AgileEVM – Earned Value Management in Scrum Projects a AgileEVM ( Agile Earned Value Management ) é uma adaptação da EVM tradicional, agregando valores de custo, cronograma e escopo, tudo isso relacionado com uma baseline planejada no inicio da release.
@@ -36,7 +36,7 @@ Para isso foi definido o uso das métricas descritas na seção seguinte. Além 
 |CPI|Índice de performance de custo|Valor Agregado(EV) / Custo Real(AC)|
 |SPI|Índice de performance planejado|Valor Agregado(EV) / Valor Planejado(PV)|
 
-<a name="evm" />
+<a name="evm" /></a>
 ## EVM
 
 O EVM do projeto pode ser encontrado <a href="#">aqui</a>.
