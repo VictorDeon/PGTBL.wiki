@@ -1,70 +1,76 @@
 ## Sumário
 
-1. [Particularidades do python](#particularidades)
-2. [Boas práticas de programação](#praticas)
-3. [SOLID](#solid)
+* [Boas práticas de programação](tecprog)
+* [SOLID](solid)
+* [PEP8 - Python](#pep8)
+  - [Indentação](#identacao)
+  - [Tabulação](#tabulacao)
+  - [Comprimento máximo de linhas](#linhas)
+  - [Linhas em branco](#branco)
+  - [Imports](#imports)
+  - [Expressões](#expressoes)
+  - [Argumentos](#argumentos)
+  - [Múltiplos comandos](#comandos)
+  - [Armazenamento de funções](#funcoes)
 
-## 1. Formatação do Código
+<a name="pep8"></a>
+## PEP 8
 
-#### 1.1 Indentação
+<a name="tabulação"></a>
+### Indentação
 
 * 4 espaços por nível de identação.
 
-#### 1.2 Tabulações ou espaços
+<a name="tabulacao"></a>
+### Tabulações ou espaços
 
 * Nunca misture tabulações e espaços.
 
 * A forma mais popular de indentar código em Python é somente com espaços.
 
-#### 1.3 Comprimento máximo de linhas:
+<a name="linhas"></a>
+### Comprimento máximo de linhas:
 
 * Limite de linhas de 79 colunas ou caracteres.
 
 * Caso algo passe de 80, quebre com uma barra invertida **\** e continue na linha de baixo no mesmo nível de identação.
 
 ```py
-    class Rectangle(Blob):
+    class Function(Blob):
 
         def __init__(self, width, height, color='black',
                      emphasis=None, highlight=0):
-
             
             if width == 0 and height == 0 and \
                color == 'red' and emphasis == 'strong' or \
                highlight > 100:
 
                 raise ValueError, "sorry, you lose"
-
-            if width == 0 and height == 0 and (color == 'red' or
-                                               emphasis is None):
-
-                raise ValueError, "I don't think so"
-
-            Blob.__init__(self, width, height,
-                          color, emphasis, highlight)
 ```
 
 * Tente ao máximo armazenar condicionais complexos ou fluxos complexos em variáveis ou métodos para simplifica-lá.
 
-#### 1.4 Linhas em branco
+<a name="branco"></a>
+### Linhas em branco
 
 * Separe funções e definições de classe com duas linhas em branco.
 
 * Métodos dentro de uma classe devem ser separados com uma única linha em branco.
 
-* Quando linhas em branco são usadas para separar métodos, deve haver também uma linha em branco entre a linha 'class' e o primeiro método da classe ou seus atributos.
+* Quando linhas em branco são usadas para separar métodos, deve haver também uma linha em branco entre a linha **class** e o primeiro método da classe ou seus atributos.
 
 * Use linhas em branco para separar blocos lógicos dentro de métodos e funções.
 
-#### 1.5 Import
+<a name="import"></a>
+### Import
 
 * Imports devem sempre ser feitos em linhas separadas, por exemplo: 
 
 ```py
-# incorreto
+# Wrong
 import sys, os
 
-# correto
+# Correct
 import sys
 import os
 from types import StringType, ListType
@@ -83,17 +89,17 @@ from MyClass import MyClass
 from foo.bar.YourClass import YourClass
 ```
 
-* No entanto, se isso causar conflitos com nomes, use, mas somente se tiver conflito: 
+* No entanto, se isso causar conflitos com nomes, use o exemplo abaixo, mas somente se tiver conflito: 
 
 ```py
 import MyClass
-import foo.bar.YourClass
+import foo.bar.MyClass
 ```
 
-#### 1.6 Espaços em expressões e instruções
+### Espaços em expressões e instruções
 
 ```py
-# Errado:
+# Wrong:
 food_list( meat[ 1 ], { eggs: 2 } )
 if x == 4 :
 if(x == 4):
@@ -102,7 +108,7 @@ dictionary ['key'] = my_list [index]
 x             = 2
 long_variable = 3
 
-# Certo:
+# Correct:
 food_list(meat[1], {eggs: 2})
 if x == 4:
 if x == 4:
@@ -112,17 +118,16 @@ x = 2
 long_variable = 3
 ```
 
-#### 1.7 Expressões
+<a name="expressoes"></a>
+### Expressões
 
 * Sempre circunde os seguintes operadores binários com um único espaço de cada lado: $=, ==, <, >, !=, <>, <=, >=, in, not in, is, and, or, not$
 
 * Para qualquer operação de $+, -, /, *, //, %, ...$ use espaços entre os operadores.
 
-* Não use espaços entre o parentese  e a operação ou entre parenteses aninhados: $((x * y) + (x + y))$
+* Não use espaços entre o parentese e a operação ou entre parenteses aninhados: $((x * y) + (x + y))$
 
-* Para expressões com parenteses $((x - y) * (x * y)) / (x + y)$ use espaço entre um parente e outro.
-
-* Use sempre variáveis em minúsculo (x) evite misturar x com X.
+* Use sempre variáveis em minúsculo (x) evite misturar maiúsculo com minúsculo, por exemplo, x com X.
 
 * Exemplo de uma boa expressão:
 
@@ -130,23 +135,25 @@ long_variable = 3
 x = ((x + y) * (x * z)) / ((x // 2 - x % 2) + y)
 ```
 
-#### 1.8 Argumentos
+<a name="argumentos"></a>
+### Argumentos
 
 * Não use espaços ao redor do sinal de igual (=) quando usado para indicar um valor padrão de um argumento. 
 
 * Use espaço entre uma virgula e o próximo argumento
 
 ```py
-# Errado:
+# Wrong:
 def subtration(x,y = 0):
     return x - y
 
-# Certo:
+# Correct:
 def subtration(x, y=0):
     return x - y
 ```
 
-### 1.9 Múltiplos comandos:
+<a name="comandos"></a>
+### Múltiplos comandos
 
 * Não use múltiplos comandos na mesma linha
 
@@ -163,6 +170,9 @@ do_one()
 do_two()
 do_three()
 ```
+
+<a name="funcoes"></a>
+### Armazenamento de funções
 
 * Para inserir uma função em outra função, evite usar o lambda a menos que seja uma expressão muito simples e se usar armazene em uma variável antes.
 
@@ -186,84 +196,6 @@ INCREMENT = 2
 numbers = range(INITIAL, END, INCREMENT)
 for number in numbers:
     print(number, end=' ')
-```
-
-<a name="comentarios"></a>
-## 2. Comentários
-
-```py
-# Correct
-# wrong
-#Wrong
-#wrong
-```
-* **Comentar linha individual**:
-
-  - Quando a linha de código é extremamente complicada e não há como simplificar
-  - Quando registrar um erro já ocorrido em uma linha
-
-```py
-# This line do this...
-```
-
-* **Comentar paragrafo de código**:
-
-  - No máximo duas linhas e escreve o por que em vez de como,
-  - Utilize o comentário para preparar o leitor para o que vem a seguir,
-  - Se for por motivo de performace, deixe claro o beneficio
-
-* **Comentar declaração de variáveis**:
-
-  - Descrever aspectos da variável que o nome não consegue representar,
-  - Por exemplo, unidade de medida, o intervalo permitido para valores númericos, documentar variáveis globais
-  - Devem ser separados da variável por pelo menos dois espaços.
-
-* **Comentar estruturas de controle**:
-
-    - Para estruturas de decisão como if e case, pode-se comentar o motivo da decisão e um resumo do resultado obtido,
-    - No caso de loops, pode ser indicado o seu propósito, inclua sempre antes da estrutura de controle
-
-* Sempre tenha como prioridade manter os comentários atualizados com as mudanças no código, e sempre comente em ingles!
-
-<a name="docstring"></a>
-## 3. Docstrings
-
-* Escreva docstrings para todo módulo, função, classe e método público. Elas não são necessárias para métodos "privados", mas é recomendável ter um comentário que explique o que ele faz. Este comentário deve estar logo após a declaração.
-
-* A **PEP 257** descreve as convenções usadas para docstrings. As mais importantes a lembrar são que deve sempre usar aspas triplas (string multiline) mesmo que a dosctring ocupe apenas uma linha (facilita uma possível expansão posterior) e que as aspas triplas que finalizam uma dosctring em múltiplas linhas deve estar em uma linha separada.
-
-```py
-def function(x, y):
-    """
-    | Short description
-    |
-    | Long description
-    |
-    | Parameters:
-    |
-    |    @param x: Short description
-    |    @type x: integer
-    |
-    |    @param y: Short description
-    |    @type y: string
-    |
-    | Return:
-    |
-    |    Short description of return
-    |
-    | Exception:
-    |
-    |    @expection TypeError: Short description
-    |    @expection AssertError: Short description
-    |
-    | Example:
-    |
-    |    >>> x = function(10, 20)
-    |    30
-    |    >>> x = function(30, 40)
-    |    70
-    """
-    return something
 ```
 
 <a name="nomes"></a>
