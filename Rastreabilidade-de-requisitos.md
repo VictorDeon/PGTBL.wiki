@@ -12,8 +12,6 @@
 
 O processo utilizado foi baseado no SAFe com várias adaptações pessoais.
 
-Neste documento serão apresentados os requisitos elicitados, desde os épicos, localizados no mais alto nível do SAFe até as histórias de usuário no nível Team, o nível mais abaixo no SAFe.
-
 <a name="portifolio" /></a>
 ## 2. Nível de Portifolio
 
