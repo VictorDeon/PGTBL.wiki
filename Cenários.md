@@ -31,7 +31,7 @@ Trata-se de uma estratégia reconhecida para compreender as interações entre a
 |**Objetivo**|Descrever como funciona desde a pesquisa até a inserção do aluno na turma de um disciplina|
 |**Atores**|Aluno|
 |**Recursos**|Software|
-|**Episódios**|O professor ao criar a disciplina irá criar as turmas desta disciplina, o aluno terá um campo de pesquisa na qual ele irá pesquisar uma disciplina e irá mostrar todas as turmas desta disciplina além do professor que a ministra, com isso ele poderá ter acesso a turma através de uma senha que será disponibilizado pelo professor que criou a turma|
+|**Episódios**|O professor ao criar a disciplina irá criar as turmas desta disciplina com o limite máximo de alunos, o aluno terá um campo de pesquisa na qual ele irá pesquisar uma disciplina e irá mostrar todas as turmas desta disciplina além do professor que a ministra, com isso ele poderá ter acesso a turma através de uma senha que será disponibilizado pelo professor que criou a turma|
  
 ### Cenário 04
  
