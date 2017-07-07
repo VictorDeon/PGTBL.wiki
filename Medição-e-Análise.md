@@ -588,29 +588,63 @@ QUALIDADE ARTIGO
   </tr>
 </table>
 
-<a name="criterios" /></a>
-## 6. Critérios de Qualidade
+<a name="rastreabilidade" /></a>
+## 6. Rastreabilidade
 
-### 6.1 Qualidade de código
+Junto com o processo de GQM que foi o paradigma que norteou a equipe durante as fases de concepção e planejamento do projeto, a rastreabilidade seguiu com a visão, onde a definição do plano seguiu no formato ​ top-down ​ de objetivos, questões e métricas, então foi elaborado uma matriz de rastreabilidade que auxiliará a interpretação dos dados coletados, este que se dá na forma de ​ bottom-up ​ para melhor percepção dos resultados gerados pela medição. No topo da matriz estão os objetivos, abaixo são mostradas as questões e na sua base são apresentadas as métricas abstraídas. Lembrando que cada métrica está conectada a questão que deu origem a ela, e as matrizes estão organizadas por objetivo.
+
+![rastreabilidade](https://user-images.githubusercontent.com/14116020/27944268-2f4f06f0-62bc-11e7-9652-8edb1ba800a9.png)
+
+
+<table>
+  <tr>
+    <th>Objetivos</th>
+    <th>Questões</th>
+    <th>Métricas</th>
+  </tr>
+  <tr>
+    <td rowspan="5">O1: A qualidade de código</td>
+    <td>Q1.1 O software está com uma cobertura de código aceitável?</td>
+    <td>M1.1.1 Cobertura de Testes</td>
+  </tr>
+  <tr>
+    <td rowspan="4">Q1.2 A qualidade do codigo está aceitavel?</td>
+    <td>M1.2.1 Indice de qualidade GPA</td>
+  </tr>
+  <tr>
+    <td>M1.2.2 Complexidade Ciclomática dos arquivos</td>
+  </tr>
+  <tr>
+    <td>M1.2.3 Quantidade de issues geradas pela ferramenta de análise estática</td>
+  </tr>
+  <tr>    
+    <td>M1.2.4 Churn: Alterações de arquivo</td>
+  </tr>
+  <tr>
+    <td>O2: O conhecimento da equipe.</td>
+    <td>Q2.1 A equipe está tendo conhecimento suficiente para desenvolver a aplicação?</td>
+    <td>M2.1.1 Quadro de conhecimento</td>
+  </tr>
+</table>
+
+<a name="criterios" /></a>
+## 7. Critérios de Qualidade
+
+### 7.1 Qualidade de código
 
 O [PEP8 - Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/) estabelece padrões de codificação que devem ser utilizados na implementação do software. A partir do PEP8 foi desenvolvido a Folha de estilo que visa aplicar uniformidade na escrita de código buscando melhorar a qualidade do mesmo em termos de legibilidade e manutenabilidade. Nela constam parâmetros tais como espaçamentos, linhas em branco, nomes de funções, variáveis e afins, e pequenas técnicas simplistas que visam impactar em um código mais eficaz através da identificação de anti-patterns.
 
-### 6.2 Integração Contínua
+### 7.2 Integração Contínua
 
 É uma prática de integração frequente das diversas partes de código de forma a evitar precocemente diversos problemas que possam surgir em uma integração de código tardia. O desenvolvimento do projeto contará com auxílio da ferramenta Travis CI para integração contínua de código.
 
 O Travis apresenta um dashboard com todas as builds feitas. As builds são feitas toda vez que há um novo commit no repositório do projeto na branch dev, o travis irá travar qualquer pull request que não passe na build, testes e que esteja com a qualidade de código ruim.
 
-### 6.3 Usabilidade
+### 7.3 Usabilidade
 
 O framework Bootstrap será utilizado visando melhorar a experiência de usuário e implementar responsividade nas telas do sistema. Serão feitos protótipos de alta fidelidade e validados com o cliente antes da construção da interface, para que as mesmas sigam o protótipo aprovado pelo cliente sendo ele reutilizavel.
 
 Utilizar de algums ferramentas de UX para que o software possa ter uma boa aceitação no meio social, técnicas com 360 view entre outras...
-
-<a name="rastreabilidade" /></a>
-## 7. Rastreabilidade
-
-FAZER
 
 <a name="ferramentas" /></a>
 ## 8. Ferramentas Utilizadas
