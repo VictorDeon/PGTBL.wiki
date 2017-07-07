@@ -225,7 +225,7 @@ Futuramente o software também estará disponível em IOS e Android, logo o usu�
  
 ### 5.2 Restrições de confiabilidade
  
-O sistema deve ter cobertura de testes - mínimo de 90%;
+O sistema deve ter cobertura de testes - mínimo de 50%;
  
 <a name="qualidade"></a>
 ## 6 Requisitos de Qualidade
