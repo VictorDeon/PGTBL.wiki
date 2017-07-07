@@ -1,4 +1,4 @@
-## Brainstorm e Zen Voting
+## 1° Brainstorm e Zen Voting 10/07/2017
 
 Brainstrom é uma chuva de ideias, na qual equipe se reune e cada um vai dando ideias sem julgamentos, todas as ideias são validas.
 
@@ -31,5 +31,7 @@ Com isso todas a ideias do brainstorm é votada e as mais votadas vão ser prior
 |UX|Utilização e documentação de técnicas de _UX - User Experience_|:+1:|
 |SASS e GULP|Utilizar um pré-processador de CSS chamado SASS para melhorar o código do _frontend_ e o _Gulp_ para automatizar algumas tarefas do javascript||
 |SEO e Adword|Utilizar técnicas de _SEO_ e _Adword_ para melhorar a visibilidade do software no mercado|:-1:|
+
+## 2° Brainstorm e Zen Voting
 
 ## [Prototipo de alta fidelidade](Protótipos)
