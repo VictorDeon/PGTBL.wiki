@@ -228,7 +228,7 @@ Futuramente o software também estará disponível em IOS e Android, logo o usu�
 O sistema deve ter cobertura de testes - mínimo de 50%;
  
 <a name="qualidade"></a>
-## 6 [Requisitos de Qualidade](https://github.com/TeamBasedLearning/Backend/wiki/Framework-NFR)
+## [6 Requisitos de Qualidade](https://github.com/TeamBasedLearning/Backend/wiki/Framework-NFR)
 
 * **Arquitetura**: O sistema deve seguir a arquitetura cliente servidor definida no documento de [[Arquitetura]].
 
