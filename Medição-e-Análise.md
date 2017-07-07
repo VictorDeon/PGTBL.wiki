@@ -186,12 +186,7 @@ Será feito o uso de cinco métricas de qualidade de código e uma de conhecimen
 
 O acompanhamento dos valores das métricas será realizado com auxílio das ferramentas discutidas em [Ferramentas Utilizadas](#ferramentas). As métricas são coletadas a partir da branch dev. A coleta é realizada após a finalização de cada funcionalidade e serão utilizadas para avaliar a necessidade de refatoração, conforme deliberado em cada métrica e possivelmente apontar vícios de programação, de forma que a equipe de gerência pode sugerir melhorias antes da codificação de novas funcionalidades e antes de disponibilizar o código na branch master.
 
-### 4.1 Indicadores
-
-Os indicadores são as bases as quais buscam auxiliar na interpretação e verificação das métricas definidas, pois os mesmo buscam, quando possível, representar numericamente os dados das métricas, ou representar de uma forma mais palpável para a compreensão, interpretação, análise, conclusão e agregação de outras métricas para a confecção de um relatório de resultados. Os indicadores estão apresentados incorporados às métricas.
-
-<a name="detalhamento"></a>
-## 5. Detalhamento das métricas
+### 4.1 Tipos de métricas
 
 **Tipos de métricas**: Métrica é uma definição matemática, algorítmica ou função usada para obter uma avaliação quantitativa de um produto, processo ou recurso (ISO-9126-1, 1991).
 
@@ -203,6 +198,8 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
 |**Métrica Indireta**|Caso a medida de uma métrica a ser coletada depende da medida de outras métricas para compor o seu valor|Tamanho do software, depende da quantidade de linhas, arquivos e etc...|
 |**Métrica Interna**|Aplicadas a um produto não-executável que permite avaliar os produtos de software antes do produto ser executável, também mede atributos internos de uma entidade ou indica atributos externos.|Especificações, código fonte, e etc...|
 |**Métrica Externa**|Obtidas a partir do comportamento do sistema através de testes, operação ou observando sua execução em um ambiente e permite avaliar durante o teste e operação.|Número de bugs, erros, e etc...|
+
+### 4.2 Tipos de escala
 
 **Tipos de escala**: Definem proporções entre medidas de mesma unidade, variam em significado dos valores admitidos e operações sobre esses valores, pode ser ordinal, nominal, intervalo, racional ou absoluta
 
@@ -217,6 +214,13 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
 **Medidas**: Valores propriamente ditos
 
 **Unidade**: Uma medida representa um valor de uma métrica em uma dada unidade.
+
+### 4.3 Indicadores
+
+Os indicadores são as bases as quais buscam auxiliar na interpretação e verificação das métricas definidas, pois os mesmo buscam, quando possível, representar numericamente os dados das métricas, ou representar de uma forma mais palpável para a compreensão, interpretação, análise, conclusão e agregação de outras métricas para a confecção de um relatório de resultados. Os indicadores estão apresentados incorporados às métricas.
+
+<a name="detalhamento"></a>
+## 5. Detalhamento das métricas
 
 ### 5.1 Cobertura de código
 
