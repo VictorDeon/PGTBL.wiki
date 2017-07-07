@@ -99,7 +99,17 @@ As histórias de usuário possuem três tipos de prioridades, são elas:
 
 * **Desejável**: Sem estes recursos o sistema já atende as necessidades do cliente, podem ser adicionados posteriormente.
 
-As dificuldades segue o planningpoker, temos níveis de dificuldade entre :one:, :two:, :three:, :five:, :eight:, :one::three:, :two::one: na qual podemos definir que nível :one: a :three: equivale a um dia de trabalho, nível :five: equivale a um dia de trabalho, nível :eight: equivale a uma semana de trabalho, nível :one::three: uma semana e nível :two::one: é desconhecido.
+As dificuldades segue o planningpoker, temos níveis de dificuldade entre: 
+
+* :one:
+* :two:
+* :three:
+* :five:
+* :eight:
+* :one::three:
+* :two::one: 
+
+Podemos definir que nível :one: a :three: equivale a um dia de trabalho, nível :five: equivale a três dias de trabalho, nível :eight: equivale a uma semana de trabalho, nível :one::three: duas semanas e nível :two::one: é desconhecido.
 
 
 |ID |Feature|História de usuário|Prioridade|Dificuldade|
