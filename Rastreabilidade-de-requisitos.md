@@ -5,8 +5,6 @@
 1. <a href="#programa">Nível de programa.</a>
 1. <a href="#time">Nível de time</a>
 
-***
-
 <a name="introducao" /></a>
 ## 1. Introdução
 
