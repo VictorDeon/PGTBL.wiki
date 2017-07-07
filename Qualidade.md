@@ -11,7 +11,7 @@
 
 1. <a href="#objetivos">Objetivos.</a>
 1. <a href="#processo">Processo de medição GQM.</a>
-1. <a href="#objetivos">Objetivos estratégicos.</a>
+1. <a href="#estrategicos">Objetivos estratégicos.</a>
 1. <a href="#questoes">Questões.</a>
 1. <a href="#metricas">Métricas de Qualidade.</a>
 1. <a href="#detalhamento">Detalhamento das Métricas.</a>
@@ -44,7 +44,7 @@ O GQM é composto das seguintes fases:
 
 * **Interpretação​**: Na qual os dados coletados são analisados para identificar as respostas às questões e realizar o feedback a equipe.
 
-<a name="objetivos"></a>
+<a name="estrategicos"></a>
 ## 3. Objetivos estratégicos
 
 Foi definido dois objetivos estratégicos para a coleta de métricas:
