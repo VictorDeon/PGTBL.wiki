@@ -99,12 +99,12 @@ As histórias de usuário possuem três tipos de prioridades, são elas:
 
 * **Desejável**: Sem estes recursos o sistema já atende as necessidades do cliente, podem ser adicionados posteriormente.
 
-As dificuldades segue o planningpoker, temos níveis de dificuldade entre 1, 2, 3, 5, 8, 13, 21 na qual podemos definir que nível 1 a 5 equivale a um dia de trabalho, nível 8 equivale a 3 dias de trabalho, nível 13 uma semana e nível 21 é desconhecido.
+As dificuldades segue o planningpoker, temos níveis de dificuldade entre :one:, :two:, :three:, :five:, :eight:, :one::three:, :two::one: na qual podemos definir que nível :one: a :three: equivale a um dia de trabalho, nível :five: equivale a um dia de trabalho, nível :eight: equivale a uma semana de trabalho, nível :one::three: uma semana e nível :two::one: é desconhecido.
 
 
 |ID |Feature|História de usuário|Prioridade|Dificuldade|
 |:-:|:-----:|:------------------|:--------:|:---------:|
-|US01|FE01|Eu como usuário, desejo |Essencial|5|
+|US01|FE01|Eu como usuário, desejo me cadastrar no sistema TBL|Essencial|:five:|
 
 <a name="time" /></a>
 ## 4. Nível de Time
