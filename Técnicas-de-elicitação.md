@@ -34,4 +34,6 @@ Com isso todas a ideias do brainstorm é votada e as mais votadas vão ser prior
 
 ## 2° Brainstorm e Zen Voting
 
+A definir
+
 ## [Prototipo de alta fidelidade](Protótipos)
