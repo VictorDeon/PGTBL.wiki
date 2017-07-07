@@ -58,7 +58,7 @@ Dado que um dos objetivos dos stakeholders é a implantação do TBL (Team Based
 |:---:|:-----:|:--------|:---------|
 |EP01|FE01|O sistema deve permitir que usuário efetue cadastro, login e logout.|Alta|
 
-**2.2.4 [Enables](Framework NFR)**
+**2.2.4 [Enables](https://github.com/TeamBasedLearning/Backend/wiki/Framework-NFR)**
 
 * **Arquitetura**: O sistema deve seguir a arquitetura MVC - Model-View-Controller.
 
