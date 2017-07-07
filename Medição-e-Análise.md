@@ -32,6 +32,8 @@ A finalidade deste documento é descrever decisões que dizem respeito ao planej
 <a name="processo" /></a>
 ## 2. Processo de medição GQM
 
+![processo_gqm](https://user-images.githubusercontent.com/14116020/27945080-4e1f117e-62c1-11e7-919f-1e6d71582f00.png)
+
 O processo de medição deve ser estabelecido durante o projeto para assegurar que dados úteis e relevantes sejam coletados, e esse processo segue o padrão ISO/IEC/IEEE 15939:2008 que é o padrão internacional que define um processo de medição aplicável às disciplinas de gestão e engenharia de software e sistemas.
 
 O processo utilizado será o GQM já que o GQM é uma abordagem mais específica, pois define questões para um objetivo específico e a partir das questões são definidas as métricas. A ideia base desta abordagem é, para cada meta estabelecida dentro da organização, identificar questões possíveis de serem respondidas com a análise de medidas coletadas para métricas, sendo a Medição então fundamentada em metas que a organização visa alcançar. O modelo de medida proposto por este método contém três níveis: **conceitual** (objetivos), **operacional** (questões) e **quantitativo** (métricas).
