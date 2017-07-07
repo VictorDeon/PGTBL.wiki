@@ -56,8 +56,18 @@ Dado que um dos objetivos dos stakeholders é a implantação do TBL (Team Based
 |:---:|:-----:|:--------|:---------|
 |EP01|FE01|O sistema deve permitir que usuário crie uma conta no sistema.|Alta|
 |EP01|FE02|O sistema deve permitir que usuário efetue login.|Alta|
-|EP01|FE03|O sistema deve permitir que usuário efetue cadastro, login e logout.|Alta|
+|EP01|FE03|O sistema deve permitir que usuário efetue logout.|Alta|
 |EP01|FE04|O sistema deve identificar se o usuário é professor ou aluno.|Alta|
+|EP01|FE05|O sistema deve dar permissões de professor para professor e de aluno para aluno no sistema.|Alta|
+|EP02|FE06|O sistema deve ter uma ferramenta de análise estática de código para coletar métricas.|Alta|
+|EP02|FE07|O sistema deve ter um ambiente de produção para deploy utilizando o docker.|Alta|
+|EP02|FE08|O sistema deve ter um sistema de integração continua, automatizando build, e limitando pull requests invalidos.|Alta|
+|EP02|FE09|O sistema deve ter um sistema de cobertura de testes para realização dos testes unitarios e de integração.|Alta|
+|EP02|FE10|O sistema deve ter um sistema de automatização de testes de usabilidade no frontend.|Alta|
+|EP03|FE11|O professor deve conseguir realizar o CRUD de disciplinas/turmas que ele irá ministrar.|Alta|
+|EP03|FE12|O sistema deve permitir a busca por disciplinas pelos alunos.|Alta|
+|EP03|FE13|O sistema deve permitir inserir alunos nas disciplinas.|Alta|
+|EP03|FE14|O professor deve conseguir inserir, visualizar ou retirar alunos de determinada disciplina/turma.|Alta|
 
 **2.2.4 [Enables](https://github.com/TeamBasedLearning/Backend/wiki/Framework-NFR)**
 
@@ -100,24 +110,46 @@ As histórias de usuário possuem três tipos de prioridades, são elas:
 
 * **Desejável**: Sem estes recursos o sistema já atende as necessidades do cliente, podem ser adicionados posteriormente.
 
-As dificuldades segue o planningpoker, temos níveis de dificuldade entre: 
+As dificuldades segue o planningpoker, cada nível equivale a dias de trabalho e US pronta equivale a backend, frontend e testes prontos, temos níveis de dificuldade entre: 
 
-* :one: Alguns minutos de trabalho
-* :two: Algumas horas de trabalho
-* :three: Um dia de trabalho
-* :five: Três dias de trabalho
-* :eight: Uma semana de trabalho
-* :one::three: Três semanas de trabalho
-* :two::one: Desconhecido
+* :one: Equivale a um dia de trabalho.
+* :two: Equivale a dois dias de trabalho.
+* :three: Equivale a três dias de trabalho.
+* :five: Equivale a cinco dias de trabalho.
+* :eight: Equivale a mais ou menos uma semana de trabalho.
+* :one::three: Equivale mais ou menos duas semanas de trabalho.
+* :two::one: Desconhecido.
 
 |ID |Feature|História de usuário|Prioridade|Dificuldade|
 |:-:|:-----:|:------------------|:--------:|:---------:|
 |US01|FE01|Eu como usuário, desejo me cadastrar no sistema TBL|Essencial|:five:|
 |US02|FE02|Eu como usuário, desejo com as minhas credenciais de cadastro, logar no sistema TBL|Essencial|:three:|
 |US03|FE03|Eu como usuário, desejo me deslogar do sistema TBL|Essencial|:two:|
-|US03|FE04|Eu como administrador, desejo saber se o usuário é professor ou aluno|Essencial|:one:|
-|US03|FE04|Eu como administrador, desejo dar permissões de professor a um usuário|Essencial|:one::three:|
-|US03|FE04|Eu como administrador, desejo dar permissões de aluno a um usuário|Essencial|:one::three:|
+|US04|FE04|Eu como administrador, desejo saber se o usuário é professor ou aluno|Essencial|:one:|
+|US05|FE05|Eu como administrador, desejo dar permissões de professor a usuários que se cadastrem como professor|Essencial|:one::three:|
+|US06|FE05|Eu como administrador, desejo dar permissões de aluno a usuários que se cadastrem como aluno|Essencial|:one::three:|
+|US06|FE06|Eu como administrador, desejo coletar métricas do meus software através de uma ferramenta de análise estática - codeclimate|Essencial|:one:|
+|US07|FE07|Eu como administrador, desejo ter um ambiente de deploy para inserção inicial no heroku|Essencial|:two::one:|
+|US08|FE07|Eu como administrador, desejo ter um ambiente de deploy para inserção final no AWS|Importante|:two::one:|
+|US09|FE08|Eu como administrador, desejo ter sistema de entrega continua que só fará a build e pull request se o código estiver de acordo com a folha de estilo e passar em todos os testes|Essencial|:two::one:|
+|US10|FE08|Eu como administrador, desejo ter sistema de entrega continua que ao passar na build insira automaticamente o pull request na dev/master e no docker de deploy|Útil|:two::one:|
+|US11|FE09|Eu como administrador, desejo ter uma ferramenta para análisar a cobertura de testes|Essencial|:eight:|
+|US12|FE09|Eu como administrador, desejo ter uma ferramenta para automatizar testes no frontend, unitario e de integração|Essencial|:eight:|
+|US13|FE10|Eu como administrador, desejo ter uma ferramenta para automatizar testes no frontend de usabilidade|Importante|:eight:|
+|US14|FE11|Eu como professor, desejo criar disciplinas que irei ministrar|Essencial|:3:|
+|US15|FE11|Eu como professor, desejo editar disciplinas que irei ministrar|Essencial|:3:|
+|US16|FE11|Eu como professor, desejo visualizar disciplinas que irei ministrar|Essencial|:5:|
+|US17|FE11|Eu como professor, desejo deletar disciplinas que irei ministrar|Essencial|:2:|
+|US18|FE11|Eu como professor, desejo criar turmas de uma determinada disciplina que irei ministrar|Essencial|:3:|
+|US19|FE11|Eu como professor, desejo editar turmas de uma determinada disciplina que irei ministrar|Essencial|:3:|
+|US20|FE11|Eu como professor, desejo visualizar turmas de uma determinada disciplina que irei ministrar|Essencial|:5:|
+|US21|FE11|Eu como professor, desejo deletar turmas de uma determinada disciplina que irei ministrar|Essencial|:2:|
+|US22|FE12|Eu como aluno, desejo procurar disciplinas disponibilizadas pelo professor, filtrando por disciplina e turma|Essencial|:3:|
+|US23|FE13|Eu como aluno, desejo entrar em uma turma de uma disciplinas disponibilizadas pelo professor, passando a senha que o professor disponibilizar|Essencial|:5:|
+|US24|FE13|Eu como aluno, desejo visualizar turma e disciplina que entrei|Essencial|:5:|
+|US25|FE14|Eu como professor, desejo visualizar alunos de uma turma de uma disciplinas que criei|Essencial|:5:|
+|US26|FE14|Eu como professor, desejo inserir alunos de uma turma de uma disciplinas que criei|Essencial|:5:|
+|US27|FE14|Eu como professor, desejo deletar alunos de uma turma de uma disciplinas que criei|Essencial|:2:|
 
 <a name="time" /></a>
 ## 4. Nível de Time
