@@ -30,7 +30,7 @@ Para uma melhor integração tanto do projeto quanto da equipe e uma comunicaç�
 |:--------:|:--------|
 |GitHub|Integrar os pequenos incrementos de software realizados individualmente, por cada integrante da equipe de desenvolvimento e permitir o acompanhamento do progresso de desenvolvimento do produto final.|
 |Google Drive|Permitir o acompanhamento da produção dos artefatos em tempo real, possibilitando correções antes do documento ser publicado|
-|Trello|Permitir o gerenciamento constante das tarefas que serão realizadas durante o projeto.|
+|Zenhub|Permitir o gerenciamento constante das tarefas que serão realizadas durante o projeto.|
 |Whatsapp e Email|Permite a comunicação entre os membros da equipe|
 
 <a name="controle" /></a>
