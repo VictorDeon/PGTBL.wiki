@@ -648,8 +648,6 @@ Utilizar de algums ferramentas de UX para que o software possa ter uma boa aceit
 
 * [Coveralls](https://coveralls.io/) - Contabilidade de cobertura de testes.
 
-* [Selenium](http://www.seleniumhq.org/) - Testes de aceitação automatizados.
-
 * [Code Climate](https://codeclimate.com/) - Avaliação das métricas de complexidade ciclomática e Churn.
 
 * [Bootstrap](http://getbootstrap.com/) - Framework para implementação de interface de usuário responsiva e melhoria da experiência de usuário como um todo.
