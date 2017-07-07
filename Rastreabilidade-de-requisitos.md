@@ -68,6 +68,7 @@ Dado que um dos objetivos dos stakeholders é a implantação do TBL (Team Based
 |EP03|FE12|O sistema deve permitir a busca por disciplinas pelos alunos.|Alta|
 |EP03|FE13|O sistema deve permitir inserir alunos nas disciplinas até o limite estipulado na turma.|Alta|
 |EP03|FE14|O professor deve conseguir inserir, visualizar ou retirar alunos de determinada disciplina/turma.|Alta|
+|EP03|FE15|O sistema deve conseguir calcular a quantidade de alunos na turma e criar grupos de alunos dessa turma de maneira randomica.|Alta|
 
 **2.2.4 [Enables](https://github.com/TeamBasedLearning/Backend/wiki/Framework-NFR)**
 
@@ -150,6 +151,7 @@ As dificuldades segue o planningpoker, cada nível equivale a dias de trabalho e
 |US25|FE14|Eu como professor, desejo visualizar alunos de uma turma de uma disciplinas que criei|Essencial|:five:|
 |US26|FE14|Eu como professor, desejo inserir alunos de uma turma de uma disciplinas que criei|Essencial|:five:|
 |US27|FE14|Eu como professor, desejo deletar alunos de uma turma de uma disciplinas que criei|Essencial|:two:|
+|US28|FE14|Eu como professor, desejo que ao fechar a turma ou atingir o limite seja criado os grupos de alunos de maneira automatica|Essencial|:eight:|
 
 <a name="time" /></a>
 ## 4. Nível de Time
