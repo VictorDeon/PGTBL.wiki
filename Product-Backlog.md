@@ -2,6 +2,12 @@
 
 Nesse documento está presente o conjunto de atividades necessárias para a construção da solução proposta. Há um relação direta entre cada História de Usuário e suas respectivas tarefas com o sistema de _issues_ disponibilizado pelo GitHub em conjunto com a poderosa extensão ZenHub, disponível para os navegadores Google Chrome e Mozilla Firefox.
 
+## Ferramenta
+
+A ferramenta utilizada foi o **zenhub**, para instala-la no só baixar o pluguin e instalar no seu navegador, a partir dai já conseguirá ver toda organização das issues projeto a partir da ferramenta.
+
+Link: https://www.zenhub.com/
+
 ## Organização
   
 Essa extensão permite uma melhor organização das _issues_ em diferentes quadros, dependendo de sua relevância e do estado corrente do projeto. Os seguintes quadros estão disponíveis na ferramenta ([Clique aqui para visualizar o quadro](#)):
