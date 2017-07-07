@@ -22,8 +22,8 @@ Em relação aos grupo tem que ser de 5 a 7 pessoas e o professor forma os grupo
  
 ### 3.1 Atividades:
  
-![TBL](https://user-images.githubusercontent.com/14116020/27849597-b49f2126-6124-11e7-9a48-b48f4885ca76.png)
- 
+![TBL](https://user-images.githubusercontent.com/14116020/27944196-a384ea22-62bb-11e7-8a7e-0d880bf700c2.png)
+
 #### 3.1.1 Preparação:
  
 * Etapa responsável por estudos individuais e pré classe pelos alunos.
