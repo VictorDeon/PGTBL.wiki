@@ -66,7 +66,7 @@ Dado que um dos objetivos dos stakeholders é a implantação do TBL (Team Based
 |EP02|FE10|O sistema deve ter um sistema de automatização de testes de usabilidade no frontend.|Intermediária|
 |EP03|FE11|O professor deve conseguir realizar o CRUD de disciplinas/turmas que ele irá ministrar.|Alta|
 |EP03|FE12|O sistema deve permitir a busca por disciplinas pelos alunos.|Alta|
-|EP03|FE13|O sistema deve permitir inserir alunos nas disciplinas.|Alta|
+|EP03|FE13|O sistema deve permitir inserir alunos nas disciplinas até o limite estipulado na turma.|Alta|
 |EP03|FE14|O professor deve conseguir inserir, visualizar ou retirar alunos de determinada disciplina/turma.|Alta|
 
 **2.2.4 [Enables](https://github.com/TeamBasedLearning/Backend/wiki/Framework-NFR)**
@@ -140,7 +140,7 @@ As dificuldades segue o planningpoker, cada nível equivale a dias de trabalho e
 |US15|FE11|Eu como professor, desejo editar disciplinas que irei ministrar|Essencial|:three:|
 |US16|FE11|Eu como professor, desejo visualizar disciplinas que irei ministrar|Essencial|:five:|
 |US17|FE11|Eu como professor, desejo deletar disciplinas que irei ministrar|Essencial|:two:|
-|US18|FE11|Eu como professor, desejo criar turmas de uma determinada disciplina que irei ministrar|Essencial|:three:|
+|US18|FE11|Eu como professor, desejo criar turmas de uma determinada disciplina que irei ministrar, e estipular o limite de alunos que irá entrar na turma e a senha|Essencial|:three:|
 |US19|FE11|Eu como professor, desejo editar turmas de uma determinada disciplina que irei ministrar|Essencial|:three:|
 |US20|FE11|Eu como professor, desejo visualizar turmas de uma determinada disciplina que irei ministrar|Essencial|:five:|
 |US21|FE11|Eu como professor, desejo deletar turmas de uma determinada disciplina que irei ministrar|Essencial|:two:|
