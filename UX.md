@@ -31,7 +31,7 @@
 
 * É a parte essencial do processo de design de software, na qual deve garantir a iteração entre humano e computador fornecido por efetivas operações e controle da maquina.
 
-### Principios
+### Alguns princípios
 
 * **Learnability**: Software deve ser fácil de aprender a usar
 * **User familiarity**: A interface deve usar termos e conceitos conhecidos pelo usuario
