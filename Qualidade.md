@@ -164,21 +164,21 @@ As questões são o foco de qualidade que deve ser respondido através das métr
 
 Métrica é uma definição matemática, algorítmica ou função usada para obter uma avaliação quantitativa de um produto, processo ou recurso (ISO-9126-1, 1991). Durante a construção do escopo do plano de projeto, as métricas que são levantadas e dadas como candidatas, devem ser consideradas e analisadas no contexto em que vão ser coletadas, assim como é necessário verificar qual a validade e a importância da informação inserida no ambiente, para que os dados coletados sobres as entidades estabelecidas possam ser ratificadas e façam sentido completo, tanto para a equipe de medição quanto para os atores presentes no processo analisado. Deste modo, então, é possível, com os dados coletados, quantificar e/ou qualificar apropriadamente a fim de corroborar para os objetivos da organização. As métricas devem ser confiáveis, ou seja, devem produzir resultados coerentes com a realidade, sendo autônomo de condições externas de aplicação. Deve buscar, igualmente, ser prático, com a finalidade de manter um esforço de execução que vise a excelência, ser de fácil interpretação e de aplicação simples.
 
-Será feito o uso de três métricas de qualidade de código:
+Será feito o uso de cinco métricas de qualidade de código e uma de conhecimento:
 
 * Cobertura de Testes;
 
-* Complexidade Ciclomática e indice GPA;
+* indice de qualidade GPA;
+
+* Complexidade Ciclomática dos arquivos;
 
 * Quantidade de issues geradas pela ferramenta de análise estática;
 
 * Churn: Alterações de arquivo;
 
+* Quadro de conhecimento
+
 O acompanhamento dos valores das métricas será realizado com auxílio das ferramentas discutidas em [Ferramentas Utilizadas](#ferramentas). As métricas são coletadas a partir da branch dev. A coleta é realizada após a finalização de cada funcionalidade e serão utilizadas para avaliar a necessidade de refatoração, conforme deliberado em cada métrica e possivelmente apontar vícios de programação, de forma que a equipe de gerência pode sugerir melhorias antes da codificação de novas funcionalidades e antes de disponibilizar o código na branch master.
-
-Será feito o uso de uma métrico para coletar o conhecimento da equipe
-
-* quadro de conhecimento. 
 
 ### 4.1 Indicadores
 
