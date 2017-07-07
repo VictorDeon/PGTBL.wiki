@@ -59,11 +59,11 @@ Dado que um dos objetivos dos stakeholders é a implantação do TBL (Team Based
 |EP01|FE03|O sistema deve permitir que usuário efetue logout.|Alta|
 |EP01|FE04|O sistema deve identificar se o usuário é professor ou aluno.|Alta|
 |EP01|FE05|O sistema deve dar permissões de professor para professor e de aluno para aluno no sistema.|Alta|
-|EP02|FE06|O sistema deve ter uma ferramenta de análise estática de código para coletar métricas.|Alta|
-|EP02|FE07|O sistema deve ter um ambiente de produção para deploy utilizando o docker.|Alta|
+|EP02|FE06|O sistema deve ter uma ferramenta de análise estática de código para coletar métricas.|Intermediária|
+|EP02|FE07|O sistema deve ter um ambiente de produção para deploy utilizando o docker.|Intermediária|
 |EP02|FE08|O sistema deve ter um sistema de integração continua, automatizando build, e limitando pull requests invalidos.|Alta|
 |EP02|FE09|O sistema deve ter um sistema de cobertura de testes para realização dos testes unitarios e de integração.|Alta|
-|EP02|FE10|O sistema deve ter um sistema de automatização de testes de usabilidade no frontend.|Alta|
+|EP02|FE10|O sistema deve ter um sistema de automatização de testes de usabilidade no frontend.|Intermediária|
 |EP03|FE11|O professor deve conseguir realizar o CRUD de disciplinas/turmas que ele irá ministrar.|Alta|
 |EP03|FE12|O sistema deve permitir a busca por disciplinas pelos alunos.|Alta|
 |EP03|FE13|O sistema deve permitir inserir alunos nas disciplinas.|Alta|
