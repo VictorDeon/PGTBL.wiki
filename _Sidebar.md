@@ -26,7 +26,9 @@
 ## [[Processo de desenvolvimento]]
 
 * [[Arquitetura]]
-* [Pep8](pep8)
+* [Folha de estilo - PEP8](https://www.python.org/dev/peps/pep-0008/)
+* [Folha de estilo - Angular2](https://angular.io/guide/styleguide)
+* [Folha de estilo - Javascript](https://github.com/airbnb/javascript)
 * [[Product Backlog]]
 * [[Release01]]
 * [[Release02]]
