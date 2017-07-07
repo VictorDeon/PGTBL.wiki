@@ -12,6 +12,8 @@
 
 * A ideia é pensar que um mesmo aplicativo deva conter essas três características, ou seja, os três lados do triangulo.
 
+* Os Postites são as funcionalidades do sistema que devem ser mapeadas nesse triangulo de keeley.
+
 * Essa fórmula é conhecida como Triangulo de Ouro ou Triangulo de Keeley.
 
 ![triangulo de keeley](https://user-images.githubusercontent.com/14116020/27947324-c568ea0c-62cb-11e7-9428-edb78ed6c990.png)
@@ -24,4 +26,4 @@
 
 * 360 View do projeto TBL:
 
-IMAGEM...
+
