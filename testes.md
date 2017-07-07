@@ -68,10 +68,10 @@
 
 * Verificar sempre o valor 0 ou nulo, os negativos e os casos que você tem certeza que não deve entrar, por exemplo, se é para testar a idade de uma pessoa ser de 18 anos, vamos testar o valor 17, 18 e 19, pois abaixo de 17 é menor que 18, 18 é para passar o teste, e 19 e acima de 18:
 
-```py
-teste > 18
-casos: 0, -1, 17, 19 e 18
-```
+    ```py
+    teste > 18
+    casos: 0, -1, 17, 19 e 18
+    ```
 
 * Com os casos acima você consegue pegar 90% dos erros que entrada que pode acontecer
 
