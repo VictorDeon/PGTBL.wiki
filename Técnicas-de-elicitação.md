@@ -40,10 +40,4 @@ Ideias para o aplicativo
 
 18. Utilizar técnicas de _SEO_ e _Adword_ para melhorar a visibilidade do software no mercado
 
-## Prototipo de baixa fidelidade
-
-Criação do protótipo de papel
-
-## Prototipo de alta fidelidade
-
-Criação do protótipo reutilizável de alta fidelidade utilizando HTML/CSS, JAVACRIPT e o framework BOOTSTRAP
+## [Prototipo de alta fidelidade](Protótipos)
