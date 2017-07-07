@@ -78,7 +78,7 @@
 
   - **Avaliar design**: Determinar a usabilidade e a aceitabilidade. Medida por: Número de erros que o usuário comete? Produto ou design é atraente? Atendem os requisitos?
 
-IMAGEM DO PROCESSO
+![processo_design](https://user-images.githubusercontent.com/14116020/27948338-e4411284-62cf-11e7-880e-787618a57501.png)
 
 <a name="principios"></a>
 ## Principios de design
