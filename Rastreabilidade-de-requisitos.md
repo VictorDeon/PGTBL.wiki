@@ -60,7 +60,7 @@ Dado que um dos objetivos dos stakeholders é a implantação do TBL (Team Based
 
 **2.2.4 [Enables](https://github.com/TeamBasedLearning/Backend/wiki/Framework-NFR)**
 
-* **Arquitetura**: O sistema deve seguir a arquitetura MVC - Model-View-Controller.
+* **Arquitetura**: O sistema deve seguir a arquitetura cliente servidor definida no documento de [[Arquitetura]].
 
 * **Sistema**: O sistema poderá ser acessado em computadores pessoais - notebook, desktop – utilizando-se de um serviço de internet. Sendo uma aplicação Web compatível com os principais sistemas operacionais (Linux, Mac, Windows), acessada através do browser ou então através do navegador de um dispositivo móvel, sua ferramenta de desenvolvimento será o Python (versão 3.5) e o framework Django Rest Framework (versão 1.11) para a criação da API do backend e Angular4 para a criação do frontend, e NativeScript para a criação mobile multiplataforma.
 
