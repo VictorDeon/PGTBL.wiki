@@ -1,0 +1,27 @@
+## Viabilidade, Capacidade e Desejabilidade
+
+* **Viabilidade**: O dinheiro que ganharemos para realizar nosso projeto e também o dinheiro necessário para executar um determinado projeto;
+
+* **Capacidade**: Se temos os recursos e pessoas para realizar determinada ação;
+
+* **Desejabilidade**: O que o usuário espera e deseja do aplicativo!
+
+## Triangulo de Ouro ou Triangulo de Keeley
+
+* A Viabilidade, Capacidade e Desejabilidade foram conceitos criados por Lary Keeley que se especializou em pensar nessa parte do Business.
+
+* A ideia é pensar que um mesmo aplicativo deva conter essas três características, ou seja, os três lados do triangulo.
+
+* Essa fórmula é conhecida como Triangulo de Ouro ou Triangulo de Keeley.
+
+![triangulo de keeley](https://user-images.githubusercontent.com/14116020/27947324-c568ea0c-62cb-11e7-9428-edb78ed6c990.png)
+
+## 360 View
+
+* Porém para alguns casos é melhor usar a técnina de **360 View**, por exemplo:
+
+![360 view](https://user-images.githubusercontent.com/14116020/27947376-f3ea8264-62cb-11e7-9d32-2e67a777a0ba.png)
+
+* 360 View do projeto TBL:
+
+IMAGEM...
