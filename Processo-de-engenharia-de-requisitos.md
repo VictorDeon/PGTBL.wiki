@@ -21,4 +21,4 @@ O processo a seguir segue três atividades principais:
 
 ## Modelo BPMN
 
-![processo_requisitos](https://user-images.githubusercontent.com/14116020/27890223-afda5b58-61c7-11e7-9b5f-f722bc9d6b8d.png)
+![processo_requisitos](https://user-images.githubusercontent.com/14116020/27970825-9d128760-6326-11e7-8c19-4930b3e18528.png)
