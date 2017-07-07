@@ -26,10 +26,10 @@
 ## [[UX]]
 
 * [Kanban](https://github.com/TeamBasedLearning/Backend/projects/1)
-* [[Sitemaps]]()
-* [[Wireframes]]()
-* [[Protótipos]]()
-* [[Storyboards]]()
+* [[Sitemaps]]
+* [[Wireframes]]
+* [[Protótipos]]
+* [[Storyboards]]
 * [[360 View]]
 
 ## [[Processo de desenvolvimento]]
