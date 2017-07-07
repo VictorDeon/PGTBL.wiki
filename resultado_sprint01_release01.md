@@ -25,7 +25,6 @@ O foco principal da sprint 01 foi dar o pontapé inicial no projeto e tinha como
 
 ### 2.2 Status das Histórias de usuário
 
-
 |Issue|Condição|
 |:---------------|:---------------|
 
@@ -37,10 +36,28 @@ O foco principal da sprint 01 foi dar o pontapé inicial no projeto e tinha como
 <a name="burndown" /></a>
 ## 3. Burndown Chart
 
+O burndown indica a frequência de trabalho da equipe durante a sprint.
+
+Na coluna vertical, é indicado o número total de pontos planejados para aquela sprint e na coluna horizontal as datas contidas no intervalo da duração da sprint.
+
+A linha azul indica os pontos planejados, é decrescente de forma constante e indica que idealmente os pontos devem diminuir gradativamente e constantemente ao passar da sprint.
+
+A linha vermelha representa o progresso real da equipe, ou seja, a quantidade de pontos concluído e o período da conclusão.
+
+Esse indicador auxilia a equipe à observar a constância dos pontos concluídos e portanto melhorar nas próximas sprints fazendo com que o sistema receba um incremento com uma alta frequência.
+
 IMAGEM DO BURNDOWN
 
 <a name="velocity" /></a>
 ## 4. Velocity
+
+O velocity indica a quantidade de pontos que a equipe consegue concluir em uma sprint.
+
+O gráfico possui uma coluna azul que indica a quantidade de pontos planejados para aquela sprint e a coluna vermelha que indica a quantidade de pontos concluídos naquela sprint.
+
+O valor do velocity (em verde) é calculado a partir da divisão entre o número de pontos concluídos até aquela sprint e o número de semanas de desenvolvimento até aquela sprint.
+
+Portanto, este valor indica a média de produtividade da equipe até a sprint indicada.
 
 IMAGEM DO VELOCITY
 
@@ -50,19 +67,22 @@ IMAGEM DO VELOCITY
 |Pontos Positivos|Pontos Negativos|Pontos de melhoria|
 |:---------------|:---------------|:-----------------|
 
-
 <a name="metricas" /></a>
 ## 6. Métricas coletadas
 
-### 6.1 GPA e Complexidade Ciclomática
+### 6.1 GPA e Quantidade de issues
 
 IMAGEM DO GPA
 
-### 6.2 Cobertura de Código
+### 6.2 Complexidade ciclomática
+
+IMAGEM DO CYCLO
+
+### 6.3 Cobertura de Código
 
 IMAGEM DA COBERTURA DE CÓDIGO
 
-### 6.3 CHURN
+### 6.4 CHURN
 
 IMAGEM DO CHURN
 
