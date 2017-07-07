@@ -14,6 +14,9 @@ O processo a seguir segue três atividades principais:
 
 ## Artefatos
 
+* Tema de investimento
+* Épicos e enables
+* Features
 * Protótipos e brainstorms documentados
 * Diagramas e modelos
 * Planos de análise e gerenciamento
