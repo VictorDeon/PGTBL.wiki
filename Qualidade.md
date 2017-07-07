@@ -6,6 +6,10 @@
 |:--:|:----:|:--------|:----------|
 |04/07/2017|0.1.0|Iniciando documento|[Victor Arnaud](https://github.com/VictorArnaud)|
 |04/07/2017|1.0.0|Finalizando a primeira versão do documento|[Victor Arnaud](https://github.com/VictorArnaud)|
+|06/07/2017|1.1.0|Finalizando o processo, objetivos e questões|[Victor Arnaud](https://github.com/VictorArnaud)|
+|06/07/2017|1.2.0|Finalizando as métricas e detalhamento delas|[Victor Arnaud](https://github.com/VictorArnaud)|
+|07/07/2017|1.3.0|Finalizando a rastreabilidade|[Victor Arnaud](https://github.com/VictorArnaud)|
+|07/07/2017|1.3.0|Inserindo o diagrama de processo finalizando o documento|[Victor Arnaud](https://github.com/VictorArnaud)|
 
 ## Sumário
 
@@ -162,7 +166,7 @@ As questões são o foco de qualidade que deve ser respondido através das métr
 <a name="metricas" /></a>
 ## 4. Métricas de Qualidade
 
-Métrica é uma definição matemática, algorítmica ou função usada para obter uma avaliação quantitativa de um produto, processo ou recurso (ISO-9126-1, 1991). Durante a construção do escopo do plano de projeto, as métricas que são levantadas e dadas como candidatas, devem ser consideradas e analisadas no contexto em que vão ser coletadas, assim como é necessário verificar qual a validade e a importância da informação inserida no ambiente, para que os dados coletados sobres as entidades estabelecidas possam ser ratificadas e façam sentido completo, tanto para a equipe de medição quanto para os atores presentes no processo analisado. Deste modo, então, é possível, com os dados coletados, quantificar e/ou qualificar apropriadamente a fim de corroborar para os objetivos da organização. As métricas devem ser confiáveis, ou seja, devem produzir resultados coerentes com a realidade, sendo autônomo de condições externas de aplicação. Deve buscar, igualmente, ser prático, com a finalidade de manter um esforço de execução que vise a excelência, ser de fácil interpretação e de aplicação simples.
+Durante a construção do escopo do plano de projeto, as métricas que são levantadas e dadas como candidatas, devem ser consideradas e analisadas no contexto em que vão ser coletadas, assim como é necessário verificar qual a validade e a importância da informação inserida no ambiente, para que os dados coletados sobres as entidades estabelecidas possam ser ratificadas e façam sentido completo, tanto para a equipe de medição quanto para os atores presentes no processo analisado. Deste modo, então, é possível, com os dados coletados, quantificar e/ou qualificar apropriadamente a fim de corroborar para os objetivos da organização. As métricas devem ser confiáveis, ou seja, devem produzir resultados coerentes com a realidade, sendo autônomo de condições externas de aplicação. Deve buscar, igualmente, ser prático, com a finalidade de manter um esforço de execução que vise a excelência, ser de fácil interpretação e de aplicação simples.
 
 Será feito o uso de cinco métricas de qualidade de código e uma de conhecimento:
 
@@ -212,6 +216,8 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
 
 **Unidade**: Uma medida representa um valor de uma métrica em uma dada unidade.
 
+QUALIDADE ARTIGO
+
 ### 5.1 Cobertura de código
 
 <table>
@@ -238,10 +244,10 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
     <td><b>Coleta</b></td>
     <td>
         <ul>
-            <li>**Responsável**: Equipe de Gerência</li>
-            <li>**Periodicidade ou Evento**​: por sprint</li>
-            <li>**Procedimentos​**: Será verificado utilizando uma ferramenta de cobertura de teste chamada coverage ou codeclimate que rodará dentro do software, ela gera um tracking dos arquivos que necessitam de teste. Esse tracking demonstra uma porcentagem para cada arquivo, que indica a cobertura de testes deste.</li>
-            <li>Armazenamento: ​ Resultados da sprint - Wiki</li>
+            <li><b>Responsável</b>: Equipe de Gerência</li>
+            <li><b>Periodicidade ou Evento</b>​: por sprint</li>
+            <li><b>Procedimentos​</b>: Será verificado utilizando uma ferramenta de cobertura de teste chamada coverage ou codeclimate que rodará dentro do software, ela gera um tracking dos arquivos que necessitam de teste. Esse tracking demonstra uma porcentagem para cada arquivo, que indica a cobertura de testes deste.</li>
+            <li><b>Armazenamento</b>: ​ Resultados da sprint - Wiki</li>
         </ul>
     </td>
   </tr>
@@ -249,10 +255,10 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
     <td><b>Análise</b></td>
     <td>
         <ul>
-            <li>**Responsável**: Equipe de Gerência</li>
-            <li>**Valor aceitavel**: Maior que 50% de cobertura de código, a medida a ser tomada caso não alcance é manter o nível de cobertura de código, e se possível aumentar o nível para que este alcance o nível ótimo.</li>
-            <li>**Valor ótimo**: Maior que 90% de cobertura de código, a medida a ser tomada caso não alcance é manter o nível de cobertura de código e tentar alcançar o 100%.</li>
-            <li>**Valor preocupante**: Menor que 50% de cobertura de código, a medida a ser tomada caso não alcance é priorizar cobertura de testes como um fator crítico na equipe, e focar todos os esforços possíveis a fim de aumentar o nível de cobertura</li>
+            <li><b>Responsável</b>: Equipe de Gerência</li>
+            <li><b>Valor aceitavel</b>: Maior que 50% de cobertura de código, a medida a ser tomada caso não alcance é manter o nível de cobertura de código, e se possível aumentar o nível para que este alcance o nível ótimo.</li>
+            <li><b>Valor ótimo</b>: Maior que 90% de cobertura de código, a medida a ser tomada caso não alcance é manter o nível de cobertura de código e tentar alcançar o 100%.</li>
+            <li><b>Valor preocupante</b>: Menor que 50% de cobertura de código, a medida a ser tomada caso não alcance é priorizar cobertura de testes como um fator crítico na equipe, e focar todos os esforços possíveis a fim de aumentar o nível de cobertura</li>
         </ul>
     </td>
   </tr>
@@ -264,11 +270,11 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
     <td><b>Qualidade de Produto de Software</b></td>
     <td>
         <ul>
-            <li>**Dimensão**: Segurança e Manutenibilidade na produção e evolução de software</li>
-            <li>**Característica**​: Segurança</li>
-            <li>**Subcaracterística**: Integridade - Verifica a integridade do sistema em relação ao código construído.</li>
-            <li>**Característica**​: Manutenibilidade</li>
-            <li>**Subcaracterística**: Testabilidade - Verifica se os testes do código construído estão cobrindo as linhas de código necessárias.</li>
+            <li><b>Dimensão</b>: Segurança e Manutenibilidade na produção e evolução de software</li>
+            <li><b>Característica</b>: Segurança</li>
+            <li><b>Subcaracterística</b>: Integridade - Verifica a integridade do sistema em relação ao código construído.</li>
+            <li><b>Característica</b>​: Manutenibilidade</li>
+            <li><b>Subcaracterística</b>: Testabilidade - Verifica se os testes do código construído estão cobrindo as linhas de código necessárias.</li>
         </ul>
     </td>
   </tr>
@@ -300,10 +306,10 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
     <td><b>Coleta</b></td>
     <td>
         <ul>
-            <li>**Responsável**: Equipe de Gerência</li>
-            <li>**Periodicidade ou Evento**​: por sprint</li>
-            <li>**Procedimentos​**: Verificar o índice de qualidade GPA disponibilizado pela ferramenta codeclimate que indicar a qualidade de código total de um repositório.</li>
-            <li>Armazenamento: ​ Resultados da sprint - Wiki</li>
+            <li><b>Responsável</b>: Equipe de Gerência</li>
+            <li><b>Periodicidade ou Evento</b>: por sprint</li>
+            <li><b>Procedimentos​</b>: Verificar o índice de qualidade GPA disponibilizado pela ferramenta codeclimate que indicar a qualidade de código total de um repositório.</li>
+            <li><b>Armazenamento</b>: ​ Resultados da sprint - Wiki</li>
         </ul>
     </td>
   </tr>
@@ -311,10 +317,10 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
     <td><b>Análise</b></td>
     <td>
         <ul>
-            <li>**Responsável**: Equipe de Gerência</li>
-            <li>**Valor aceitavel**: Acima de 3.0, refatorar sempre que possível o código até atingir o valor ótimo.</li>
-            <li>**Valor ótimo**: 4.0, manter a qualidade do código estável..</li>
-            <li>**Valor preocupante**: Abaixo de 3.0, priorizar a refatoração do código com urgência, e focar todos os esforços possíveis a fim de aumentar o GPA.</li>
+            <li><b>Responsável</b>: Equipe de Gerência</li>
+            <li><b>Valor aceitavel</b>: Acima de 3.0, refatorar sempre que possível o código até atingir o valor ótimo.</li>
+            <li><b>Valor ótimo</b>: 4.0, manter a qualidade do código estável..</li>
+            <li><b>Valor preocupante</b>: Abaixo de 3.0, priorizar a refatoração do código com urgência, e focar todos os esforços possíveis a fim de aumentar o GPA.</li>
         </ul>
     </td>
   </tr>
@@ -326,11 +332,11 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
     <td><b>Qualidade de Produto de Software</b></td>
     <td>
         <ul>
-            <li>**Dimensão**: Qualidade interna de código</li>
-            <li>**Característica**​: Manutenibilidade</li>
-            <li>**Subcaracterística**: Modificabilidade - Verificar a modificabilidade medindo a qualidade interna de código.</li>
-            <li>**Característica**​: Segurança</li>
-            <li>**Subcaracterística**: Integridade - Verifica a integridade do sistema em relação a produção do software</li>
+            <li><b>Dimensão</b>: Qualidade interna de código</li>
+            <li><b>Característica</b>​: Manutenibilidade</li>
+            <li><b>Subcaracterística</b>: Modificabilidade - Verificar a modificabilidade medindo a qualidade interna de código.</li>
+            <li><b>Característica</b>: Segurança</li>
+            <li><b>Subcaracterística</b>: Integridade - Verifica a integridade do sistema em relação a produção do software</li>
         </ul>
     </td>
   </tr>
@@ -362,10 +368,10 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
     <td><b>Coleta</b></td>
     <td>
         <ul>
-            <li>**Responsável**: Equipe de Gerência</li>
-            <li>**Periodicidade ou Evento**​: por sprint</li>
-            <li>**Procedimentos​**: A complexidade ciclomática será avaliada como métrica através da engine Rudon do Code Climate, ela é análisada por arquivo. O Flake8 fornece uma visualização prévia em tempo de desenvolvimento sobre vícios anti-patterns que possam impactar nesta métrica de forma que será necessário utilizar o Flake8 ao final de cada caso de uso, antes de fazer o merge. O Code Climate vem como complemento validador, é através dele que é avaliada a necessidade de refatoração</li>
-            <li>Armazenamento: ​ Resultados da sprint - Wiki</li>
+            <li><b>Responsável</b>: Equipe de Gerência</li>
+            <li><b>Periodicidade ou Evento</b>​: por sprint</li>
+            <li><b>Procedimentos​</b>: A complexidade ciclomática será avaliada como métrica através da engine Rudon do Code Climate, ela é análisada por arquivo. O Flake8 fornece uma visualização prévia em tempo de desenvolvimento sobre vícios anti-patterns que possam impactar nesta métrica de forma que será necessário utilizar o Flake8 ao final de cada caso de uso, antes de fazer o merge. O Code Climate vem como complemento validador, é através dele que é avaliada a necessidade de refatoração</li>
+            <li><b>Armazenamento</b>: ​ Resultados da sprint - Wiki</li>
         </ul>
     </td>
   </tr>
@@ -373,10 +379,10 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
     <td><b>Análise</b></td>
     <td>
         <ul>
-            <li>**Responsável**: Equipe de Gerência</li>
-            <li>**Valor aceitavel**: B, refatorar sempre que possível o código do arquivo até atingir o valor ótimo.</li>
-            <li>**Valor ótimo**: A, manter a qualidade do código do arquivo estável..</li>
-            <li>**Valor preocupante**: C, D e F, priorizar a refatoração do código do arquivo com urgência, e focar todos os esforços possíveis a fim de aumenta-lo para o valor ótimo.</li>
+            <li><b>Responsável</b>: Equipe de Gerência</li>
+            <li><b>Valor aceitavel</b>: B, refatorar sempre que possível o código do arquivo até atingir o valor ótimo.</li>
+            <li><b>Valor ótimo</b>: A, manter a qualidade do código do arquivo estável..</li>
+            <li><b>Valor preocupante</b>: C, D e F, priorizar a refatoração do código do arquivo com urgência, e focar todos os esforços possíveis a fim de aumenta-lo para o valor ótimo.</li>
         </ul>
     </td>
   </tr>
@@ -388,11 +394,11 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
     <td><b>Qualidade de Produto de Software</b></td>
     <td>
         <ul>
-            <li>**Dimensão**: Qualidade interna de código</li>
-            <li>**Característica**​: Manutenibilidade</li>
-            <li>**Subcaracterística**: Modificabilidade - Verificar a modificabilidade medindo a qualidade interna de código.</li>
-            <li>**Característica**​: Segurança</li>
-            <li>**Subcaracterística**: Integridade - Verifica a integridade do sistema em relação a produção do software</li>
+            <li><b>Dimensão</b>: Qualidade interna de código</li>
+            <li><b>Característica</b>​: Manutenibilidade</li>
+            <li><b>Subcaracterística</b>: Modificabilidade - Verificar a modificabilidade medindo a qualidade interna de código.</li>
+            <li><b>Característica</b>​: Segurança</li>
+            <li><b>Subcaracterística</b>: Integridade - Verifica a integridade do sistema em relação a produção do software</li>
         </ul>
     </td>
   </tr>
@@ -424,10 +430,10 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
     <td><b>Coleta</b></td>
     <td>
         <ul>
-            <li>**Responsável**: Equipe de Gerência</li>
-            <li>**Periodicidade ou Evento**​: por sprint</li>
-            <li>**Procedimentos​**: A ferramenta codeclimate gera um gráfico chamado Churn onde terá vários pontos coloridos em diferentes posições do gráfico, é nesse gráfico que iremos coletar as informações.</li>
-            <li>Armazenamento: ​ Resultados da sprint - Wiki</li>
+            <li><b>Responsável</b>: Equipe de Gerência</li>
+            <li><b>Periodicidade ou Evento</b>​: por sprint</li>
+            <li><b>Procedimentos</b>: A ferramenta codeclimate gera um gráfico chamado Churn onde terá vários pontos coloridos em diferentes posições do gráfico, é nesse gráfico que iremos coletar as informações.</li>
+            <li><b>Armazenamento</b>: ​ Resultados da sprint - Wiki</li>
         </ul>
     </td>
   </tr>
@@ -435,10 +441,10 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
     <td><b>Análise</b></td>
     <td>
         <ul>
-            <li>**Responsável**: Equipe de Gerência</li>
-            <li>**Valor aceitavel**: Amarelo, Avaliar de acordo com disponibilidade de tempo.</li>
-            <li>**Valor ótimo**: Verde, aceitar e manter.</li>
-            <li>**Valor preocupante**: Vermelho, laranja, avaliar obrigatoriamente</li>
+            <li><b>Responsável</b>: Equipe de Gerência</li>
+            <li><b>Valor aceitavel</b>: Amarelo, Avaliar de acordo com disponibilidade de tempo.</li>
+            <li><b>Valor ótimo</b>: Verde, aceitar e manter.</li>
+            <li><b>Valor preocupante</b>: Vermelho, laranja, avaliar obrigatoriamente</li>
         </ul>
     </td>
   </tr>
@@ -450,11 +456,11 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
     <td><b>Qualidade de Produto de Software</b></td>
     <td>
         <ul>
-            <li>**Dimensão**: Qualidade interna de código</li>
-            <li>**Característica**​: Manutenibilidade</li>
-            <li>**Subcaracterística**: Modificabilidade - Verificar a modificabilidade medindo a qualidade interna de código.</li>
-            <li>**Característica**​: Segurança</li>
-            <li>**Subcaracterística**: Integridade - Verifica a integridade do sistema em relação a produção do software</li>
+            <li><b>Dimensão</b>: Qualidade interna de código</li>
+            <li><b>Característica</b>​: Manutenibilidade</li>
+            <li><b>Subcaracterística</b>: Modificabilidade - Verificar a modificabilidade medindo a qualidade interna de código.</li>
+            <li><b>Característica</b>: Segurança</li>
+            <li><b>Subcaracterística</b>: Integridade - Verifica a integridade do sistema em relação a produção do software</li>
         </ul>
     </td>
   </tr>
@@ -486,10 +492,10 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
     <td><b>Coleta</b></td>
     <td>
         <ul>
-            <li>**Responsável**: Equipe de Gerência</li>
-            <li>**Periodicidade ou Evento**​: por sprint</li>
-            <li>**Procedimentos​**: Verificar a quantidade de issues geradas pela ferramenta de análise estática Code Climate.</li>
-            <li>Armazenamento: ​ Resultados da sprint - Wiki</li>
+            <li><b>Responsável</b>: Equipe de Gerência</li>
+            <li><b>Periodicidade ou Evento</b>: por sprint</li>
+            <li><b>Procedimentos</b>: Verificar a quantidade de issues geradas pela ferramenta de análise estática Code Climate.</li>
+            <li><b>Armazenamento</b>: ​ Resultados da sprint - Wiki</li>
         </ul>
     </td>
   </tr>
@@ -497,10 +503,10 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
     <td><b>Análise</b></td>
     <td>
         <ul>
-            <li>**Responsável**: Equipe de Gerência</li>
-            <li>**Valor aceitavel**: Menor que 100 issues, Refatorar sempre que possível o código até atingir o valor aconselhado.</li>
-            <li>**Valor ótimo**: Nenhuma issue, Manter a qualidade do código estável.</li>
-            <li>**Valor preocupante**: Maior que 100 issues, Priorizar a refatoração do código com urgência utilizando de preferência folhas de estilo, e focar todos os esforços possíveis a fim de diminuir a quantidade de issues.</li>
+            <li><b>Responsável</b>: Equipe de Gerência</li>
+            <li><b>Valor aceitavel</b>: Menor que 100 issues, Refatorar sempre que possível o código até atingir o valor aconselhado.</li>
+            <li><b>Valor ótimo</b>: Nenhuma issue, Manter a qualidade do código estável.</li>
+            <li><b>Valor preocupante</b>: Maior que 100 issues, Priorizar a refatoração do código com urgência utilizando de preferência folhas de estilo, e focar todos os esforços possíveis a fim de diminuir a quantidade de issues.</li>
         </ul>
     </td>
   </tr>
@@ -512,11 +518,11 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
     <td><b>Qualidade de Produto de Software</b></td>
     <td>
         <ul>
-            <li>**Dimensão**: Qualidade interna de código</li>
-            <li>**Característica**​: Manutenibilidade</li>
-            <li>**Subcaracterística**: Modificabilidade - Verificar a modificabilidade medindo a qualidade interna de código.</li>
-            <li>**Característica**​: Segurança</li>
-            <li>**Subcaracterística**: Integridade - Verifica a integridade do sistema em relação a produção do software</li>
+            <li><b>Dimensão</b>: Qualidade interna de código</li>
+            <li><b>Característica</b>​: Manutenibilidade</li>
+            <li><b>Subcaracterística</b>: Modificabilidade - Verificar a modificabilidade medindo a qualidade interna de código.</li>
+            <li><b>Característica</b>​: Segurança</li>
+            <li><b>Subcaracterística</b>: Integridade - Verifica a integridade do sistema em relação a produção do software</li>
         </ul>
     </td>
   </tr>
@@ -548,10 +554,10 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
     <td><b>Coleta</b></td>
     <td>
         <ul>
-            <li>**Responsável**: Equipe de Gerência</li>
-            <li>**Periodicidade ou Evento**​: por sprint</li>
-            <li>**Procedimentos​**: Verificar como está o quadro de conhecimento a cada sprint e identificar as tecnologias que os desenvolvedores estão tendo mais dificuldade de aprender.</li>
-            <li>Armazenamento: ​ Resultados da sprint - Wiki</li>
+            <li><b>Responsável</b>: Equipe de Gerência</li>
+            <li><b>Periodicidade ou Evento</b>​: por sprint</li>
+            <li><b>Procedimentos</b>: Verificar como está o quadro de conhecimento a cada sprint e identificar as tecnologias que os desenvolvedores estão tendo mais dificuldade de aprender.</li>
+            <li><b>Armazenamento</b>: ​ Resultados da sprint - Wiki</li>
         </ul>
     </td>
   </tr>
@@ -559,10 +565,10 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
     <td><b>Análise</b></td>
     <td>
         <ul>
-            <li>**Responsável**: Equipe de Gerência</li>
-            <li>**Valor aceitavel**: Rostinho amarelo e sem expressão, Estudar a tecnologia sempre que houver tempo.</li>
-            <li>**Valor ótimo**: Rostinho verde e feliz, Tem dominio sobre a tecnologia.</li>
-            <li>**Valor preocupante**: Rostinho vermelho e triste, Criar dojos e estudar a tecnologia mais a fundo com a equipe.</li>
+            <li><b>Responsável</b>: Equipe de Gerência</li>
+            <li><b>Valor aceitavel</b>: Rostinho amarelo e sem expressão, Estudar a tecnologia sempre que houver tempo.</li>
+            <li><b>Valor ótimo</b>: Rostinho verde e feliz, Tem dominio sobre a tecnologia.</li>
+            <li><b>Valor preocupante</b>: Rostinho vermelho e triste, Criar dojos e estudar a tecnologia mais a fundo com a equipe.</li>
         </ul>
     </td>
   </tr>
@@ -574,9 +580,9 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
     <td><b>Qualidade de Produto de Software</b></td>
     <td>
         <ul>
-            <li>**Dimensão**: </li>
-            <li>**Característica**​: </li>
-            <li>**Subcaracterística**: </li>
+            <li><b>Dimensão</b>: </li>
+            <li><b>Característica</b>​: </li>
+            <li><b>Subcaracterística</b>: </li>
         </ul>
     </td>
   </tr>
