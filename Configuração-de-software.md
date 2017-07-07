@@ -34,8 +34,13 @@ Ocorrendo essa integração frequente, é possível visualizar problemas na inte
 |:--------:|:--------|
 |Git|Ferramenta utilizada para o controle e versionamento do código|
 |GitHub|Plataforma onde será hospedado o repositório do código da aplicação|
+|Zenhub|Pluguin para criação do kanban de projeto, e outras ferramentas agil no github|
 |Travis CI|Ferramenta responsável por realizar a integração contínua das funcionalidades realizadas|
+|Coveralls|Ferramenta para cobertura de testes|
+|Codeclimate|Ferramenta de análise estática de código, usado para coletar métricas e melhorar a qualidade do código|
 |Docker|Ferramenta responsável por criar um ambiente de teste e produção|
+|GULP|Ferramenta para automatização de build do frontend|
+|SASS|Pré processador de CSS, deixa o css mais organizado e limpo para manutenção|
 |Heroku|Ferramenta inicial para deploy da aplicação|
 |AWS|Ferramenta final para deploy da aplicação|
 
