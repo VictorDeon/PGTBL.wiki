@@ -30,7 +30,7 @@
 * [[Wireframes]]()
 * [[Protótipos]]()
 * [[Storyboards]]()
-* [[Divergindo ideias]]
+* [[360 View]]
 
 ## [[Processo de desenvolvimento]]
 
