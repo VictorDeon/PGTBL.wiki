@@ -218,8 +218,6 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
 
 **Unidade**: Uma medida representa um valor de uma métrica em uma dada unidade.
 
-QUALIDADE ARTIGO
-
 ### 5.1 Cobertura de código
 
 <table>
