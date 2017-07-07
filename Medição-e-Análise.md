@@ -578,16 +578,6 @@ QUALIDADE ARTIGO
     <td><b>Indicadores</b></td>
     <td>O resultado desta métrica será dado no quadro de conhecimento, na qual o eixo x será as técnologias empregadas no projeto e o eixo y será o nome dos integrantes da equipe, teŕa três rostos que dirá se o integrante tem dóminio da tecnologia (rosto verde e feliz), está aprendendo e consegue se virar sozinho (rosto amarelo e sem expressão), está tendo dificuldades na tecnologia (rosto vermelho e triste)</td>
   </tr>
-  <tr>
-    <td><b>Qualidade de Produto de Software</b></td>
-    <td>
-        <ul>
-            <li><b>Dimensão</b>: </li>
-            <li><b>Característica</b>​: </li>
-            <li><b>Subcaracterística</b>: </li>
-        </ul>
-    </td>
-  </tr>
 </table>
 
 <a name="rastreabilidade" /></a>
@@ -596,7 +586,6 @@ QUALIDADE ARTIGO
 Junto com o processo de GQM que foi o paradigma que norteou a equipe durante as fases de concepção e planejamento do projeto, a rastreabilidade seguiu com a visão, onde a definição do plano seguiu no formato ​ top-down ​ de objetivos, questões e métricas, então foi elaborado uma matriz de rastreabilidade que auxiliará a interpretação dos dados coletados, este que se dá na forma de ​ bottom-up ​ para melhor percepção dos resultados gerados pela medição. No topo da matriz estão os objetivos, abaixo são mostradas as questões e na sua base são apresentadas as métricas abstraídas. Lembrando que cada métrica está conectada a questão que deu origem a ela, e as matrizes estão organizadas por objetivo.
 
 ![rastreabilidade](https://user-images.githubusercontent.com/14116020/27944268-2f4f06f0-62bc-11e7-9652-8edb1ba800a9.png)
-
 
 <table>
   <tr>
