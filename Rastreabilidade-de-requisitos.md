@@ -1,0 +1,117 @@
+## Sumário
+
+1. <a href="#introducao">Introdução.</a>
+1. <a href="#portifolio">Nível de portifolio.</a>
+1. <a href="#programa">Nível de programa.</a>
+1. <a href="#time">Nível de time</a>
+
+***
+
+<a name="introducao" />
+## 1. Introdução
+
+O processo utilizado foi baseado no SAFe com várias adaptações pessoais.
+
+Neste documento serão apresentados os requisitos elicitados, desde os épicos, localizados no mais alto nível do SAFe até as histórias de usuário no nível Team, o nível mais abaixo no SAFe.
+
+<a name="portifolio" />
+## 2. Nível de Portifolio
+
+O Portfolio é o mais alto nível nível no SAFe, nesta etapa do trabalho o nível de portfólio é evidenciado pelas seguintes atividades, que são as etapas básicas da engenharia de requisitos:
+
+* Elicitação
+* Modelagem
+* Análise
+
+### 2.1 Técnicas de elicitação
+
+Para realizar as atividades de aprendizado do contexto, definição dos temas estratégicos, épicos e enablers, decidimos utilizar a técnica Brainstorm, devido ao fato dela não ser muito complexa de se realizar e ser muito boa para dar início as primeiras ideias sobre o software. O Brainstorm foi realizado pela equipe de gestão do projeto e validado pelos product owners.
+
+### 2.2 Requisitos elicitados
+
+Dado que um dos objetivos dos stakeholders é a implantação do TBL (Team Based Learning) em suas disciplinas, o tema de investimento foi uma plataforma educacional para aplicação do TBL
+
+**2.2.1 Tema de investimento**: Plataforma educacional para aplicação do TBL
+
+**2.2.2 Épicos**:
+
+|ID|Épico|
+|:---:|:--------|
+|EP01|Autenticação e autorização|
+|EP02|Administração de Disciplinas e alunos|
+|EP03|Preparação|
+|EP04|Garantia de preparo ou RAT|
+|EP05|Apelação|
+|EP06|Aplicação de conceitos|
+|EP07|Avaliação em pares|
+|EP08|Relatorio|
+|EP09|Gameficação|
+
+**2.2.3 Features**:
+
+|Prioridades|Descrição|
+|:---------:|:--------|
+|Alta|Características indispensáveis para o funcionamento do sistema|
+|Intermediária|Características importantes para o sistema, mas caso não sejam implementados não resultará em um mal funcionamento do sistema|
+|Útil|Características que não são usados com tanta frequência e não são tão significativos na satisfação que o usuário tem sobre o sistema|
+
+|Épico|Feature|Requisito|Prioridade|
+|:---:|:-----:|:--------|:---------|
+|EP01|FE01|O sistema deve permitir que usuário efetue cadastro, login e logout.|Alta|
+
+**2.2.4 [Enables](FrameworkNFR)**
+
+* **Arquitetura**: O sistema deve seguir a arquitetura MVC - Model-View-Controller.
+
+* **Sistema**: O sistema poderá ser acessado em computadores pessoais - notebook, desktop – utilizando-se de um serviço de internet. Sendo uma aplicação Web compatível com os principais sistemas operacionais (Linux, Mac, Windows), acessada através do browser ou então através do navegador de um dispositivo móvel, sua ferramenta de desenvolvimento será o Python (versão 3.5) e o framework Django Rest Framework (versão 1.11) para a criação da API do backend e Angular4 para a criação do frontend, e NativeScript para a criação mobile multiplataforma.
+
+* **Usabilidade**: O sistema deve ser responsivo, adaptando-se à plataforma que o usuário estiver utilizando e o design deve ser fácil de usar e aprender e seguir todos as heurísticas de usabilidade e principios definidos nos documentos de [[UX]].
+
+* **Desempenho**:  Por ser um sistema web o software necessita de uma conexão estável com a internet para seu funcionamento. A velocidade da internet tem impacto direto no desempenho da aplicação, sendo necessário uma velocidade suficiente para processar as informações e executar as funcionalidades do sistema.
+
+* **Suportabilidade**: O sistema será disponibilizado em formato de site, de modo que será melhor acessado através dos navegadores Google Chrome e/ou Firefox. Devido as características flexíveis apresentadas pela aplicação, o sistema será acessível também via browser no celular, além de uma aplicação multiplataforma Android e IOS.
+
+* **Confiabilidade**: O sistema deve se comprometer em apresentar informações confiáveis para o usuário do sistema, entretanto dependerá diretamente dos demais usuários, uma vez que o conteúdo apresentado será de autoria destes além de que para garantir a qualidade e que o sistema foi suficientemente testado, o sistema deve ter uma cobertura de testes, mínimo de 50%.
+
+<a name="programa" />
+## 3. Nível de Programa
+
+O Program é o nível intermediário no SAFe, nesta etapa do trabalho o nível de programa é evidenciado pelas seguintes atividades:
+
+* Gerar documentação e ferramentas UX
+* Propor e definir arquitetura
+* Definir e pontuar product backlog
+
+### 3.1 Técnica de elecitação
+
+Na atividade para validar as histórias levantadas, utilizamos da técnica prototipação, com o intuito de verificar se o que o Time estava imaginando, era realmente o que os stakeholders queriam.
+
+**3.1.1 Prototipação**
+
+[[Protótipos]]
+
+### 3.2 Requisitos elicitados
+
+As histórias de usuário possuem três tipos de prioridades, são elas:
+
+* **Essencial**: São aqueles que são indispensáveis para o sistema.
+
+* **Importante**: São recursos necessários para o cliente mas o sistema pode funcionar sem eles.
+
+* **Desejável**: Sem estes recursos o sistema já atende as necessidades do cliente, podem ser adicionados posteriormente.
+
+As dificuldades segue o planningpoker, temos níveis de dificuldade entre 1, 2, 3, 5, 8, 13, 21 na qual podemos definir que nível 1 a 5 equivale a um dia de trabalho, nível 8 equivale a 3 dias de trabalho, nível 13 uma semana e nível 21 é desconhecido.
+
+
+|ID |Feature|História de usuário|Prioridade|Dificuldade|
+|:-:|:-----:|:------------------|:--------:|:---------:|
+|US01|FE01|Eu como usuário, desejo |Essencial|5|
+
+<a name="time" />
+## 4. Nível de Time
+
+O Team é o último nível do SAFe, nesta etapa do trabalho o nível de time é evidenciado pelas seguintes atividades:
+
+* Planejar sprint
+* Executar sprint
+* Gerenciar sprint
