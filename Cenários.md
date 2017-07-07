@@ -42,7 +42,7 @@ Trata-se de uma estratégia reconhecida para compreender as interações entre a
 |**Objetivo**|Descrever como funciona a montagem dos grupos de alunos no software|
 |**Atores**|Professor e Aluno|
 |**Recursos**|Software|
-|**Episódios**|O professor irá criar uma quantidade **n** de grupos na turma com uma quantidade limite de alunos e os alunos irão entrar nesses grupos, formando os grupos que irá realizar as atividades do TBL|
+|**Episódios**|O professor irá fechar a turma caso não tenha batido o limite de alunos, ou se bater fechará automaticamente, com isso os grupos serão montados automaticamente pelo software com os alunos dessa turma de maneira randomica.|
  
 ### Cenário 05
  
