@@ -54,16 +54,16 @@ Dado que um dos objetivos dos stakeholders é a implantação do TBL (Team Based
 
 |Épico|Feature|Requisito|Prioridade|
 |:---:|:-----:|:--------|:---------|
-|EP01|FE01|O sistema deve permitir que usuário crie uma conta no sistema.|Alta|
+|EP01|FE01|O sistema deve permitir que usuário crie uma conta.|Alta|
 |EP01|FE02|O sistema deve permitir que usuário efetue login.|Alta|
 |EP01|FE03|O sistema deve permitir que usuário efetue logout.|Alta|
 |EP01|FE04|O sistema deve identificar se o usuário é professor ou aluno.|Alta|
-|EP01|FE05|O sistema deve dar permissões de professor para professor e de aluno para aluno no sistema.|Alta|
+|EP01|FE05|O sistema deve dar permissões de professor para usuários professor e de aluno para usuários aluno.|Alta|
 |EP02|FE06|O sistema deve ter uma ferramenta de análise estática de código para coletar métricas.|Intermediária|
 |EP02|FE07|O sistema deve ter um ambiente de produção para deploy utilizando o docker.|Intermediária|
-|EP02|FE08|O sistema deve ter um sistema de integração continua, automatizando build, e limitando pull requests invalidos.|Alta|
-|EP02|FE09|O sistema deve ter um sistema de cobertura de testes para realização dos testes unitarios e de integração.|Alta|
-|EP02|FE10|O sistema deve ter um sistema de automatização de testes de usabilidade no frontend.|Intermediária|
+|EP02|FE08|O sistema deve ter uma ferramenta de integração continua, automatizando build, e limitando pull requests invalidos.|Alta|
+|EP02|FE09|O sistema deve ter uma ferramenta de cobertura de testes para realização dos testes unitarios e de integração.|Alta|
+|EP02|FE10|O sistema deve ter uma ferramenta de automatização de testes de usabilidade no frontend.|Intermediária|
 |EP03|FE11|O professor deve conseguir realizar o CRUD de disciplinas/turmas que ele irá ministrar.|Alta|
 |EP03|FE12|O sistema deve permitir a busca por disciplinas pelos alunos.|Alta|
 |EP03|FE13|O sistema deve permitir inserir alunos nas disciplinas até o limite estipulado na turma.|Alta|
@@ -129,29 +129,34 @@ As dificuldades segue o planningpoker, cada nível equivale a dias de trabalho e
 |US04|FE04|Eu como administrador, desejo saber se o usuário é professor ou aluno|Essencial|:one:|
 |US05|FE05|Eu como administrador, desejo dar permissões de professor a usuários que se cadastrem como professor|Essencial|:one::three:|
 |US06|FE05|Eu como administrador, desejo dar permissões de aluno a usuários que se cadastrem como aluno|Essencial|:one::three:|
-|US06|FE06|Eu como administrador, desejo coletar métricas do meus software através de uma ferramenta de análise estática - codeclimate|Essencial|:one:|
+|US06|FE06|Eu como administrador, desejo coletar métricas do meus software através de uma ferramenta de análise estática|Essencial|:one:|
 |US07|FE07|Eu como administrador, desejo ter um ambiente de deploy para inserção inicial no heroku|Essencial|:two::one:|
-|US08|FE07|Eu como administrador, desejo ter um ambiente de deploy para inserção final no AWS|Importante|:two::one:|
-|US09|FE08|Eu como administrador, desejo ter sistema de entrega continua que só fará a build e pull request se o código estiver de acordo com a folha de estilo e passar em todos os testes|Essencial|:two::one:|
-|US10|FE08|Eu como administrador, desejo ter sistema de entrega continua que ao passar na build insira automaticamente o pull request na dev/master e no docker de deploy|Útil|:two::one:|
-|US11|FE09|Eu como administrador, desejo ter uma ferramenta para análisar a cobertura de testes|Essencial|:eight:|
-|US12|FE09|Eu como administrador, desejo ter uma ferramenta para automatizar testes no frontend, unitario e de integração|Essencial|:eight:|
-|US13|FE10|Eu como administrador, desejo ter uma ferramenta para automatizar testes no frontend de usabilidade|Importante|:eight:|
-|US14|FE11|Eu como professor, desejo criar disciplinas que irei ministrar|Essencial|:three:|
-|US15|FE11|Eu como professor, desejo editar disciplinas que irei ministrar|Essencial|:three:|
-|US16|FE11|Eu como professor, desejo visualizar disciplinas que irei ministrar|Essencial|:five:|
-|US17|FE11|Eu como professor, desejo deletar disciplinas que irei ministrar|Essencial|:two:|
-|US18|FE11|Eu como professor, desejo criar turmas de uma determinada disciplina que irei ministrar, e estipular o limite de alunos que irá entrar na turma e a senha|Essencial|:three:|
-|US19|FE11|Eu como professor, desejo editar turmas de uma determinada disciplina que irei ministrar|Essencial|:three:|
-|US20|FE11|Eu como professor, desejo visualizar turmas de uma determinada disciplina que irei ministrar|Essencial|:five:|
-|US21|FE11|Eu como professor, desejo deletar turmas de uma determinada disciplina que irei ministrar|Essencial|:two:|
-|US22|FE12|Eu como aluno, desejo procurar disciplinas disponibilizadas pelo professor, filtrando por disciplina e turma|Essencial|:three:|
-|US23|FE13|Eu como aluno, desejo entrar em uma turma de uma disciplinas disponibilizadas pelo professor, passando a senha que o professor disponibilizar|Essencial|:five:|
-|US24|FE13|Eu como aluno, desejo visualizar turma e disciplina que entrei|Essencial|:five:|
-|US25|FE14|Eu como professor, desejo visualizar alunos de uma turma de uma disciplinas que criei|Essencial|:five:|
-|US26|FE14|Eu como professor, desejo inserir alunos de uma turma de uma disciplinas que criei|Essencial|:five:|
-|US27|FE14|Eu como professor, desejo deletar alunos de uma turma de uma disciplinas que criei|Essencial|:two:|
-|US28|FE14|Eu como professor, desejo que ao fechar a turma ou atingir o limite seja criado os grupos de alunos de maneira automatica|Essencial|:eight:|
+|US08|FE07|Eu como administrador, desejo utilizar o banco de dados postgree como banco de dados de deploy|Essencial|:eight:|
+|US09|FE07|Eu como administrador, desejo ter um ambiente de deploy para inserção final no AWS|Importante|:two::one:|
+|US10|FE08|Eu como administrador, desejo ter sistema de entrega continua que só fará a build e pull request se o código estiver de acordo com a folha de estilo e passar em todos os testes|Essencial|:two::one:|
+|US11|FE08|Eu como administrador, desejo ter sistema de entrega continua que ao passar na build insira automaticamente o pull request na dev/master e no docker de deploy|Útil|:two::one:|
+|US12|FE09|Eu como administrador, desejo ter uma ferramenta para análisar a cobertura de testes|Essencial|:eight:|
+|US13|FE09|Eu como administrador, desejo ter uma ferramenta para automatizar testes no frontend, unitario e de integração|Essencial|:eight:|
+|US14|FE10|Eu como administrador, desejo ter uma ferramenta para automatizar testes no frontend de usabilidade|Importante|:eight:|
+|US15|FE11|Eu como professor, desejo criar disciplinas que irei ministrar|Essencial|:three:|
+|US16|FE11|Eu como professor, desejo editar disciplinas que irei ministrar|Essencial|:three:|
+|US17|FE11|Eu como professor, desejo visualizar disciplinas que irei ministrar|Essencial|:five:|
+|US18|FE11|Eu como professor, desejo deletar disciplinas que irei ministrar|Essencial|:two:|
+|US19|FE11|Eu como professor, desejo criar turmas de uma determinada disciplina que irei ministrar, e estipular o limite de alunos que irá entrar na turma e a senha|Essencial|:three:|
+|US20|FE11|Eu como professor, desejo editar turmas de uma determinada disciplina que irei ministrar|Essencial|:three:|
+|US21|FE11|Eu como professor, desejo visualizar turmas de uma determinada disciplina que irei ministrar|Essencial|:five:|
+|US22|FE11|Eu como professor, desejo deletar turmas de uma determinada disciplina que irei ministrar|Essencial|:two:|
+|US23|FE12|Eu como aluno, desejo procurar disciplinas disponibilizadas pelo professor, filtrando por disciplina e turma|Essencial|:three:|
+|US24|FE13|Eu como aluno, desejo entrar em uma turma de uma disciplinas disponibilizadas pelo professor, passando a senha que o professor disponibilizar|Essencial|:five:|
+|US25|FE13|Eu como aluno, desejo visualizar turma e disciplina que entrei|Essencial|:five:|
+|US26|FE14|Eu como professor, desejo visualizar alunos de uma turma de uma disciplinas que criei|Essencial|:five:|
+|US27|FE14|Eu como professor, desejo inserir alunos de uma turma de uma disciplinas que criei|Essencial|:five:|
+|US28|FE14|Eu como professor, desejo deletar alunos de uma turma de uma disciplinas que criei|Essencial|:two:|
+|US29|FE15|Eu como professor, desejo que ao fechar a turma ou atingir o limite seja criado os grupos de alunos de maneira automatica|Essencial|:eight:|
+|US30|FE15|Eu como professor, desejo visualizar os grupos criados aleatoriamente|Essencial|:eight:|
+|US31|FE15|Eu como professor, desejo editar os grupos criados aleatoriamente|Essencial|:five:|
+|US32|FE15|Eu como professor, desejo criar novos grupos de alunos|Essencial|:five:|
+|US33|FE15|Eu como professor, desejo deletar os grupos criados aleatoriamente|Essencial|:three:|
 
 <a name="time" /></a>
 ## 4. Nível de Time
