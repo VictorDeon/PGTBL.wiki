@@ -56,7 +56,10 @@ Dado que um dos objetivos dos stakeholders é a implantação do TBL (Team Based
 
 |Épico|Feature|Requisito|Prioridade|
 |:---:|:-----:|:--------|:---------|
-|EP01|FE01|O sistema deve permitir que usuário efetue cadastro, login e logout.|Alta|
+|EP01|FE01|O sistema deve permitir que usuário crie uma conta no sistema.|Alta|
+|EP01|FE02|O sistema deve permitir que usuário efetue login.|Alta|
+|EP01|FE03|O sistema deve permitir que usuário efetue cadastro, login e logout.|Alta|
+|EP01|FE04|O sistema deve identificar se o usuário é professor ou aluno.|Alta|
 
 **2.2.4 [Enables](https://github.com/TeamBasedLearning/Backend/wiki/Framework-NFR)**
 
@@ -101,20 +104,22 @@ As histórias de usuário possuem três tipos de prioridades, são elas:
 
 As dificuldades segue o planningpoker, temos níveis de dificuldade entre: 
 
-* :one:
-* :two:
-* :three:
-* :five:
-* :eight:
-* :one::three:
-* :two::one: 
-
-Podemos definir que nível :one: a :three: equivale a um dia de trabalho, nível :five: equivale a três dias de trabalho, nível :eight: equivale a uma semana de trabalho, nível :one::three: duas semanas e nível :two::one: é desconhecido.
-
+* :one: Alguns minutos de trabalho
+* :two: Algumas horas de trabalho
+* :three: Um dia de trabalho
+* :five: Três dias de trabalho
+* :eight: Uma semana de trabalho
+* :one::three: Três semanas de trabalho
+* :two::one: Desconhecido
 
 |ID |Feature|História de usuário|Prioridade|Dificuldade|
 |:-:|:-----:|:------------------|:--------:|:---------:|
 |US01|FE01|Eu como usuário, desejo me cadastrar no sistema TBL|Essencial|:five:|
+|US02|FE02|Eu como usuário, desejo com as minhas credenciais de cadastro, logar no sistema TBL|Essencial|:three:|
+|US03|FE03|Eu como usuário, desejo me deslogar do sistema TBL|Essencial|:two:|
+|US03|FE04|Eu como administrador, desejo saber se o usuário é professor ou aluno|Essencial|:one:|
+|US03|FE04|Eu como administrador, desejo dar permissões de professor a um usuário|Essencial|:one::three:|
+|US03|FE04|Eu como administrador, desejo dar permissões de aluno a um usuário|Essencial|:one::three:|
 
 <a name="time" /></a>
 ## 4. Nível de Time
