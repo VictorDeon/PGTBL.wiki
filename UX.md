@@ -156,7 +156,6 @@ Entretanto, eles jamais devem substituir as atividades de análise, design e ava
 <a name="ferramentas"></a>
 ## Ferramentas de UX
 
-* [[Zen Voting e Gamestorming]]
 * [Kanban](https://github.com/TeamBasedLearning/Backend/projects/1)
 * [[Sitemaps]]()
 * [[Wireframes]]()
