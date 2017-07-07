@@ -9,7 +9,7 @@
  
 Nesse documento está todo o planejamento, que envolve o processo de desenvolvimento de um produto de software.
  
-Para constante melhoria do projeto, a execução do projeto foi feito seguindo o Ágil adaptado para aumentar a produtividade e eficiência do mesmo.
+Para constante melhoria do projeto, a execução do projeto foi feito seguindo o Ágil adaptado com o SAFe para aumentar a produtividade e eficiência do mesmo.
  
 Seguiremos o SCRUM e XP para o desenvolvimento e gerenciamento do projeto.
  
@@ -25,7 +25,7 @@ O gerenciamento da sprint será feito por quadros kanban, na qual teremos 4 quad
  
 ## Níveis
  
-Há uma adaptação em 3 níveis dentro do processo, o nível de portfólio é responsável por gerar a documentação do projeto, o nível de desenvolvimento é onde irá codificar a solução e o nível de gestão é onde irá aplicar as práticas do scrum.
+Há uma adaptação em 3 principais níveis dentro do processo (portifolio, programa e time), o nível de portfólio é responsável por gerar boa parte da documentação do projeto aplicando as 3 atividades principais da engenharia de requisitos, que são elicitação, modelagem e análise, o nível de programa é onde irá documentar a arquitetura, as ferramentas de UX e definir o product backlog com sua rastreabilidade e o nível de time que é onde irá codificar a solução, está dividido em desenvolvimento que irá executar a sprint e gestão na qual irá aplicar as práticas do scrum.
  
 ## Papéis
  
@@ -40,7 +40,9 @@ Há uma adaptação em 3 níveis dentro do processo, o nível de portfólio é r
 Temos como artefatos do projeto:
  
 * Documento de arquitetura
+* Documentos UX
 * Product backlog e Sprints backlog
+* Rastreabilidade
 * Revisão e retrospectiva da sprint
 * Planos de melhoria
 * Incremento do produto
