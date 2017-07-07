@@ -136,20 +136,20 @@ As dificuldades segue o planningpoker, cada nível equivale a dias de trabalho e
 |US11|FE09|Eu como administrador, desejo ter uma ferramenta para análisar a cobertura de testes|Essencial|:eight:|
 |US12|FE09|Eu como administrador, desejo ter uma ferramenta para automatizar testes no frontend, unitario e de integração|Essencial|:eight:|
 |US13|FE10|Eu como administrador, desejo ter uma ferramenta para automatizar testes no frontend de usabilidade|Importante|:eight:|
-|US14|FE11|Eu como professor, desejo criar disciplinas que irei ministrar|Essencial|:3:|
-|US15|FE11|Eu como professor, desejo editar disciplinas que irei ministrar|Essencial|:3:|
-|US16|FE11|Eu como professor, desejo visualizar disciplinas que irei ministrar|Essencial|:5:|
-|US17|FE11|Eu como professor, desejo deletar disciplinas que irei ministrar|Essencial|:2:|
-|US18|FE11|Eu como professor, desejo criar turmas de uma determinada disciplina que irei ministrar|Essencial|:3:|
-|US19|FE11|Eu como professor, desejo editar turmas de uma determinada disciplina que irei ministrar|Essencial|:3:|
-|US20|FE11|Eu como professor, desejo visualizar turmas de uma determinada disciplina que irei ministrar|Essencial|:5:|
-|US21|FE11|Eu como professor, desejo deletar turmas de uma determinada disciplina que irei ministrar|Essencial|:2:|
-|US22|FE12|Eu como aluno, desejo procurar disciplinas disponibilizadas pelo professor, filtrando por disciplina e turma|Essencial|:3:|
-|US23|FE13|Eu como aluno, desejo entrar em uma turma de uma disciplinas disponibilizadas pelo professor, passando a senha que o professor disponibilizar|Essencial|:5:|
-|US24|FE13|Eu como aluno, desejo visualizar turma e disciplina que entrei|Essencial|:5:|
-|US25|FE14|Eu como professor, desejo visualizar alunos de uma turma de uma disciplinas que criei|Essencial|:5:|
-|US26|FE14|Eu como professor, desejo inserir alunos de uma turma de uma disciplinas que criei|Essencial|:5:|
-|US27|FE14|Eu como professor, desejo deletar alunos de uma turma de uma disciplinas que criei|Essencial|:2:|
+|US14|FE11|Eu como professor, desejo criar disciplinas que irei ministrar|Essencial|:three:|
+|US15|FE11|Eu como professor, desejo editar disciplinas que irei ministrar|Essencial|:three:|
+|US16|FE11|Eu como professor, desejo visualizar disciplinas que irei ministrar|Essencial|:five:|
+|US17|FE11|Eu como professor, desejo deletar disciplinas que irei ministrar|Essencial|:two:|
+|US18|FE11|Eu como professor, desejo criar turmas de uma determinada disciplina que irei ministrar|Essencial|:three:|
+|US19|FE11|Eu como professor, desejo editar turmas de uma determinada disciplina que irei ministrar|Essencial|:three:|
+|US20|FE11|Eu como professor, desejo visualizar turmas de uma determinada disciplina que irei ministrar|Essencial|:five:|
+|US21|FE11|Eu como professor, desejo deletar turmas de uma determinada disciplina que irei ministrar|Essencial|:two:|
+|US22|FE12|Eu como aluno, desejo procurar disciplinas disponibilizadas pelo professor, filtrando por disciplina e turma|Essencial|:three:|
+|US23|FE13|Eu como aluno, desejo entrar em uma turma de uma disciplinas disponibilizadas pelo professor, passando a senha que o professor disponibilizar|Essencial|:five:|
+|US24|FE13|Eu como aluno, desejo visualizar turma e disciplina que entrei|Essencial|:five:|
+|US25|FE14|Eu como professor, desejo visualizar alunos de uma turma de uma disciplinas que criei|Essencial|:five:|
+|US26|FE14|Eu como professor, desejo inserir alunos de uma turma de uma disciplinas que criei|Essencial|:five:|
+|US27|FE14|Eu como professor, desejo deletar alunos de uma turma de uma disciplinas que criei|Essencial|:two:|
 
 <a name="time" /></a>
 ## 4. Nível de Time
