@@ -2,6 +2,8 @@
 
 Brainstrom é uma chuva de ideias, na qual equipe se reune e cada um vai dando ideias sem julgamentos, todas as ideias são validas.
 
+O primeiro brainstorm será focado mais em tecnologias e funcionalidade em alto nível, do segundo em diante será focado nas features que serão implementadas em cada sprint
+
 No Zen voting cada pessoa tem 10 votos a favor :+1: e 5 contra :-1: que pode ser opcional.
 
 O voto a favor indica que você quer trabalhar com o projeto e o contra(), que você não quer.
