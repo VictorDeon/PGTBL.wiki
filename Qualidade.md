@@ -106,10 +106,12 @@ Foi definido dois objetivos estratégicos para a coleta de métricas:
 
 As questões são o foco de qualidade que deve ser respondido através das métricas coletadas para alcançar o objetivo estratégico proposto.
 
-* **Foco na qualidade**: São as questões focadas na qualidade
-* **Fontes de variáção**: É o que pode variar no decorrer da coleta das métricas para responder as questões
-* **Hipótese de Baseline**: Como a equipe no momento responderia essas questões
-* **Impactos nas hipóteses de Baseline**: São os impactos que as fontes de variação causam nas hipóteses de baseline.
+|Tópico|Descrição|
+|------|---------|
+|**Foco na qualidade**|São as questões focadas na qualidade|
+|**Fontes de variáção**|É o que pode variar no decorrer da coleta das métricas para responder as questões|
+|**Hipótese de Baseline**|Como a equipe no momento responderia essas questões|
+|**Impactos nas hipóteses de Baseline**|São os impactos que as fontes de variação causam nas hipóteses de baseline.|
 
 ### 3.1 Abstraction sheet da qualidade de código
 
