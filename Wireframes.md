@@ -4,4 +4,4 @@
 
 O objetivo é que o designer possa compreender o que de fato é importante.
 
-## Modelo
+## Wireframes
