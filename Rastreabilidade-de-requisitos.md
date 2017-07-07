@@ -70,17 +70,19 @@ Dado que um dos objetivos dos stakeholders é a implantação do TBL (Team Based
 |EP03|FE14|O professor deve conseguir inserir, visualizar ou retirar alunos de determinada disciplina/turma.|Alta|
 |EP03|FE15|O sistema deve conseguir calcular a quantidade de alunos na turma e criar grupos de alunos dessa turma de maneira randomica.|Alta|
 
-**2.2.4 [Enables](https://github.com/TeamBasedLearning/Backend/wiki/Framework-NFR)**
+**[2.2.4 Enables](https://github.com/TeamBasedLearning/Backend/wiki/Framework-NFR)**
 
 * **Arquitetura**: O sistema deve seguir a arquitetura cliente servidor definida no documento de [[Arquitetura]].
 
-* **Sistema**: O sistema poderá ser acessado em computadores pessoais - notebook, desktop – utilizando-se de um serviço de internet. Sendo uma aplicação Web compatível com os principais sistemas operacionais (Linux, Mac, Windows), acessada através do browser ou então através do navegador de um dispositivo móvel, sua ferramenta de desenvolvimento será o Python (versão 3.5) e o framework Django Rest Framework (versão 1.11) para a criação da API do backend e Angular4 para a criação do frontend, e NativeScript para a criação mobile multiplataforma.
+* **Suportabilidade**: O sistema poderá ser acessado em computadores pessoais - notebook, desktop – utilizando-se de um serviço de internet. Sendo uma aplicação Web compatível com os principais sistemas operacionais (Linux, Mac, Windows), acessada através do navegador Google Chrome e/ou Firefox de um dispositivo móvel ou fixo, sua ferramenta de desenvolvimento será o Python (versão 3.5) e o framework Django Rest Framework (versão 1.11) para a criação da API do backend e Angular4 para a criação do frontend, e NativeScript para a criação mobile multiplataforma.
+ 
+* **Qualidade**: O sistema deve seguir uma folha de estilo a ponto de o código ser legivel e de fácil manutenção, tendo como base boas práticas de programação, o sistema deve ter baixo acoplamento e alta coesão além de ser modularizado focando na flexibilidade e manutenção do mesmo.
 
 * **Usabilidade**: O sistema deve ser responsivo, adaptando-se à plataforma que o usuário estiver utilizando e o design deve ser fácil de usar e aprender e seguir todos as heurísticas de usabilidade e principios definidos nos documentos de [[UX]].
 
 * **Desempenho**:  Por ser um sistema web o software necessita de uma conexão estável com a internet para seu funcionamento. A velocidade da internet tem impacto direto no desempenho da aplicação, sendo necessário uma velocidade suficiente para processar as informações e executar as funcionalidades do sistema.
-
-* **Suportabilidade**: O sistema será disponibilizado em formato de site, de modo que será melhor acessado através dos navegadores Google Chrome e/ou Firefox. Devido as características flexíveis apresentadas pela aplicação, o sistema será acessível também via browser no celular, além de uma aplicação multiplataforma Android e IOS.
+ 
+* **Segurança**: O sistema deve se comprometer em apresentar informações confiáveis para o usuário do sistema, entretanto dependerá diretamente dos demais usuários, uma vez que o conteúdo apresentado será de autoria destes e o sistema deve apresentar uma boa percentagem de cobertura de testes e bastante encapsulamento de código, além de ter um sistema de autenticação e autorização seguro e eficiente.
 
 * **Confiabilidade**: O sistema deve se comprometer em apresentar informações confiáveis para o usuário do sistema, entretanto dependerá diretamente dos demais usuários, uma vez que o conteúdo apresentado será de autoria destes além de que para garantir a qualidade e que o sistema foi suficientemente testado, o sistema deve ter uma cobertura de testes, mínimo de 50%.
 
