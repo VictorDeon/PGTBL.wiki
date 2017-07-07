@@ -6,6 +6,7 @@
 * [Processo do Design de iteração](#iteracao)
 * [Principios de design](#principios)
 * [Heurísticas de usabilidade](#heuristicas)
+* [Princípios e diretrizes para o design de IHC](#diretrizes)
 * [Ferramentas de UX](#ferramentas)
 
 <a name="ux"></a>
@@ -30,7 +31,7 @@
 
 * É a parte essencial do processo de design de software, na qual deve garantir a iteração entre humano e computador fornecido por efetivas operações e controle da maquina.
 
-##### Principios
+### Principios
 
 * **Learnability**: Software deve ser fácil de aprender a usar
 * **User familiarity**: A interface deve usar termos e conceitos conhecidos pelo usuario
@@ -125,6 +126,7 @@ Princípios de Usabilidade (também chamados de Heurísticas de Nielson) são gu
 
 * **10. Ajuda e documentação**: Informações devem ser fáceis de encontrar, focalizadas na tarefa do usuário e pouco extensas
 
+<a name="diretrizes"></a>
 ## Princípios e diretrizes para o design de IHC
 
 Podem auxiliar um projeto de IHC por chamarem atenção e apontarem soluções para problemas comuns na prática
