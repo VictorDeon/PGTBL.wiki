@@ -38,12 +38,13 @@ Dado que um dos objetivos dos stakeholders é a implantação do TBL (Team Based
 |EP01|Autenticação e autorização|
 |EP02|Administração de Disciplinas e alunos|
 |EP03|Preparação|
-|EP04|Garantia de preparo ou RAT|
-|EP05|Apelação|
-|EP06|Aplicação de conceitos|
-|EP07|Avaliação em pares|
-|EP08|Relatorio|
-|EP09|Gameficação|
+|EP04|Garantia de preparo individual ou iRAT|
+|EP05|Garantia de preparo em grupo ou gRAT|
+|EP06|Apelação|
+|EP07|Aplicação de conceitos|
+|EP08|Avaliação em pares|
+|EP09|Relatorio|
+|EP10|Gameficação|
 
 **2.2.3 Features**:
 
