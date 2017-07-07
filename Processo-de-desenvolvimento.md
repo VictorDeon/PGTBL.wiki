@@ -48,4 +48,4 @@ Temos como artefatos do projeto:
  
 ## Modelo BPMN
  
-![processo_desenvolvimento](https://user-images.githubusercontent.com/14116020/27890237-c42de32c-61c7-11e7-8364-6b5d26f1585f.png)
+![processo_desenvolvimento](https://user-images.githubusercontent.com/14116020/27970956-40c3d058-6327-11e7-9a29-af4bfd75330a.png)
