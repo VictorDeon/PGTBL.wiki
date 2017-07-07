@@ -58,7 +58,7 @@ Dado que um dos objetivos dos stakeholders é a implantação do TBL (Team Based
 |:---:|:-----:|:--------|:---------|
 |EP01|FE01|O sistema deve permitir que usuário efetue cadastro, login e logout.|Alta|
 
-**2.2.4 [Enables](FrameworkNFR)**
+**2.2.4 [Enables](Framework NFR)**
 
 * **Arquitetura**: O sistema deve seguir a arquitetura MVC - Model-View-Controller.
 
@@ -75,7 +75,7 @@ Dado que um dos objetivos dos stakeholders é a implantação do TBL (Team Based
 <a name="programa" /></a>
 ## 3. Nível de Programa
 
-O Program é o nível intermediário no SAFe, nesta etapa do trabalho o nível de programa é evidenciado pelas seguintes atividades:
+O nível de programa é o nível intermediário no SAFe, nesta etapa do trabalho o nível de programa é evidenciado pelas seguintes atividades:
 
 * Gerar documentação e ferramentas UX
 * Propor e definir arquitetura
