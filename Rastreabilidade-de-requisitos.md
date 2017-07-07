@@ -7,14 +7,14 @@
 
 ***
 
-<a name="introducao" />
+<a name="introducao" /></a>
 ## 1. Introdução
 
 O processo utilizado foi baseado no SAFe com várias adaptações pessoais.
 
 Neste documento serão apresentados os requisitos elicitados, desde os épicos, localizados no mais alto nível do SAFe até as histórias de usuário no nível Team, o nível mais abaixo no SAFe.
 
-<a name="portifolio" />
+<a name="portifolio" /></a>
 ## 2. Nível de Portifolio
 
 O Portfolio é o mais alto nível nível no SAFe, nesta etapa do trabalho o nível de portfólio é evidenciado pelas seguintes atividades, que são as etapas básicas da engenharia de requisitos:
@@ -73,7 +73,7 @@ Dado que um dos objetivos dos stakeholders é a implantação do TBL (Team Based
 
 * **Confiabilidade**: O sistema deve se comprometer em apresentar informações confiáveis para o usuário do sistema, entretanto dependerá diretamente dos demais usuários, uma vez que o conteúdo apresentado será de autoria destes além de que para garantir a qualidade e que o sistema foi suficientemente testado, o sistema deve ter uma cobertura de testes, mínimo de 50%.
 
-<a name="programa" />
+<a name="programa" /></a>
 ## 3. Nível de Programa
 
 O Program é o nível intermediário no SAFe, nesta etapa do trabalho o nível de programa é evidenciado pelas seguintes atividades:
@@ -107,7 +107,7 @@ As dificuldades segue o planningpoker, temos níveis de dificuldade entre 1, 2, 
 |:-:|:-----:|:------------------|:--------:|:---------:|
 |US01|FE01|Eu como usuário, desejo |Essencial|5|
 
-<a name="time" />
+<a name="time" /></a>
 ## 4. Nível de Time
 
 O Team é o último nível do SAFe, nesta etapa do trabalho o nível de time é evidenciado pelas seguintes atividades:
