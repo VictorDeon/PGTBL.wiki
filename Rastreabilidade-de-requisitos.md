@@ -46,19 +46,19 @@ Dado que um dos objetivos dos stakeholders é a implantação do TBL (Team Based
 
 **[2.2.3 Enables](https://github.com/TeamBasedLearning/Backend/wiki/Framework-NFR)**
 
-* **1. Sistema**: O sistema deve seguir a arquitetura cliente servidor definida no documento de [[Arquitetura]] e as ferramentas de desenvolvimento será o Python (versão 3.5) e o framework Django Rest Framework (versão 1.11) para a criação da API do backend e Angular4 para a criação do frontend, e NativeScript para a criação mobile multiplataforma.
+* **EN01. Sistema**: O sistema deve seguir a arquitetura cliente servidor definida no documento de [[Arquitetura]] e as ferramentas de desenvolvimento será o Python (versão 3.5) e o framework Django Rest Framework (versão 1.11) para a criação da API do backend e Angular4 para a criação do frontend, e NativeScript para a criação mobile multiplataforma.
 
-* **2. Suportabilidade**: O sistema poderá ser acessado em computadores pessoais - notebook, desktop – utilizando-se de um serviço de internet. Sendo uma aplicação Web compatível com os principais sistemas operacionais (Linux, Mac, Windows), acessada através do navegador Google Chrome e/ou Firefox de um dispositivo móvel ou fixo.
+* **EN02. Suportabilidade**: O sistema poderá ser acessado em computadores pessoais - notebook, desktop – utilizando-se de um serviço de internet. Sendo uma aplicação Web compatível com os principais sistemas operacionais (Linux, Mac, Windows), acessada através do navegador Google Chrome e/ou Firefox de um dispositivo móvel ou fixo.
  
-* **3. Qualidade**: O sistema deve seguir uma folha de estilo a ponto de o código ser legivel e de fácil manutenção, tendo como base boas práticas de programação, o sistema deve ter baixo acoplamento e alta coesão além de ser modularizado focando na flexibilidade e manutenção do mesmo.
+* **EN03. Qualidade**: O sistema deve seguir uma folha de estilo a ponto de o código ser legivel e de fácil manutenção, tendo como base boas práticas de programação, o sistema deve ter baixo acoplamento e alta coesão além de ser modularizado focando na flexibilidade e manutenção do mesmo.
 
-* **4. Usabilidade**: O sistema deve ser responsivo, adaptando-se à plataforma que o usuário estiver utilizando e o design deve ser fácil de usar e aprender e seguir todos as heurísticas de usabilidade e principios definidos nos documentos de [[UX]].
+* **EN04. Usabilidade**: O sistema deve ser responsivo, adaptando-se à plataforma que o usuário estiver utilizando e o design deve ser fácil de usar e aprender e seguir todos as heurísticas de usabilidade e principios definidos nos documentos de [[UX]].
 
-* **5. Desempenho**:  Por ser um sistema web o software necessita de uma conexão estável com a internet para seu funcionamento. A velocidade da internet tem impacto direto no desempenho da aplicação, sendo necessário uma velocidade suficiente para processar as informações e executar as funcionalidades do sistema.
+* **EN05. Desempenho**:  Por ser um sistema web o software necessita de uma conexão estável com a internet para seu funcionamento. A velocidade da internet tem impacto direto no desempenho da aplicação, sendo necessário uma velocidade suficiente para processar as informações e executar as funcionalidades do sistema.
  
-* **6. Segurança**: O sistema deve apresentar uma boa percentagem de cobertura de testes e bastante encapsulamento de código, além de um sistema de log eficiênte e ter confiabilidade..
+* **EN06. Segurança**: O sistema deve apresentar uma boa percentagem de cobertura de testes e bastante encapsulamento de código, além de um sistema de log eficiênte e ter confiabilidade..
 
-* **7. Confiabilidade**:  O sistema deve se comprometer em apresentar informações confiáveis para o usuário do sistema, entretanto dependerá diretamente dos demais usuários, uma vez que o conteúdo apresentado será de autoria destes e deve apresentar um sistema de autenticação, autorização e recuperação seguro e eficiente.
+* **EN07. Confiabilidade**:  O sistema deve se comprometer em apresentar informações confiáveis para o usuário do sistema, entretanto dependerá diretamente dos demais usuários, uma vez que o conteúdo apresentado será de autoria destes e deve apresentar um sistema de autenticação, autorização e recuperação seguro e eficiente.
 
 **2.2.4 Features**:
 
@@ -70,6 +70,7 @@ Dado que um dos objetivos dos stakeholders é a implantação do TBL (Team Based
 
 |Épico|Feature|Requisito|Prioridade|
 |:---:|:-----:|:--------|:---------|
+|EN01|FE00|O usuário deve ter a suas mãos uma documentação detalhada do software.|Alta|
 |EP01|FE01|O sistema deve permitir que usuário crie uma conta.|Alta|
 |EP01|FE02|O sistema deve permitir que usuário efetue login.|Alta|
 |EP01|FE03|O sistema deve permitir que usuário efetue logout.|Alta|
@@ -125,6 +126,7 @@ As dificuldades segue o planningpoker, cada nível equivale a dias de trabalho e
 
 |ID |Feature|História de usuário|Prioridade|Dificuldade|
 |:-:|:-----:|:------------------|:--------:|:---------:|
+|US00|FE00|Eu como usuário, desejo ter uma documentação detalhada do software.|Essencial|:one::three:|
 |US01|FE01|Eu como usuário, desejo me cadastrar no sistema TBL|Essencial|:five:|
 |US02|FE02|Eu como usuário, desejo com as minhas credenciais de cadastro, logar no sistema TBL|Essencial|:three:|
 |US03|FE03|Eu como usuário, desejo me deslogar do sistema TBL|Essencial|:two:|
