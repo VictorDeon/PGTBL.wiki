@@ -80,11 +80,11 @@ Dado que um dos objetivos dos stakeholders é a implantação do TBL (Team Based
 |EN06|FE08|O sistema deve ter uma ferramenta de integração continua, automatizando build, e limitando pull requests invalidos.|Alta|
 |EN06|FE09|O sistema deve ter uma ferramenta de cobertura de testes para realização dos testes unitarios e de integração.|Alta|
 |EN06|FE10|O sistema deve ter uma ferramenta de automatização de testes de usabilidade no frontend.|Intermediária|
-|EP03|FE11|O professor deve conseguir realizar o CRUD de disciplinas/turmas que ele irá ministrar.|Alta|
-|EP03|FE12|O sistema deve permitir a busca por disciplinas pelos alunos.|Alta|
-|EP03|FE13|O sistema deve permitir inserir alunos nas disciplinas até o limite estipulado na turma.|Alta|
-|EP03|FE14|O professor deve conseguir inserir, visualizar ou retirar alunos de determinada disciplina/turma.|Alta|
-|EP03|FE15|O sistema deve conseguir calcular a quantidade de alunos na turma e criar grupos de alunos dessa turma de maneira randomica.|Alta|
+|EP02|FE11|O professor deve conseguir realizar o CRUD de disciplinas/turmas que ele irá ministrar.|Alta|
+|EP02|FE12|O sistema deve permitir a busca por disciplinas pelos alunos.|Alta|
+|EP02|FE13|O sistema deve permitir inserir alunos nas disciplinas até o limite estipulado na turma.|Alta|
+|EP02|FE14|O professor deve conseguir inserir, visualizar ou retirar alunos de determinada disciplina/turma.|Alta|
+|EP02|FE15|O sistema deve conseguir calcular a quantidade de alunos na turma e criar grupos de alunos dessa turma de maneira randomica.|Alta|
 
 <a name="programa" /></a>
 ## 3. Nível de Programa
