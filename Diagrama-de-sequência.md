@@ -1,1 +1,1 @@
-![sequencia](https://user-images.githubusercontent.com/14116020/27983626-c16d8b8e-6397-11e7-8de9-e9ba3fb0975c.png)
+![sequencia](https://user-images.githubusercontent.com/14116020/27988594-bf3a92d0-63fb-11e7-9869-5c5bb9e88974.png)
