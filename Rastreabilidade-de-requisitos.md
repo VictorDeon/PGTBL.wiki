@@ -95,7 +95,7 @@ O nível de programa é o nível intermediário no SAFe, nesta etapa do trabalho
 * Propor e definir arquitetura
 * Definir e pontuar product backlog
 
-### 3.1 Técnica de elecitação
+### 3.1 Técnicas de elicitação
 
 Na atividade para validar as histórias levantadas, utilizamos da técnica prototipação, com o intuito de verificar se o que o Time estava imaginando, era realmente o que os stakeholders queriam.
 
