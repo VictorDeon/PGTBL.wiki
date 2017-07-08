@@ -9,7 +9,7 @@ Trata-se de uma estratégia reconhecida para compreender as interações entre a
 |**Objetivo**|Descrever como funciona o registro do professor e do aluno no software|
 |**Atores**|Professor e Aluno|
 |**Recursos**|Software|
-|**Episódios**|O professor e o aluno entra na url do software, cadastra sua conta, com seus dados pessoais como nome, email, identificador único, no caso do aluno é a matrícula e universidade, com isso o sistema irá devolver a conta para que o professor ou o aluno passa logar no sistema.|
+|**Episódios**|O professor e o aluno entra na url do software, cadastra sua conta, com seus dados pessoais como nome, email, identificador único, no caso do aluno é a matrícula e universidade, com isso o sistema irá devolver a conta para que o professor ou o aluno passa logar no sistema, podendo atualizar seus dados pessoais ou mudar a senha.|
  
 ### Cenário 02
  
@@ -42,20 +42,32 @@ Trata-se de uma estratégia reconhecida para compreender as interações entre a
 |**Objetivo**|Descrever como funciona a montagem dos grupos de alunos no software|
 |**Atores**|Professor e Aluno|
 |**Recursos**|Software|
-|**Episódios**|O professor irá fechar a turma caso não tenha batido o limite de alunos, ou se bater fechará automaticamente, com isso os grupos serão montados automaticamente pelo software com os alunos dessa turma de maneira randomica.|
- 
+|**Episódios**|O professor irá fechar a turma caso não tenha batido o limite de alunos, ou se bater fechará automaticamente, com isso os grupos serão montados automaticamente pelo software com os alunos dessa turma de maneira randomica, e será disponibilizado para os alunos olherem quem são os membros do seu grupo.|
+
 ### Cenário 05
  
 |||
 |-----|-----|
+|**Título**|Criar sessões do TBL|
+|**Contexto**|Professor criará as sessões do TBL|
+|**Objetivo**|Descrever como funciona a criação das sessões do TBL.|
+|**Atores**|Professor|
+|**Recursos**|Software|
+|**Episódios**|O professor irá criar a quantidade de sessões que terá em cada TBL, o software terá no total dois TBLs, com uma quantidade n de sessões em cada um deles, uma sessão terá as 3 atividades do TBL que é Preparação, RAT e Avaliação prática, quando as sessões acabarem o professor disponibiliza a avaliação em pares e finaliza o TBL, a avaliação em pares irá valer 10% da nota do TBL e os 80% restantes vai ser calculado dependendo do número de sessões criadas para o TBL, com isso o software atualiza o rank e a planilha de notas|
+
+
+### Cenário 06
+ 
+|||
+|-----|-----|
 |**Título**|Preparação|
-|**Contexto**|Preparação dos alunos para as avaliações|
+|**Contexto**|Preparação dos alunos para as avaliações da sessão|
 |**Objetivo**|Descrever como funciona a etapa de preparação no software|
 |**Atores**|Professor e Aluno|
 |**Recursos**|Software|
 |**Episódios**|O professor irá disponibilizar o material de estudo para que os alunos passam baixar e se preparar para a avaliação iRAT e gRAT, esse material pode ser um artigo, livro, etc..|
 
-### Cenário 06
+### Cenário 07
  
 |||
 |-----|-----|
@@ -66,19 +78,19 @@ Trata-se de uma estratégia reconhecida para compreender as interações entre a
 |**Recursos**|Software|
 |**Episódios**|Quando o professor disponibilizar o material para os alunos estudarem ele fará uma lista com uma quantidade grande de exercicios com sua respectiva resposta, essa lista pode ser armazenada e utilizada em outros semestres, aconselhado 100 ou mais, para que o aluno possa usar para práticar o que ele estudou, as questões criadas na lista será de multipla escolha e ao ser respondida dará o feedback ao aluno da resposta correta e o porque dela, para que o aluno possa saber o porque da resposta, essa lista de questões criadas servirá de base para criar as avaliações, no caso será por sorteio das questões, ela pode ser editada quando quiser pelo professor.|
  
-### Cenário 07
+### Cenário 08
  
 |||
 |-----|-----|
-|**Título**|Criar avaliação|
+|**Título**|Criar avaliação RAT|
 |**Contexto**|Professor irá criar a avaliação iRAT e gRAT|
 |**Objetivo**|Descrever como funciona a criação das avaliação individuais iRAT e em grupo gRAT|
 |**Atores**|Professor|
 |**Recursos**|Software|
-|**Episódios**|Perto do dia da avaliação o professor irá criar a avaliação que será em torno de 10 a 20 questões de múltipla escolha sorteadas das questões da lista de exercícios, por isso tem que ter muita questão na lista de exercício, ao finalizar a criação da avaliação o sistema irá fazer uma cópia da avaliação e criar automaticamente a avaliação em grupo, com as mesmas perguntas e respostas, porém com um layout de raspadinha e lógica de acerto diferente, o professor terá como disponibilizar essas avaliações aos alunos.|
+|**Episódios**|Assim que a lista de exercicio for criada o software automaticamente sorteia de 10 a 20 questões para criar a avaliação iRAT e disponibiliza a avaliação para o professor. Como será sorteado as questões da lista de exercicio é aconselhado ter muita questão na lista de exercício, ao finalizar a criação da avaliação iRAT o sistema irá fazer uma cópia da avaliação e criar automaticamente a avaliação em grupo gRAT, com as mesmas perguntas e respostas, porém com um layout de raspadinha e lógica de acerto diferente, tendo feedbacks em tempo de prova quando o aluno acertar ou raspar todas as respostas recebendo zero na questão. O professor terá um campo para inserir os pesos das avaliações iRAT, gRAT e avaliação prática, ela definirão a nota da sessão e ele terá como disponibilizar essas avaliações aos alunos no dia da prova.|
 
  
-### Cenário 08
+### Cenário 09
  
 |||
 |-----|-----|
@@ -89,7 +101,7 @@ Trata-se de uma estratégia reconhecida para compreender as interações entre a
 |**Recursos**|Software|
 |**Episódios**|No dia da avaliação o professor irá disponibilizar a avaliação individual _iRAT_ para os alunos responderem, a avaliação é de múltipla escolha na qual o aluno poderá distribuir pontos entre as 4 opções tendo 4 pontos para isso e terá um tempo limite para responder, a quantidade de pontos é de acordo com a quantidade de opções de múltipla escolha da questão, o aluno poderá voltar nas perguntas anteriores ou deixar em branco, esgotando esse tempo o professor irá disponibilizar a avaliação em grupo _gRAT_ na qual os alunos dos grupos irão se reunir e responder a avaliação, também terá um tempo e somente um aluno do grupo precisa submeter à avaliação, ela será de múltipla escolha e terá o layout de raspadinha, os alunos têm que chegar em um consenso de qual resposta está correta e raspar a opção que eles acham correta, também terá 4 pontos se acertar a resposta de primeira, e vai diminuindo à medida que erra, se todas as opções estiverem raspada o grupo não ganha pontos naquela questão, assim que raspar a opção correta o software irá dar um feedback dizendo o porquê da questão está correta, para caso o aluno discorde ele possa entrar com uma apelação, ao finalizar a prova, com isso os alunos irão para a próxima questão até finalizar. Assim que terminarem as avaliações serão fechadas e só o professor terá acesso a elas.|
  
-### Cenário 09
+### Cenário 10
  
 |||
 |-----|-----|
@@ -100,7 +112,7 @@ Trata-se de uma estratégia reconhecida para compreender as interações entre a
 |**Recursos**|Software|
 |**Episódios**|Assim que o iRAT e o gRAT forem submetidos o professor irá receber um relatório em forma de gráfico com a quantidade de acertos e erros em cada questão da prova, tendo um feedback para verificar o que os alunos estão tendo dificuldades e tirar suas dúvidas em aula para que eles possam realizar a avaliação prática e aprender o conteúdo.|
  
-### Cenário 10
+### Cenário 11
  
 |||
 |-----|-----|
@@ -111,7 +123,7 @@ Trata-se de uma estratégia reconhecida para compreender as interações entre a
 |**Recursos**|Software|
 |**Episódios**|Assim que terminar as avaliações iRAT e gRAT, os alunos já receberam um feedback das respostas da avaliação, caso algum aluno discorde da resposta ele deve enviar ao professor um recurso com o número da questão, e a justificativa do porque a questão deve ser anulada, o professor irá receber esse recurso e avaliar, se for viável ele poderá mudar a nota dos alunos se não for nada acontece.|
  
-### Cenário 11
+### Cenário 12
  
 |||
 |-----|-----|
@@ -122,7 +134,7 @@ Trata-se de uma estratégia reconhecida para compreender as interações entre a
 |**Recursos**|Software|
 |**Episódios**|O professor irá criar um pequeno contexto real de aplicação dos conhecimentos adquiridos com a preparação e avaliações para que o grupo possa resolver, o contexto será disponibilizado pelo professor no software durante a aula para os grupos de alunos aplicarem seus conhecimentos, também terá um tempo para mandar o documento com a resposta dos alunos.|
  
-### Cenário 12
+### Cenário 13
  
 |||
 |-----|-----|
@@ -131,9 +143,9 @@ Trata-se de uma estratégia reconhecida para compreender as interações entre a
 |**Objetivo**|Descrever como funciona a criação e disponibilização da avaliação em pares aos alunos|
 |**Atores**|Professor e Aluno|
 |**Recursos**|Software|
-|**Episódios**|No meio do semestre e no final do semestre o professor irá disponibilizar uma avaliação para que os alunos do grupo se avaliem, cada aluno irá distribuir uma quantidade de pontos estipulada pelo professor a cada um dos membros do grupo e o porque dos pontos inseridos e falando o que devem melhorar e esses pontos vai somar a nota final de cada um dos alunos, esse feedback será disponibilizado para cada aluno em seu perfil, obviamente sem aparece quem mandou, essa avaliação fará parte da nota individual de cada aluno.|
+|**Episódios**|No meio do semestre e no final do semestre o professor irá disponibilizar uma avaliação para que os alunos do grupo se avaliem, vai se localizar na área de grupos, cada aluno irá distribuir uma quantidade de pontos estipulada pelo professor a cada um dos membros do grupo e o porque dos pontos inseridos e falando o que devem melhorar, esses pontos vai somar a nota final de cada um dos alunos, esse feedback será disponibilizado para cada aluno em seu perfil, obviamente sem aparece quem mandou, essa avaliação fará parte de 10% da nota do TBL de cada aluno.|
  
-### Cenário 13
+### Cenário 14
  
 |||
 |-----|-----|
@@ -142,9 +154,9 @@ Trata-se de uma estratégia reconhecida para compreender as interações entre a
 |**Objetivo**|Descrever como o software irá disponibilizar as notas de cada aluno e o rank de grupos|
 |**Atores**|Professor e Aluno|
 |**Recursos**|Software|
-|**Episódios**|Duas vezes no semestre o software irá atualizar a planilha de notas de cada aluno com as notas individuais iRAT, notas do grupo gRAT, notas do grupo na avaliação prática e as notas do aluno avaliado pelos colegas, com isso ele irá calcular a média da turma e a nota final de cada aluno pela matrícula dele, com isso o software irá disponibilizar o rank de grupos na qual o primeiro lugar ao final do semestre ficará no **hall da fama** para servir de exemplo nos próximos semestres para os próximos alunos|
+|**Episódios**|Duas vezes no semestre o software irá atualizar a planilha de notas de cada aluno com as notas de cada sessão (iRAT, gRAT, avaliação prática) e as notas do aluno avaliado pelos colegas, com isso ele irá calcular a média da turma e a nota do TBL de cada aluno pela matrícula dele, com isso o software irá disponibilizar o rank de grupos na qual o primeiro lugar ao final do semestre ficará no **hall da fama** para servir de exemplo nos próximos semestres para os próximos alunos, o rank de grupo será calculado pelas notas do gRAT e avaliação prática de cada grupo.|
  
-### Cenário 14
+### Cenário 15
  
 |||
 |-----|-----|
