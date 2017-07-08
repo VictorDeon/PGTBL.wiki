@@ -41,3 +41,4 @@ Vamos utilizar a estratégia para ver quais épicos é viavel, tem capacidade e 
 |EP09|Relatorio|
 |EP10|Gameficação|
 
+![360view](https://user-images.githubusercontent.com/14116020/27982684-48c8dfc0-637f-11e7-823c-ec7cf7685257.png)
