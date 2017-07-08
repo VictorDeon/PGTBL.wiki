@@ -26,6 +26,18 @@
 
 ![360 view](https://user-images.githubusercontent.com/14116020/27947376-f3ea8264-62cb-11e7-9d32-2e67a777a0ba.png)
 
-* 360 View do projeto TBL:
+Vamos utilizar a estratégia para ver quais épicos é viavel, tem capacidade e é desejavel
 
+|ID|Épico|
+|:---:|:--------|
+|EP01|Autenticação e autorização|
+|EP02|Administração de Disciplinas e alunos|
+|EP03|Preparação|
+|EP04|Garantia de preparo individual ou iRAT|
+|EP05|Garantia de preparo em grupo ou gRAT|
+|EP06|Apelação|
+|EP07|Aplicação de conceitos|
+|EP08|Avaliação em pares|
+|EP09|Relatorio|
+|EP10|Gameficação|
 
