@@ -20,7 +20,7 @@ Com isso todas a ideias do brainstorm é votada e as que tiver a maior somatóri
 
 Vamos utilizar a estratégia para ver quais idéias são viaveis, tem ou não capacidade ou/e é desejavel utilizando :+1:, :-1: ou deixa em branco.
 
-#### 1° Brainstorm - 10/07/2017:
+## 1° Brainstorm - 10/07/2017:
 
 |Ideia|Descrição|:battery:|:moneybag:|:gem:|:bar_chart:|
 |-----|---------|---------|----------|-----|-----------|
@@ -44,7 +44,7 @@ Vamos utilizar a estratégia para ver quais idéias são viaveis, tem ou não ca
 |SASS e GULP|Utilizar um pré-processador de CSS chamado SASS para melhorar o código do _frontend_ e o _Gulp_ para automatizar algumas tarefas do javascript||||:five:|
 |SEO e Adword|Utilizar técnicas de _SEO_ e _Adword_ para melhorar a visibilidade do software no mercado||:+1:||:eight:|
 
-## 2° Brainstorm e Zen Voting
+## 2° Brainstorm
 
 A definir
 
