@@ -53,7 +53,7 @@ Trata-se de uma estratégia reconhecida para compreender as interações entre a
 |**Objetivo**|Descrever como funciona a criação das sessões do TBL.|
 |**Atores**|Professor|
 |**Recursos**|Software|
-|**Episódios**|O professor irá criar a quantidade de sessões que terá em cada TBL, o software terá no total dois TBLs, com uma quantidade n de sessões em cada um deles, uma sessão terá as 3 atividades do TBL que é Preparação, RAT e Avaliação prática, quando as sessões acabarem o professor disponibiliza a avaliação em pares e finaliza o TBL, a avaliação em pares irá valer 10% da nota do TBL e os 80% restantes vai ser calculado dependendo do número de sessões criadas para o TBL, com isso o software atualiza o rank e a planilha de notas|
+|**Episódios**|O professor irá criar a quantidade de sessões que terá em cada TBL, o software terá no total dois TBLs, com uma quantidade n de sessões em cada um deles, uma sessão terá as 3 atividades do TBL que é Preparação, RAT e Avaliação prática, quando as sessões acabarem o professor disponibiliza a avaliação em pares e finaliza o TBL, a avaliação em pares irá valer 10% da nota do TBL e os 90% restantes vai ser calculado dependendo do número de sessões criadas para o TBL, com isso o software atualiza o rank e a planilha de notas|
 
 
 ### Cenário 06
