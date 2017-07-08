@@ -10,20 +10,20 @@ Com isso todas a ideias do brainstorm é votada e as que tiver a maior somatóri
 
 ## Viabilidade, Capacidade e Desejabilidade
 
-* **Viabilidade**: O dinheiro que ganharemos para realizar nosso projeto e também o dinheiro necessário para executar um determinado projeto, a ideia é algo lucrativo?, por exemplo banners é algo lucrativo mas não é algo desejavel;
+* **:moneybag: Viabilidade**: O dinheiro que ganharemos para realizar nosso projeto e também o dinheiro necessário para executar um determinado projeto, a ideia é algo lucrativo?, por exemplo banners é algo lucrativo mas não é algo desejavel;
 
-* **Capacidade**: Se temos os recursos e pessoas para realizar a ideia, como desenvolvedor, computadores, servidores, e etc...;
+* **:battery: Capacidade**: Se temos os recursos e pessoas para realizar a ideia, como desenvolvedor, computadores, servidores, e etc...;
 
-* **Desejabilidade**: O usuário espera e deseja essa ideia no aplicativo?!
+* **:gem: Desejabilidade**: O usuário espera e deseja essa ideia no aplicativo?!
 
 ![VCD](https://user-images.githubusercontent.com/14116020/27982496-f5afcf7a-6378-11e7-8857-ddef1c8f529b.png)
 
 Vamos utilizar a estratégia para ver quais idéias são viaveis, tem ou não capacidade ou/e é desejavel utilizando :+1:, :-1: ou deixa em branco.
 
-#### Ideias para o aplicativo:
+#### 1° Brainstorm - 10/07/2017:
 
-|Ideia|Descrição|capacidade|viabilidade|desejabilidade|:bar_chart:Votos|
-|-----|---------|----------|-----------|--------------|----------------|
+|Ideia|Descrição|:battery:|:moneybag:|:gem:|:bar_chart:|
+|-----|---------|---------|----------|-----|-----------|
 |Lista de exercicios|apresentar feedbacks em tempo real para o aluno, modo aprendizado na qual o professor poderá criar uma lista de exercício com feedbacks em tempo real|:+1:||:+1:|:eight:|
 |Uso de _ontologias_ e _web semântica_|Deixar a parte de machine learning e inteligencia artificial mais eficiênte|:-1:|||:four:|
 |_Data Visualization_|Gráficos e relatórios de desempenho dos alunos|:+1:||:+1:|:nine:|
