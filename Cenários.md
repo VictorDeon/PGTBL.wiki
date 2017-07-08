@@ -60,9 +60,9 @@ Trata-se de uma estratégia reconhecida para compreender as interações entre a
  
 |||
 |-----|-----|
-|**Título**|Preparação|
+|**Título**|Preparação - material|
 |**Contexto**|Preparação dos alunos para as avaliações da sessão|
-|**Objetivo**|Descrever como funciona a etapa de preparação no software|
+|**Objetivo**|Descrever como funciona a etapa de preparação no software através dos materiais disponibilizados|
 |**Atores**|Professor e Aluno|
 |**Recursos**|Software|
 |**Episódios**|O professor irá disponibilizar o material de estudo para que os alunos passam baixar e se preparar para a avaliação iRAT e gRAT, esse material pode ser um artigo, livro, etc..|
@@ -71,10 +71,10 @@ Trata-se de uma estratégia reconhecida para compreender as interações entre a
  
 |||
 |-----|-----|
-|**Título**|Lista de exercicios|
+|**Título**|Preparação - Lista de exercicios|
 |**Contexto**|Lista de exercícios para o aluno estudar|
-|**Objetivo**|Descrever como funciona a etapa de criação e disponibilização da lista de exercícios|
-|**Atores**|Professor|
+|**Objetivo**|Descrever como funciona a etapa de criação e disponibilização da lista de exercícios na etapa de preparação|
+|**Atores**|Professor e aluno|
 |**Recursos**|Software|
 |**Episódios**|Quando o professor disponibilizar o material para os alunos estudarem ele fará uma lista com uma quantidade grande de exercicios com sua respectiva resposta, essa lista pode ser armazenada e utilizada em outros semestres, aconselhado 100 ou mais, para que o aluno possa usar para práticar o que ele estudou, as questões criadas na lista será de multipla escolha e ao ser respondida dará o feedback ao aluno da resposta correta e o porque dela, para que o aluno possa saber o porque da resposta, essa lista de questões criadas servirá de base para criar as avaliações, no caso será por sorteio das questões, ela pode ser editada quando quiser pelo professor.|
  
