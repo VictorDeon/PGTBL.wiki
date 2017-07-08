@@ -30,7 +30,6 @@
 * [[Wireframes]]
 * [[Protótipos]]
 * [[Storyboards]]
-* [[360 View]]
 
 ## [[Processo de desenvolvimento]]
 
