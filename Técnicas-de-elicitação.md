@@ -16,7 +16,7 @@ Com isso todas a ideias do brainstorm é votada e as que tiver a maior somatóri
 
 * **:gem: Desejabilidade**: O usuário espera e deseja essa ideia no aplicativo?!
 
-![VCD](https://user-images.githubusercontent.com/14116020/27982496-f5afcf7a-6378-11e7-8857-ddef1c8f529b.png)
+![CVD](https://user-images.githubusercontent.com/14116020/27988831-ddeebbdc-6402-11e7-9ece-9adbcc02cefc.png)
 
 Vamos utilizar a estratégia para ver quais idéias são viaveis, tem ou não capacidade ou/e é desejavel utilizando :+1:, :-1: ou deixa em branco.
 
