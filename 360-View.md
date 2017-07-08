@@ -6,6 +6,8 @@
 
 * **Desejabilidade**: O que o usuário espera e deseja do aplicativo!
 
+![VCD](https://user-images.githubusercontent.com/14116020/27982496-f5afcf7a-6378-11e7-8857-ddef1c8f529b.png)
+
 ## Triangulo de Ouro ou Triangulo de Keeley
 
 * A Viabilidade, Capacidade e Desejabilidade foram conceitos criados por Lary Keeley que se especializou em pensar nessa parte do Business.
