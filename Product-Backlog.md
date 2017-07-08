@@ -26,8 +26,11 @@ Essa extensão permite uma melhor organização das _issues_ em diferentes quadr
 
 * **Closed:** _Issues_ fechadas já anexadas ao _Core_.
 
+* Podemos ver a viabilidade, a capacidade e a desejabilidade de cada US através do [[360 View]]
+
 ### Histórias de Usuário
 
 | Issue | História de Usuário | Pontos | Estado |
 | ----- | ------------------- | ------ | ------ |
 | [#X](../issues/X) | Eu, como usuário, gostaria de ... | | |
+
