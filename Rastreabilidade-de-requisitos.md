@@ -44,7 +44,23 @@ Dado que um dos objetivos dos stakeholders é a implantação do TBL (Team Based
 |EP09|Relatorio|
 |EP10|Gameficação|
 
-**2.2.3 Features**:
+**[2.2.3 Enables](https://github.com/TeamBasedLearning/Backend/wiki/Framework-NFR)**
+
+* **1. Sistema**: O sistema deve seguir a arquitetura cliente servidor definida no documento de [[Arquitetura]] e as ferramentas de desenvolvimento será o Python (versão 3.5) e o framework Django Rest Framework (versão 1.11) para a criação da API do backend e Angular4 para a criação do frontend, e NativeScript para a criação mobile multiplataforma.
+
+* **2. Suportabilidade**: O sistema poderá ser acessado em computadores pessoais - notebook, desktop – utilizando-se de um serviço de internet. Sendo uma aplicação Web compatível com os principais sistemas operacionais (Linux, Mac, Windows), acessada através do navegador Google Chrome e/ou Firefox de um dispositivo móvel ou fixo.
+ 
+* **3. Qualidade**: O sistema deve seguir uma folha de estilo a ponto de o código ser legivel e de fácil manutenção, tendo como base boas práticas de programação, o sistema deve ter baixo acoplamento e alta coesão além de ser modularizado focando na flexibilidade e manutenção do mesmo.
+
+* **4. Usabilidade**: O sistema deve ser responsivo, adaptando-se à plataforma que o usuário estiver utilizando e o design deve ser fácil de usar e aprender e seguir todos as heurísticas de usabilidade e principios definidos nos documentos de [[UX]].
+
+* **5. Desempenho**:  Por ser um sistema web o software necessita de uma conexão estável com a internet para seu funcionamento. A velocidade da internet tem impacto direto no desempenho da aplicação, sendo necessário uma velocidade suficiente para processar as informações e executar as funcionalidades do sistema.
+ 
+* **6. Segurança**: O sistema deve apresentar uma boa percentagem de cobertura de testes e bastante encapsulamento de código, além de um sistema de log eficiênte e ter confiabilidade..
+
+* **7. Confiabilidade**:  O sistema deve se comprometer em apresentar informações confiáveis para o usuário do sistema, entretanto dependerá diretamente dos demais usuários, uma vez que o conteúdo apresentado será de autoria destes e deve apresentar um sistema de autenticação, autorização e recuperação seguro e eficiente.
+
+**2.2.4 Features**:
 
 |Prioridades|Descrição|
 |:---------:|:--------|
@@ -59,32 +75,16 @@ Dado que um dos objetivos dos stakeholders é a implantação do TBL (Team Based
 |EP01|FE03|O sistema deve permitir que usuário efetue logout.|Alta|
 |EP01|FE04|O sistema deve identificar se o usuário é professor ou aluno.|Alta|
 |EP01|FE05|O sistema deve dar permissões de professor para usuários professor e de aluno para usuários aluno.|Alta|
-|EP02|FE06|O sistema deve ter uma ferramenta de análise estática de código para coletar métricas.|Intermediária|
-|EP02|FE07|O sistema deve ter um ambiente de produção para deploy utilizando o docker.|Intermediária|
-|EP02|FE08|O sistema deve ter uma ferramenta de integração continua, automatizando build, e limitando pull requests invalidos.|Alta|
-|EP02|FE09|O sistema deve ter uma ferramenta de cobertura de testes para realização dos testes unitarios e de integração.|Alta|
-|EP02|FE10|O sistema deve ter uma ferramenta de automatização de testes de usabilidade no frontend.|Intermediária|
+|EN03|FE06|O sistema deve ter uma ferramenta de análise estática de código para coletar métricas.|Intermediária|
+|EN06|FE07|O sistema deve ter um ambiente de produção para deploy utilizando o docker.|Intermediária|
+|EN06|FE08|O sistema deve ter uma ferramenta de integração continua, automatizando build, e limitando pull requests invalidos.|Alta|
+|EN06|FE09|O sistema deve ter uma ferramenta de cobertura de testes para realização dos testes unitarios e de integração.|Alta|
+|EN06|FE10|O sistema deve ter uma ferramenta de automatização de testes de usabilidade no frontend.|Intermediária|
 |EP03|FE11|O professor deve conseguir realizar o CRUD de disciplinas/turmas que ele irá ministrar.|Alta|
 |EP03|FE12|O sistema deve permitir a busca por disciplinas pelos alunos.|Alta|
 |EP03|FE13|O sistema deve permitir inserir alunos nas disciplinas até o limite estipulado na turma.|Alta|
 |EP03|FE14|O professor deve conseguir inserir, visualizar ou retirar alunos de determinada disciplina/turma.|Alta|
 |EP03|FE15|O sistema deve conseguir calcular a quantidade de alunos na turma e criar grupos de alunos dessa turma de maneira randomica.|Alta|
-
-**[2.2.4 Enables](https://github.com/TeamBasedLearning/Backend/wiki/Framework-NFR)**
-
-* **Sistema**: O sistema deve seguir a arquitetura cliente servidor definida no documento de [[Arquitetura]] e as ferramentas de desenvolvimento será o Python (versão 3.5) e o framework Django Rest Framework (versão 1.11) para a criação da API do backend e Angular4 para a criação do frontend, e NativeScript para a criação mobile multiplataforma.
-
-* **Suportabilidade**: O sistema poderá ser acessado em computadores pessoais - notebook, desktop – utilizando-se de um serviço de internet. Sendo uma aplicação Web compatível com os principais sistemas operacionais (Linux, Mac, Windows), acessada através do navegador Google Chrome e/ou Firefox de um dispositivo móvel ou fixo.
- 
-* **Qualidade**: O sistema deve seguir uma folha de estilo a ponto de o código ser legivel e de fácil manutenção, tendo como base boas práticas de programação, o sistema deve ter baixo acoplamento e alta coesão além de ser modularizado focando na flexibilidade e manutenção do mesmo.
-
-* **Usabilidade**: O sistema deve ser responsivo, adaptando-se à plataforma que o usuário estiver utilizando e o design deve ser fácil de usar e aprender e seguir todos as heurísticas de usabilidade e principios definidos nos documentos de [[UX]].
-
-* **Desempenho**:  Por ser um sistema web o software necessita de uma conexão estável com a internet para seu funcionamento. A velocidade da internet tem impacto direto no desempenho da aplicação, sendo necessário uma velocidade suficiente para processar as informações e executar as funcionalidades do sistema.
- 
-* **Segurança**: O sistema deve apresentar uma boa percentagem de cobertura de testes e bastante encapsulamento de código, além de um sistema de log eficiênte e ter confiabilidade..
-
-* **Confiabilidade**:  O sistema deve se comprometer em apresentar informações confiáveis para o usuário do sistema, entretanto dependerá diretamente dos demais usuários, uma vez que o conteúdo apresentado será de autoria destes e deve apresentar um sistema de autenticação, autorização e recuperação seguro e eficiente.
 
 <a name="programa" /></a>
 ## 3. Nível de Programa
