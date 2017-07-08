@@ -1,0 +1,1 @@
+![sequencia](https://user-images.githubusercontent.com/14116020/27983626-c16d8b8e-6397-11e7-8de9-e9ba3fb0975c.png)
