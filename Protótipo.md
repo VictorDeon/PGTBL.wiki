@@ -1,5 +1,3 @@
-## Definição
-
 Protótipos, com ele podemos mostrar como será o fluxo de navegação.
      
 * Existem dois tipos de protótipos: o de baixa e o de alta qualidade.
@@ -12,4 +10,4 @@ Protótipos, com ele podemos mostrar como será o fluxo de navegação.
 
 Criação do protótipo reutilizável de alta fidelidade utilizando HTML/CSS, JAVACRIPT e o framework BOOTSTRAP.
 
-## Prototipos
+O protótipo se encontra no repositório: https://github.com/TeamBasedLearning/Prototype
