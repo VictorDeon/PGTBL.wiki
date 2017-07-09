@@ -161,4 +161,3 @@ Entretanto, eles jamais devem substituir as atividades de análise, design e ava
 * [[Wireframes]]()
 * [[Protótipos]]()
 * [[Storyboards]]()
-* [[360 View]]
