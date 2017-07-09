@@ -11,3 +11,9 @@ Protótipos, com ele podemos mostrar como será o fluxo de navegação.
 Criação do protótipo reutilizável de alta fidelidade utilizando HTML/CSS, JAVACRIPT e o framework BOOTSTRAP.
 
 O protótipo se encontra no repositório: https://github.com/TeamBasedLearning/Prototype
+
+## Como usar:
+
+* Baixe o repositório
+
+* Vai no arquivo prototype.html e abra ele com o navegador firefox ou google chrome.
