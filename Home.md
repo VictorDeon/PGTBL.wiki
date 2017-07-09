@@ -58,12 +58,17 @@ Os documentos abaixos são de leitura obrigatória para quem irá contribuir com
 
 * **Documentos importantes para leitura**:
 
+  - [[5W2H]]: Te da o direcionamento da parte mais gerêncial do projeto.
   - [[Visão do Produto]]: Uma visão global do produto.
   - [[Canvas de projeto]]: Uma visão simplificada do projeto.
   - [[Cenários]]: Mostra os principais cenários que a pessoa que irá usar o software irá passar.
-  - [[Framework i*]]: Diagrama dos cenários, exemplificando as depêndencias entre um e outro.
+  - [[Framework i*]]: Diagrama dos cenários, exemplificando as depêndencias entre um e outro através do modelo SD e o fluxo dentro do software através do modelo SR.
   - [[Diagrama de Sequência]]: Exemplifica em alto nível o fluxo de atividades no uso do software.
   - [[Framework NFR]]: Diagrama dos principais caracteristicas não funcionais do software.
+  - [[Sitemaps]]: Dará um mapeamento do site em alto nível
+  - [[Wireframes]]: Basicamente é um prototipo de baixa fidelidade, não há preocupação com o design, apenas com o formato e componentes de cada página.
+  - [[Protótipos]]: Aqui ficará o link e algumas fotos do prótotipo de alta fidelidade.
+  - [[Storyboards]]: Uma pequena historia em quadrinhos do uso do software em uma instituição de ensino
 
 * **Para quem irá contribuir**: além dos documentos acima, procure saber sobre as issues, releases e leia principalmente os arquivos abaixo.
 
