@@ -48,10 +48,13 @@ A milestone correspondente a esta sprint se encontra <a href="">aqui</a>.
 <a name="conhecimento" /></a>
 ## Quadro de conhecimento
 
-* :smiley: - Tenho conhecimento da tecnologia e estou confiante.
-* :+1: - Tenho conhecimento da tecnologia, mas ainda não estou confiante.
-* :-1: - Não conheço a tecnologia ainda.
+* :sunglasses: - Tenho dominio sobre a tecnologia.
+* :relieved: - Tenho conhecimento da tecnologia e estou confiante.
+* :neutral_face: - Tenho conhecimento da tecnologia, mas ainda não estou confiante.
+* :confused: - Tenho conhecimento, mas ainda estou tendo muita dificuldade na tecnologia.
+* :worried: - Não conheço a tecnologia ainda.
+* :trollface: - Desisti da tecnologia.
 
 |Nome/Tecnologia|Python|Django|Django Rest Framework|Pytest|Angular4|NativeScript|Jasmine|Docker|TravisCI|Heroku|AWS|Bootstrap|Gulp|SASS|
 |:--------------|-|-|-|-|-|-|-|-|-|-|-|-|-|-|
-|Victor Arnaud|||||||||||||||
+|Victor Arnaud|:relieved:|:neutral_face:|:confused:|:confused:|:confused:|:worried:|:worried:|:confused:|:neutral_face:|:neutral_face:|:confused:|:relieved:|:worried:|:worried:|
