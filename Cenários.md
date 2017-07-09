@@ -154,7 +154,7 @@ Trata-se de uma estratégia reconhecida para compreender as interações entre a
 |**Objetivo**|Descrever como o software irá disponibilizar as notas de cada aluno e o rank de grupos|
 |**Atores**|Professor e Aluno|
 |**Recursos**|Software|
-|**Episódios**|Duas vezes no semestre o software irá atualizar a planilha de notas de cada aluno com as notas de cada sessão (iRAT, gRAT, avaliação prática) e as notas do aluno avaliado pelos colegas, com isso ele irá calcular a média da turma e a nota do TBL de cada aluno pela matrícula dele, com isso o software irá disponibilizar o rank de grupos na qual o primeiro lugar ao final do semestre ficará no **hall da fama** para servir de exemplo nos próximos semestres para os próximos alunos, o rank de grupo será calculado pelas notas do gRAT e avaliação prática de cada grupo.|
+|**Episódios**|Duas vezes no semestre o software irá atualizar a planilha de notas de cada aluno com as notas de cada sessão (iRAT, gRAT, avaliação prática) e as notas do aluno avaliado pelos colegas, com isso ele irá calcular a média da turma e a nota do TBL de cada aluno pela matrícula dele, com isso o software irá disponibilizar o rank de grupos na qual o primeiro lugar ao final do semestre ficará no **hall da fama** para servir de exemplo nos próximos semestres para os próximos alunos, o rank de grupo será calculado pela média de notas do TBL de cada aluno do grupo, o grupo que tiver a maior média é o ganhador.|
  
 ### Cenário 15
  
