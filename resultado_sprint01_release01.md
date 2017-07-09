@@ -88,7 +88,16 @@ IMAGEM DO CHURN
 
 ### 6.5 Conhecimento
 
-QUADRO DE CONHECIMENTO DAS TECNOLOGIAS
+* :sunglasses: - Tenho dominio sobre a tecnologia.
+* :relieved: - Tenho conhecimento da tecnologia e estou confiante.
+* :neutral_face: - Tenho conhecimento da tecnologia, mas ainda não estou confiante.
+* :confused: - Tenho conhecimento, mas ainda estou tendo muita dificuldade na tecnologia.
+* :worried: - Não conheço a tecnologia ainda.
+* :trollface: - Desisti da tecnologia.
+
+|Nome/Tecnologia|Python|Django|Django Rest Framework|Pytest|Angular4|NativeScript|Jasmine|Docker|TravisCI|Heroku|AWS|Bootstrap|Gulp|SASS|
+|:--------------|-|-|-|-|-|-|-|-|-|-|-|-|-|-|
+|Victor Arnaud|||||||||||||||
 
 <a name="relatorios" /></a>
 ## 7. Relatórios
