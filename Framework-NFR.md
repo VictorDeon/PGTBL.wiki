@@ -4,4 +4,4 @@ O NFR Framework é uma abordagem orientada a processos, onde os requisitos não-
 
 ## Diagrama
 
-![NFR](https://user-images.githubusercontent.com/14116020/27979703-58d52724-634e-11e7-8357-ae67254bcb2a.png)
+![nfr](https://user-images.githubusercontent.com/14116020/27992014-bdc8d52e-645f-11e7-8c58-850f7a35ae87.png)
