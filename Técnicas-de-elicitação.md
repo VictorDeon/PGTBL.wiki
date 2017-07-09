@@ -44,6 +44,8 @@ Vamos utilizar a estratégia para ver quais idéias são viaveis, tem ou não ca
 |18. SASS e GULP|Utilizar um pré-processador de CSS chamado SASS para melhorar o código do _frontend_ e o _Gulp_ para automatizar algumas tarefas do javascript||:+1:||:five:|
 |19. SEO e Adword|Utilizar técnicas de _SEO_ e _Adword_ para melhorar a visibilidade do software no mercado||:+1:||:eight:|
 
+![360view](https://user-images.githubusercontent.com/14116020/27997099-6c356868-64c7-11e7-9c81-df542f267537.png)
+
 ## 2° Brainstorm
 
 A definir
