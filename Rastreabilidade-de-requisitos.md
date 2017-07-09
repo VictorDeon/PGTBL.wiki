@@ -86,6 +86,8 @@ Dado que um dos objetivos dos stakeholders é a implantação do TBL (Team Based
 |EP02|FE13|O sistema deve permitir inserir alunos nas disciplinas até o limite estipulado na turma.|Alta|
 |EP02|FE14|O professor deve conseguir inserir, visualizar ou retirar alunos de determinada disciplina/turma.|Alta|
 |EP02|FE15|O sistema deve conseguir calcular a quantidade de alunos na turma e criar grupos de alunos dessa turma de maneira randomica.|Alta|
+|EN01|FE16|A equipe deve ter em mãos um prototipo de alta fidelidade reutilizavel para o desenvolvimento do projeto.|Intermediária|
+|EP01|FE17|O sistema deve ter uma página principal para quem não está logado, com informações e noticias importantes do sofware|Alta|
 
 <a name="programa" /></a>
 ## 3. Nível de Programa
@@ -161,6 +163,8 @@ As dificuldades segue o planningpoker, cada nível equivale a dias de trabalho e
 |US31|FE15|Eu como professor, desejo editar os grupos criados aleatoriamente|Essencial|:five:|
 |US32|FE15|Eu como professor, desejo criar novos grupos de alunos|Essencial|:five:|
 |US33|FE15|Eu como professor, desejo deletar os grupos criados aleatoriamente|Essencial|:three:|
+|US34|FE16|Eu como desenvolvedor desejo ter um prótotipo de alta fidelidade reutilizavel, validado com o cliente, que sirva de base para o desenvolvimento do software.|Essencial|:three:|
+|US35|FE17|Eu como usuário, desejo visualizar uma página com as informações do software antes de eu me cadastrar|Essencial|:two::one:|
 
 <a name="time" /></a>
 ## 4. Nível de Time
