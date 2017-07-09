@@ -53,5 +53,5 @@ A milestone correspondente a esta sprint se encontra <a href="">aqui</a>.
 * :-1: - Não conheço a tecnologia ainda.
 
 |Nome/Tecnologia|Python|Django|Django Rest Framework|Pytest|Angular4|NativeScript|Jasmine|Docker|TravisCI|Heroku|AWS|Bootstrap|Gulp|SASS|
-|:--------------|||||||||||||||
+|:--------------|-|-|-|-|-|-|-|-|-|-|-|-|-|-|
 |Victor Arnaud|||||||||||||||
