@@ -104,7 +104,7 @@ Na atividade para validar as histórias levantadas, utilizamos da técnica proto
 
 **3.1.1 Prototipação**
 
-[[Protótipos]]
+[[Protótipo]]
 
 ### 3.2 Requisitos elicitados
 
@@ -163,8 +163,8 @@ As dificuldades segue o planningpoker, cada nível equivale a dias de trabalho e
 |US31|FE15|Eu como professor, desejo editar os grupos criados aleatoriamente|Essencial|:five:|
 |US32|FE15|Eu como professor, desejo criar novos grupos de alunos|Essencial|:five:|
 |US33|FE15|Eu como professor, desejo deletar os grupos criados aleatoriamente|Essencial|:three:|
-|US34|FE16|Eu como desenvolvedor desejo ter um prótotipo de alta fidelidade reutilizavel, validado com o cliente, que sirva de base para o desenvolvimento do software.|Essencial|:three:|
-|US35|FE17|Eu como usuário, desejo visualizar uma página com as informações do software antes de eu me cadastrar|Essencial|:two::one:|
+|US34|FE16|Eu como desenvolvedor desejo ter um prótotipo de alta fidelidade reutilizavel, validado com o cliente, que sirva de base para o desenvolvimento do software.|Essencial|:two::one:|
+|US35|FE17|Eu como usuário, desejo visualizar uma página com as informações do software antes de eu me cadastrar|Essencial|:eight:|
 
 <a name="time" /></a>
 ## 4. Nível de Time
