@@ -12,8 +12,12 @@ _Softgoals_ são os requisitos não funcionais definido no [[Framework NFR]]
  
 ## Modelo SD (modelo de dependências estratégicas)
  
-IMAGEM DO i*
+![i__sd](https://user-images.githubusercontent.com/14116020/27991857-7ffd4dec-645a-11e7-8798-e812e33b46b0.png)
+
+## Modelo SR (modelo de dependências estratégicas)
  
+![i__sr](https://user-images.githubusercontent.com/14116020/27991858-831f185c-645a-11e7-882b-bc43e13508b6.png)
+
 ## Referências
- 
+
 Istar Wiki. Disponível em:  <http://istar.rwth-aachen.de/tiki-view_articles.php> Acesso em 17 de abril de 2017.
