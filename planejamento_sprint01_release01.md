@@ -48,4 +48,10 @@ A milestone correspondente a esta sprint se encontra <a href="">aqui</a>.
 <a name="conhecimento" /></a>
 ## Quadro de conhecimento
 
-TABELA DO QUADRO DE CONHECIMENTO
+* :smiley: - Tenho conhecimento da tecnologia e estou confiante.
+* :+1: - Tenho conhecimento da tecnologia, mas ainda não estou confiante.
+* :-1: - Não conheço a tecnologia ainda.
+
+|Nome/Tecnologia|Python|Django|Django Rest Framework|Pytest|Angular4|NativeScript|Jasmine|Docker|TravisCI|Heroku|AWS|Bootstrap|Gulp|SASS|
+|:--------------|||||||||||||||
+|Victor Arnaud|||||||||||||||
