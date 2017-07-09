@@ -1,9 +1,7 @@
 ## Sumário
 
 * [1. Home](#home)
-* [2. Sobre](#sobre)
-* [3. Vantagens](#vantagens)
-* [3. Como usar](#comousar)
+* [2. Noticia: Leia mais](#noticia)
 
 <a name="home"></a>
 ### 1. Home
