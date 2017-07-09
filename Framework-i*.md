@@ -12,10 +12,20 @@ _Softgoals_ são os requisitos não funcionais definido no [[Framework NFR]]
  
 ## Modelo SD (modelo de dependências estratégicas)
  
+O modelo SD exibe os relacionamentos de dependência estratégica entre os atores da organização, utilizando para isso uma rede de nós, representando os atores (agentes, posições ou papéis) e arestas, representando as dependências entre os mesmos.
+
 ![i__sd](https://user-images.githubusercontent.com/14116020/27991857-7ffd4dec-645a-11e7-8798-e812e33b46b0.png)
 
 ## Modelo SR (modelo de dependências estratégicas)
  
+Enquanto o modelo SD trata apenas dos relacionamentos externos entre os atores, o modelo SR é utilizado para descrever os relacionamentos internos. Ele possibilita a avaliação das possíveis alternativas de definição do processo, investigando mais detalhadamente as razões existentes, ou intencionalidades, por trás das dependências entre os atores.
+
+Assim como o SD, o modelo SR também é composto por ligações de dependência:
+
+* **Means-ends**: As ligações de meio-fim indicam um relacionamento entre um nó fim e um meio para atingi-lo.
+
+* **Decomposition**: Já as ligações de decomposição de tarefas ligam um nó de tarefa a seus nós componentes, que segundo [Yu 1995] podem ser outras tarefas, objetivos, recursos ou objetivos-soft.
+
 ![i__sr](https://user-images.githubusercontent.com/14116020/27991858-831f185c-645a-11e7-882b-bc43e13508b6.png)
 
 ## Referências
