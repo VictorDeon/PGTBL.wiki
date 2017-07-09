@@ -570,15 +570,16 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
     <td>
         <ul>
             <li><b>Responsável</b>: Equipe de Gerência</li>
-            <li><b>Valor aceitavel</b>: Rostinho amarelo e sem expressão, Estudar a tecnologia sempre que houver tempo.</li>
-            <li><b>Valor ótimo</b>: Rostinho verde e feliz, Tem dominio sobre a tecnologia.</li>
-            <li><b>Valor preocupante</b>: Rostinho vermelho e triste, Criar dojos e estudar a tecnologia mais a fundo com a equipe.</li>
+            <li><b>Valor aceitavel</b>: :neutral_face:, Estudar a tecnologia sempre que houver tempo.</li>
+            <li><b>Valor ótimo</b>: :sunglasses: e :relieved:, Tem dominio sobre a tecnologia.</li>
+            <li><b>Valor preocupante</b>: :confused: e :worried:, Criar dojos e estudar a tecnologia mais a fundo com a equipe.</li>
+            <li><b>Desistência</b>: :trollface:, Encontrar outra tecnologia para substitui-la na função que ela ia desempenhar.</li>
         </ul>
     </td>
   </tr>
   <tr>
     <td><b>Indicadores</b></td>
-    <td>O resultado desta métrica será dado no quadro de conhecimento, na qual o eixo x será as técnologias empregadas no projeto e o eixo y será o nome dos integrantes da equipe, teŕa três rostos que dirá se o integrante tem dóminio da tecnologia (rosto verde e feliz), está aprendendo e consegue se virar sozinho (rosto amarelo e sem expressão), está tendo dificuldades na tecnologia (rosto vermelho e triste)</td>
+    <td>O resultado desta métrica será dado no quadro de conhecimento, na qual o eixo x será as técnologias empregadas no projeto e o eixo y será o nome dos integrantes da equipe, teŕa seis rostos que dirá se o integrante tem dóminio da tecnologia (:sunglasses: e :relieved:), está aprendendo e consegue se virar sozinho (:neutral_face:), está tendo dificuldades na tecnologia (:confused: e :worried:) ou se desistiu da tecnologia (:trollface:)</td>
   </tr>
 </table>
 
