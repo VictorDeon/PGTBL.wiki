@@ -55,7 +55,7 @@ Assim que cada funcionalidade for completada, será aberto um pull request (feit
 
 O servidor de integração contínua estará funcionando em cima da branch master e devel. Ao fim de cada release, será realizado um rebase da branch devel para a branch master e então será realizado o processo de integração contínua do projeto. Tanto a branch master como a devel estarão em constante atualização, para que as próximas funcionalidades a serem implementadas tenham sempre o projeto mais atualizado possível.
 
-### 4.1 Estilo
+### 4.1 Estilo das branchs
 
 As branchs deverão ser nomeadas de acordo com a issue e sua descrição, seguindo o formato: `issue_<numero-da-issue>_nome_descritivo`. Exemplo: `issue_02_notificação`.
 
