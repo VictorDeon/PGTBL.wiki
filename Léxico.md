@@ -12,4 +12,4 @@ O principal objetivo dos léxicos é a identificação de palavras ou frases pec
 |Feedback|São os feedbacks que o aluno terá tanto do software como do professor sobre os tópicos abordados no TBL|Impactam o aprendizado do aluno|
 |Apelação|Apelação são recursos que os alunos tem caso não concorde com a resposta indicada como correta no iRAT ou gRAT|Impacta na nota do aluno e na nota de grupo|
 |Aplicação de conceitos|É a etapa do TBL na qual o aluno irá aplicar todo conhecimento adquirido nas etapas anteriores em um contexto real|Impacta na nota do grupo e individual do aluno|
-|Avaliação em pares|É a ultima etapa de um TBL realizada no meio e no final do semestre para cada membro da equipe avaliar o desempenho dos outros membros|Têm um impacto muito grande na aplicação do TBL, pois impacta na nota individual dos alunos|
+|Avaliação em pares|É a última etapa de uma sessão, é opcional, cada membro da equipe deve avaliar o desempenho dos outros membros|Têm um impacto muito grande na aplicação do TBL, pois impacta na nota individual dos alunos|
