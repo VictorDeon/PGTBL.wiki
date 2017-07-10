@@ -13,20 +13,18 @@
 <a name="relato" /></a>
 ## 1. Relato da Sprint
 
-O foco principal da sprint 01 foi dar o pontapé inicial no projeto e tinha como objetivo a documentação do projeto
+O foco principal da sprint 01 foi dar o pontapé inicial no projeto e tinha como objetivo principal a documentação do projeto e o sistema de autenticação
 
 <a name="fechamento" /></a>
 ## 2. Fechamento da Sprint e Revisão
 
-### 2.1 Legenda:
+### 2.1 Histórias de usuário fechadas
 
-:white_check_mark: História concluidas.<br>
-:x: História removida do escopo.
+IMAGEM DA MILESTONES DE ISSUED FECHADAS
 
-### 2.2 Status das Histórias de usuário
+### 2.2 Dívidas técninas
 
-|Issue|Condição|
-|:---------------|:---------------|
+IMAGEM DA MILESTONES DE ISSUED ABERTAS
 
 ### 2.3 Pontuação
 
