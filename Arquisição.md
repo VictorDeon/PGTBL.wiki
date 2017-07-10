@@ -56,8 +56,8 @@ Etapa de finalização da aquisição dos recursos, garantindo que todo o proces
 
 **Observações**:
 
-* O valor do dolar no último mês (mês) de desenvolvimento foi de US$ 1,00 = R$ valor_do_dolar
-* R$ media/kWh foi uma média que tiramos dos últimos x meses da conta de energia de acordo com a CEB.
+* O valor do dólar no último mês (mês) de desenvolvimento foi de US$ 1,00 = R$ valor_do_dolar
+* R$ média/kWh foi uma média que tiramos dos últimos x meses da conta de energia de acordo com a CEB.
 
 <a name="recursos" /></a>
 ## 4. Recursos para aquisição
