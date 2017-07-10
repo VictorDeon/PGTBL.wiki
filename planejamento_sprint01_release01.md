@@ -18,6 +18,9 @@ O objetivo dessa sprint é:
 * Criar toda documentação do projeto (incluindo diagrama de classe, sequência, i* nfr e etc...)
 * Aplicar técnicas de elicitação (brainstorm)
 * Criar prototipo de baixa fidelidade
+* Criar prototipo de alta fidelidade
+* Autenticação e autorização do sistema
+* Inicio de configuração de software
 
 <a name="tamanho" /></a>
 ## Tamanho da sprint
@@ -29,21 +32,22 @@ O objetivo dessa sprint é:
 <a name="backlog" /></a>
 ## Sprint Backlog
 
-A milestone correspondente a esta sprint se encontra <a href="">aqui</a>.
+A milestone correspondente a esta sprint se encontra [aqui](../milestone/1).
 
 **Observação**: A pontuação da história se encontram na issue correspondente à mesma.
 
 * Histórias Técnicas
 
-  * [#X](../issues/X) - Nome da issue
+![sprint01](https://user-images.githubusercontent.com/14116020/28003636-6f496c72-6515-11e7-9a81-083f8b376a87.png)
+![sprint01](https://user-images.githubusercontent.com/14116020/28003641-7d25ce62-6515-11e7-9cba-4f18fe94a94a.png)
 
 <a name="pontuacao" /></a>
 ## Pontuação da sprint
 
-* **Pontos de dívida técnica**:
-* **Pontos adicionados**:
-* **Pontos planejados**:
-* **Pontuação total**:
+* **Pontos de dívida técnica**: 0 pontos
+* **Pontos adicionados**: 0 pontos
+* **Pontos planejados**: 130 pontos
+* **Pontuação total**: 130 pontos
 
 <a name="conhecimento" /></a>
 ## Quadro de conhecimento
