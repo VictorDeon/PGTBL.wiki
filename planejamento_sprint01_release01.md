@@ -34,8 +34,6 @@ O objetivo dessa sprint é:
 
 A milestone correspondente a esta sprint se encontra [aqui](../milestone/1).
 
-* Histórias Técnicas
-
 ![sprint01](https://user-images.githubusercontent.com/14116020/28003636-6f496c72-6515-11e7-9a81-083f8b376a87.png)
 ![sprint01](https://user-images.githubusercontent.com/14116020/28003641-7d25ce62-6515-11e7-9cba-4f18fe94a94a.png)
 
