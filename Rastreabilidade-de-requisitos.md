@@ -80,14 +80,13 @@ Dado que um dos objetivos dos stakeholders é a implantação do TBL (Team Based
 |EN06|FE07|O sistema deve ter um ambiente de produção para deploy utilizando o docker.|Intermediária|
 |EN06|FE08|O sistema deve ter uma ferramenta de integração continua, automatizando build, e limitando pull requests invalidos.|Alta|
 |EN06|FE09|O sistema deve ter uma ferramenta de cobertura de testes para realização dos testes unitarios e de integração.|Alta|
-|EN06|FE10|O sistema deve ter uma ferramenta de automatização de testes de usabilidade no frontend.|Intermediária|
-|EP02|FE11|O professor deve conseguir realizar o CRUD de disciplinas/turmas que ele irá ministrar.|Alta|
-|EP02|FE12|O sistema deve permitir a busca por disciplinas pelos alunos.|Alta|
-|EP02|FE13|O sistema deve permitir inserir alunos nas disciplinas até o limite estipulado na turma.|Alta|
-|EP02|FE14|O professor deve conseguir inserir, visualizar ou retirar alunos de determinada disciplina/turma.|Alta|
-|EP02|FE15|O sistema deve conseguir calcular a quantidade de alunos na turma e criar grupos de alunos dessa turma de maneira randomica.|Alta|
-|EN01|FE16|A equipe deve ter em mãos um prototipo de alta fidelidade reutilizavel para o desenvolvimento do projeto.|Intermediária|
-|EP01|FE17|O sistema deve ter uma página principal para quem não está logado, com informações e noticias importantes do sofware|Alta|
+|EP02|FE10|O professor deve conseguir realizar o CRUD de disciplinas/turmas que ele irá ministrar.|Alta|
+|EP02|FE11|O sistema deve permitir a busca por disciplinas pelos alunos.|Alta|
+|EP02|FE12|O sistema deve permitir inserir alunos nas disciplinas até o limite estipulado na turma.|Alta|
+|EP02|FE13|O professor deve conseguir inserir, visualizar ou retirar alunos de determinada disciplina/turma.|Alta|
+|EP02|FE14|O sistema deve conseguir calcular a quantidade de alunos na turma e criar grupos de alunos dessa turma de maneira randomica.|Alta|
+|EN01|FE15|A equipe deve ter em mãos um prototipo de alta fidelidade reutilizavel para o desenvolvimento do projeto.|Intermediária|
+|EP01|FE16|O sistema deve ter uma página principal para quem não está logado, com informações e noticias importantes do sofware|Alta|
 
 <a name="programa" /></a>
 ## 3. Nível de Programa
@@ -142,29 +141,27 @@ As dificuldades segue o planningpoker, cada nível equivale a dias de trabalho e
 |US11|FE08|Eu como administrador, desejo ter sistema de entrega continua que só fará a build e pull request se o código estiver de acordo com a folha de estilo e passar em todos os testes|Essencial|:two::one:|
 |US12|FE08|Eu como administrador, desejo ter sistema de entrega continua que ao passar na build insira automaticamente o pull request na dev/master e no docker de deploy|Útil|:two::one:|
 |US13|FE09|Eu como administrador, desejo ter uma ferramenta para análisar a cobertura de testes|Essencial|:eight:|
-|US14|FE09|Eu como administrador, desejo ter uma ferramenta para automatizar testes no frontend, unitario e de integração|Essencial|:eight:|
-|US15|FE10|Eu como administrador, desejo ter uma ferramenta para automatizar testes no frontend de usabilidade|Importante|:eight:|
-|US16|FE11|Eu como professor, desejo criar disciplinas que irei ministrar|Essencial|:three:|
-|US17|FE11|Eu como professor, desejo editar disciplinas que irei ministrar|Essencial|:three:|
-|US18|FE11|Eu como professor, desejo visualizar disciplinas que irei ministrar|Essencial|:five:|
-|US19|FE11|Eu como professor, desejo deletar disciplinas que irei ministrar|Essencial|:two:|
-|US20|FE11|Eu como professor, desejo criar turmas de uma determinada disciplina que irei ministrar, e estipular o limite de alunos que irá entrar na turma e a senha|Essencial|:three:|
-|US21|FE11|Eu como professor, desejo editar turmas de uma determinada disciplina que irei ministrar|Essencial|:three:|
-|US22|FE11|Eu como professor, desejo visualizar turmas de uma determinada disciplina que irei ministrar|Essencial|:five:|
-|US23|FE11|Eu como professor, desejo deletar turmas de uma determinada disciplina que irei ministrar|Essencial|:two:|
-|US24|FE12|Eu como aluno, desejo procurar disciplinas disponibilizadas pelo professor, filtrando por disciplina e turma|Essencial|:three:|
-|US25|FE13|Eu como aluno, desejo entrar em uma turma de uma disciplinas disponibilizadas pelo professor, passando a senha que o professor disponibilizar|Essencial|:five:|
-|US26|FE13|Eu como aluno, desejo visualizar turma e disciplina que entrei|Essencial|:five:|
-|US27|FE14|Eu como professor, desejo visualizar alunos de uma turma de uma disciplinas que criei|Essencial|:five:|
-|US28|FE14|Eu como professor, desejo inserir alunos de uma turma de uma disciplinas que criei|Essencial|:five:|
-|US29|FE14|Eu como professor, desejo deletar alunos de uma turma de uma disciplinas que criei|Essencial|:two:|
-|US30|FE15|Eu como professor, desejo que ao fechar a turma ou atingir o limite seja criado os grupos de alunos de maneira automatica|Essencial|:eight:|
-|US31|FE15|Eu como professor, desejo visualizar os grupos criados aleatoriamente|Essencial|:eight:|
-|US32|FE15|Eu como professor, desejo editar os grupos criados aleatoriamente|Essencial|:five:|
-|US33|FE15|Eu como professor, desejo criar novos grupos de alunos|Essencial|:five:|
-|US34|FE15|Eu como professor, desejo deletar os grupos criados aleatoriamente|Essencial|:three:|
-|US35|FE16|Eu como desenvolvedor desejo ter um prótotipo de alta fidelidade reutilizavel, validado com o cliente, que sirva de base para o desenvolvimento do software.|Essencial|:two::one:|
-|US36|FE17|Eu como usuário, desejo visualizar uma página com as informações do software antes de eu me cadastrar|Essencial|:eight:|
+|US14|FE10|Eu como professor, desejo criar disciplinas que irei ministrar|Essencial|:three:|
+|US15|FE10|Eu como professor, desejo editar disciplinas que irei ministrar|Essencial|:three:|
+|US16|FE10|Eu como professor, desejo visualizar disciplinas que irei ministrar|Essencial|:five:|
+|US17|FE10|Eu como professor, desejo deletar disciplinas que irei ministrar|Essencial|:two:|
+|US18|FE10|Eu como professor, desejo criar turmas de uma determinada disciplina que irei ministrar, e estipular o limite de alunos que irá entrar na turma e a senha|Essencial|:three:|
+|US19|FE10|Eu como professor, desejo editar turmas de uma determinada disciplina que irei ministrar|Essencial|:three:|
+|US20|FE10|Eu como professor, desejo visualizar turmas de uma determinada disciplina que irei ministrar|Essencial|:five:|
+|US21|FE10|Eu como professor, desejo deletar turmas de uma determinada disciplina que irei ministrar|Essencial|:two:|
+|US22|FE11|Eu como aluno, desejo procurar disciplinas disponibilizadas pelo professor, filtrando por disciplina e turma|Essencial|:three:|
+|US23|FE12|Eu como aluno, desejo entrar em uma turma de uma disciplinas disponibilizadas pelo professor, passando a senha que o professor disponibilizar|Essencial|:five:|
+|US24|FE12|Eu como aluno, desejo visualizar turma e disciplina que entrei|Essencial|:five:|
+|US25|FE13|Eu como professor, desejo visualizar alunos de uma turma de uma disciplinas que criei|Essencial|:five:|
+|US26|FE13|Eu como professor, desejo inserir alunos de uma turma de uma disciplinas que criei|Essencial|:five:|
+|US27|FE13|Eu como professor, desejo deletar alunos de uma turma de uma disciplinas que criei|Essencial|:two:|
+|US28|FE14|Eu como professor, desejo que ao fechar a turma ou atingir o limite seja criado os grupos de alunos de maneira automatica|Essencial|:eight:|
+|US29|FE14|Eu como professor, desejo visualizar os grupos criados aleatoriamente|Essencial|:eight:|
+|US30|FE14|Eu como professor, desejo editar os grupos criados aleatoriamente|Essencial|:five:|
+|US31|FE14|Eu como professor, desejo criar novos grupos de alunos|Essencial|:five:|
+|US32|FE14|Eu como professor, desejo deletar os grupos criados aleatoriamente|Essencial|:three:|
+|US33|FE15|Eu como desenvolvedor desejo ter um prótotipo de alta fidelidade reutilizavel, validado com o cliente, que sirva de base para o desenvolvimento do software.|Essencial|:two::one:|
+|US34|FE16|Eu como usuário, desejo visualizar uma página com as informações do software antes de eu me cadastrar|Essencial|:eight:|
 
 <a name="time" /></a>
 ## 4. Nível de Time
