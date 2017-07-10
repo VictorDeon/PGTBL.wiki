@@ -30,7 +30,7 @@ Essa extensão permite uma melhor organização das _issues_ em diferentes quadr
 
 * **Closed:** _Issues_ fechadas já anexadas ao _Core_.
 
-
+![kanban](https://user-images.githubusercontent.com/14116020/28004729-f37fb54e-651c-11e7-8598-5d773aae7973.png)
 
 ## 4. Histórias de Usuário
 
