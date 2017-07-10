@@ -58,28 +58,28 @@ Os documentos abaixos são de leitura obrigatória para quem irá contribuir com
 
 * **Documentos importantes para leitura**:
 
-  - [[5W2H]]: Te da o direcionamento da parte mais gerêncial do projeto.
+  - [[5W2H]]: Te da o direcionamento da parte mais gerencial do projeto.
   - [[Visão do Produto]]: Uma visão global do produto.
   - [[Canvas de projeto]]: Uma visão simplificada do projeto.
   - [[Cenários]]: Mostra os principais cenários que a pessoa que irá usar o software irá passar.
-  - [[Framework i*]]: Diagrama dos cenários, exemplificando as depêndencias entre um e outro através do modelo SD e o fluxo dentro do software através do modelo SR.
+  - [[Framework i*]]: Diagrama dos cenários, exemplificando as dependências entre um e outro através do modelo SD e o fluxo dentro do software através do modelo SR.
   - [[Diagrama de Sequência]]: Exemplifica em alto nível o fluxo de atividades no uso do software.
-  - [[Framework NFR]]: Diagrama dos principais caracteristicas não funcionais do software.
+  - [[Framework NFR]]: Diagrama dos principais características não funcionais do software.
   - [[Sitemap]]: Dará um mapeamento do site em alto nível
-  - [[Wireframe]]: Basicamente é um prototipo de baixa fidelidade, não há preocupação com o design, apenas com o formato e componentes de cada página.
-  - [[Protótipo]]: Aqui ficará o link e algumas fotos do prótotipo de alta fidelidade.
-  - [[Storyboards]]: Uma pequena historia em quadrinhos do uso do software em uma instituição de ensino
+  - [[Wireframe]]: Basicamente é um protótipo de baixa fidelidade, não há preocupação com o design, apenas com o formato e componentes de cada página.
+  - [[Protótipo]]: Aqui ficará o link e algumas fotos do protótipo de alta fidelidade.
+  - [[Storyboards]]: Uma pequena história em quadrinhos do uso do software em uma instituição de ensino
 
 * **Para quem irá contribuir**: além dos documentos acima, procure saber sobre as issues, releases e leia principalmente os arquivos abaixo.
 
   - [[Arquitetura]]: Como funciona a arquitetura do software
   - [[Diagrama de classe]]: Tem toda estrutura de classes do projeto em forma de diagrama.
-  - [[Configuração de software]]: Verificar como funciona a politica de branchs e issues.
+  - [[Configuração de software]]: Verificar como funciona a politica de _branchs_ e _issues_.
   - [Folha de estilo - PEP8](https://www.python.org/dev/peps/pep-0008/): Folha de estilo do python (Backend).
   - [Folha de estilo - Angular2](https://angular.io/guide/styleguide): Folha de estilo do Angular2 (Frontend).
   - [Folha de estilo - Javascript](https://github.com/airbnb/javascript): Folha de estilo do javascript (Frontend).
   - [Boas práticas de programação](tecprog): Algumas técnicas de programação importantes para deixar o código limpo.
   - [[SOLID]]: Boas práticas dentro da orientação a objeto
   - [Testes](testes): Como funciona e roda o pytest e como realizar o TDD.
-  - [Debbuging](debbuging): Como debugar código python
-  - [Exemplo](cleancode_example): Exemplo aplicando práticamente todas as técnicas especificadas.
+  - [Debbuging](debbuging): Como arrumar código python
+  - [Exemplo](cleancode_example): Exemplo aplicando praticamente todas as técnicas especificadas.
