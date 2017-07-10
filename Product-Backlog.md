@@ -12,7 +12,9 @@ Link: https://www.zenhub.com/
   
 Essa extensão permite uma melhor organização das _issues_ em diferentes quadros, dependendo de sua relevância e do estado corrente do projeto. Os seguintes quadros estão disponíveis na ferramenta ([Clique aqui para visualizar o quadro](https://github.com/TeamBasedLearning/Service/wiki/Product-Backlog/_edit#boards?repos=95727668)):
 
-* **Epic**: Épicos criados para ter uma noção da rastreabilidade do software.
+* **Epic**: Épicos do software.
+
+* **Features**: Features do software.
 
 * **New issues:** Novas histórias de usuário, _bug reports_ ou qualquer tipo de situações de trabalho relacionadas ao desenvolvimento da aplicação que ainda não foram mapeadas, pontuadas ou priorizadas e consequentemente alocadas nos demais quadros.
 
@@ -27,6 +29,8 @@ Essa extensão permite uma melhor organização das _issues_ em diferentes quadr
 * **Done:** Código já revisado que pode ser anexado ao _Core_ na próxima release.
 
 * **Closed:** _Issues_ fechadas já anexadas ao _Core_.
+
+
 
 ## 4. Histórias de Usuário
 
@@ -59,3 +63,5 @@ As histórias de usuários se encontram na [release do produto](https://github.c
 ### 4.1.6 Sprint06
 
 A sprint 06 é destinado a dividas técnicas das sprints anteriores e a finalização do projeto para a release
+
+## 4.2 Release 02
