@@ -22,7 +22,7 @@ O foco principal da sprint 01 foi dar o pontapé inicial no projeto e tinha como
 
 IMAGEM DA MILESTONES DE ISSUED FECHADAS
 
-### 2.2 Dívidas técninas
+### 2.2 Dívidas técnicas
 
 IMAGEM DA MILESTONES DE ISSUED ABERTAS
 
@@ -86,7 +86,7 @@ IMAGEM DO CHURN
 
 ### 6.5 Conhecimento
 
-* :sunglasses: - Tenho dominio sobre a tecnologia.
+* :sunglasses: - Tenho domínio sobre a tecnologia.
 * :relieved: - Tenho conhecimento da tecnologia e estou confiante.
 * :neutral_face: - Tenho conhecimento da tecnologia, mas ainda não estou confiante.
 * :confused: - Tenho conhecimento, mas ainda estou tendo muita dificuldade na tecnologia.
