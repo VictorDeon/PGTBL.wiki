@@ -43,7 +43,7 @@ Essa extensão permite uma melhor organização das _issues_ em diferentes quadr
 |[US06](../issues/8)|Eu como usuário, desejo me deslogar do sistema TBL|:two:|:white_medium_square:|
 |[US07](../issues/15)|Eu como administrador, desejo saber se o usuário é professor ou aluno|:one:|:white_medium_square:|
 |[US08](../issues/16)|Eu como professor, desejo ter permissões de professor|:one::three:|:white_medium_square:|
-|[US09|(../issues/17)|Eu como aluno, desejo ter permissões de aluno|:one::three:|:white_medium_square:|
+|[US09](../issues/17)|Eu como aluno, desejo ter permissões de aluno|:one::three:|:white_medium_square:|
 |[US10](../issues/18)|Eu como administrador, desejo coletar métricas do meus software através de uma ferramenta de análise estática|:one:|:white_medium_square:|
 |[US11](../issues/19)|Eu como administrador, desejo ter um ambiente de deploy para inserção inicial no heroku|:two::one:|:white_medium_square:|
 |[US12](../issues/21)|Eu como administrador, desejo utilizar o banco de dados postgree como banco de dados de deploy|:eight:|:white_medium_square:|
