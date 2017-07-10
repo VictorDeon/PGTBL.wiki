@@ -1,10 +1,3 @@
-## Histórico de versões
- 
-|Data|Versão|Descrição|Autor|
-|:----------:|:---:|:------------------------|:------------------------------------------------:|
-|04/07/2017|0.1.0|Gerando o processo de desenvolvimento|[Victor Arnaud](https://github.com/VictorArnaud)|
-|05/07/2017|1.0.0|Processo pronto|[Victor Arnaud](https://github.com/VictorArnaud)|
- 
 ## Definição
  
 Nesse documento está todo o planejamento, que envolve o processo de desenvolvimento de um produto de software.
