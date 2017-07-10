@@ -150,7 +150,7 @@ As dificuldades segue o planningpoker, cada nível equivale a dias de trabalho e
 |US18|FE13|Eu como professor, desejo editar disciplinas que irei ministrar|Essencial|:three:|
 |US19|FE13|Eu como professor, desejo visualizar disciplinas que irei ministrar|Essencial|:five:|
 |US20|FE13|Eu como professor, desejo deletar disciplinas que irei ministrar|Essencial|:two:|
-|US21|FE13|Eu como professor, desejo criar turmas de uma determinada disciplina que irei ministrar, e estipular o limite de alunos que irá entrar na turma e a senha|Essencial|:three:|
+|US21|FE13|Eu como professor, desejo criar turmas de uma determinada disciplina que irei ministrar|Essencial|:three:|
 |US22|FE13|Eu como professor, desejo editar turmas de uma determinada disciplina que irei ministrar|Essencial|:three:|
 |US23|FE13|Eu como professor, desejo visualizar turmas de uma determinada disciplina que irei ministrar|Essencial|:five:|
 |US24|FE13|Eu como professor, desejo deletar turmas de uma determinada disciplina que irei ministrar|Essencial|:two:|
