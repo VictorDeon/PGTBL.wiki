@@ -37,7 +37,7 @@ O escopo do projeto será identificado e documentado seguindo o processo atravé
 Uma vez consolidado o entendimento do escopo do projeto, seguindo o processo apresentado atrás, uma EAP deve ser criada para auxiliar no entendimento comum do projeto entre a equipe desenvolvedora e o cliente. A EAP deve ser definida a partir do processo abaixo descrito.
 
 1. Especificação do escopo
-1. Identificar entregaveis e estabelecer fases e marcos
+1. Identificar entregáveis e estabelecer fases e marcos
 1. Construir a EAP
 1. Validar a EAP com o cliente
 
