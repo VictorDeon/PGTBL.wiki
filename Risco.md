@@ -115,6 +115,6 @@ Com o resultado da matriz de probabilidade, temos a seguinte estratégia de gere
 |Baixo domínio sobre a tecnologia|3 - Moderada|5 - Muito alta|15 - Alto: Prevenção do risco|Treinamentos constantes sobre os diversos aspectos da tecnologia empregada|Victor Arnaud|
 |Funcionalidades com maior dificuldade que o esperado|3 - Alta|4 - Alto|12 - Médio: Mitigação do risco|Estudo prévio sobre as tecnologias mais desafiadoras relativas ao projeto|Victor Arnaud|
 |Não respeito aos prazos e cronogramas|3 - Moderada|4 - Alto|12 - Médio: Mitigação do risco|Comprometimento constante para manter o alinhamento as atividades e datas de entrega|Victor Arnaud|
-|Baixa utilização do sistema|2 - Alta|5 - Muito alta|10 - Media: Mitigação do risco|Maior investimento na divulgação da aplicação e na UX dela|Victor Arnaud|
-|Alta utilização do sistema|3 - Moderado|5 - Muito alta|15 - Alto: Prevenção do risco|Aumentar a capacidade de armazenamento e processamento dos servidores a media que aumenta a utilização do sistema|Victor Arnaud|
+|Baixa utilização do sistema|2 - Alta|5 - Muito alta|10 - Média: Mitigação do risco|Maior investimento na divulgação da aplicação e na UX dela|Victor Arnaud|
+|Alta utilização do sistema|3 - Moderado|5 - Muito alta|15 - Alto: Prevenção do risco|Aumentar a capacidade de armazenamento e processamento dos servidores a medida que aumenta a utilização do sistema|Victor Arnaud|
 |Arquitetura não estar sólida para a construção do sistema|3 - Moderado|5 - Muito alta|15 - Alto: Prevenção do risco|Implementar as funcionalidades críticas primeiro para validar a arquitetura utilizada|Victor Arnaud|
