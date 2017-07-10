@@ -6,7 +6,7 @@
 |:----------:|:---:|:------------------------|:------------------------------------------------:|
 |04/07/2017|0.1.0|Começando plano de recursos humano|[Victor Arnaud](https://github.com/VictorArnaud)|
 |04/07/2017|1.0.0|Finalizando a primeira versão do documento|[Victor Arnaud](https://github.com/VictorArnaud)|
-|04/07/2017|1.1.0|Sumario, Melhorando algumas partes|[Victor Arnaud](https://github.com/VictorArnaud)|
+|04/07/2017|1.1.0|Sumário, Melhorando algumas partes|[Victor Arnaud](https://github.com/VictorArnaud)|
 
 ## Sumário
 
@@ -23,14 +23,14 @@ O plano de gerenciamento de recursos humanos visa estabelecer quais os recursos 
 <a name="recursos" /></a>
 ## 2. Origem dos recursos
 
-O projeto é formado por um três integrantes, na qual um é responsavel por duas grandes tarefas: gerência de projeto e desenvolvimento e os outros são stakeholders. O membro de gerência e desenvolvimento do projeto é um graduando do curso de Engenharia de Software da Faculdade do Gama, na Universidade de Brasília.
+O projeto é formado por um três integrantes, na qual um é responsável por duas grandes tarefas: gerência de projeto e desenvolvimento e os outros são stakeholders. O membro de gerência e desenvolvimento do projeto é um graduando do curso de Engenharia de Software da Faculdade do Gama, na Universidade de Brasília.
 
 <a name="equipe" /></a>
 ## 3. Equipe e Responsabilidades
 
 |Nome|Papel|Responsabilidade|
 |:----------:|:---:|:------------------------|
-|Victor Hugo Arnaud Deon|Gerênte de projeto|Planejamento e gerenciamento dos recursos do projeto e controle de qualidade, custo, tempo e escopo do produto.|
+|Victor Hugo Arnaud Deon|Gerente de projeto|Planejamento e gerenciamento dos recursos do projeto e controle de qualidade, custo, tempo e escopo do produto.|
 |Victor Hugo Arnaud Deon|Desenvolvedor|Planejar, documentar, desenhar, desenvolver e testar o produto de software do projeto.|
 |Elaine Venson|Stakeholder|Pessoa responsável pelo gerenciamento dos requisitos e por garantir o valor do trabalho realizado através de validações e acompanhamento do trabalho.|
 |Cristiane Soares Ramos|Stakeholder|Pessoa responsável pelo gerenciamento dos requisitos e por garantir o valor do trabalho realizado através de validações e acompanhamento do trabalho.|
@@ -44,6 +44,9 @@ A capacitação da equipe de desenvolvimento nas tecnologias utilizadas no proje
 |:---------:|:---------|:-------------|
 |Python|[Victor Arnaud](https://github.com/VictorArnaud)|Youtube|
 |Django|[Victor Arnaud](https://github.com/VictorArnaud)|Documentação oficial e video aulas|
-|Angular2|[Victor Arnaud](https://github.com/VictorArnaud)|Documentação oficial e video aulas|
+|Angular4|[Victor Arnaud](https://github.com/VictorArnaud)|Documentação oficial e video aulas|
+|NativeScript|[Victor Arnaud](https://github.com/VictorArnaud)|Documentação oficial e video aulas|
+|Docker|[Victor Arnaud](https://github.com/VictorArnaud)|Documentação oficial e video aulas|
+|Heroku e AWS|[Victor Arnaud](https://github.com/VictorArnaud)|Documentação oficial e video aulas|
 |PMBok|[Victor Arnaud](https://github.com/VictorArnaud)|Livros|
-|Testes|[Victor Arnaud](https://github.com/VictorArnaud)|Documentação oficial do django e angular2|
+|Testes automatizados|[Victor Arnaud](https://github.com/VictorArnaud)|Documentação oficial do django e angular2|
