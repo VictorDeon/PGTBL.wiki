@@ -29,7 +29,7 @@ O custo total do aplicativo encontra-se na tabela abaixo:
 |Tipo de recurso|Custo|
 |:-------------:|:----|
 |Recursos humanos|R$ custo_total_de_recursos_humanos|
-|Equipamentos e serviços|R$ custo_total_de_servicos_e_equipamentos|
+|Equipamentos e serviços|R$ custo_total_de_serviços_e_equipamentos|
 |Ferramentas|R$ 0,00|
 |Total|R$ custo_total|
 
@@ -45,7 +45,7 @@ CALCULO DO CUSTO DE RECURSOS HUMANOS
 |:-:|:-:|
 |Equipamentos|R$ 2.199,00|
 |Serviço|R$ valor_de_servicos|
-|Total|R$ total_de_equipamentos_e_servicos|
+|Total|R$ total_de_equipamentos_e_serviços|
 
 ### 2.3 Ferramentas
 
@@ -56,7 +56,8 @@ Todas as ferramentas utilizadas no projeto são gratuitas. Abaixo consta a lista
 |Gantter|Gerenciamento do cronograma utilizado no projeto|R$ 0,00|
 |RealtimeBoard|Criação de diagramas com o uso de boards|R$ 0,00|
 |draw.io|Criação de diagramas|R$ 0,00|
-|Google Driver|Armazenamento e edição colaborativa dos artefatos e documentos do projeto|R$ 0,00|
+|Google Drive|Armazenamento e edição colaborativa dos artefatos e documentos do projeto|R$ 0,00|
 |Git e GitHub|Controle de versão do código para um bom gerenciamento do mesmo|R$ 0,00|
 |Linux|Ambiente de desenvolvimento|R$ 0,00|
 |Trello|Gestão de tarefas|R$ 0,00|
+
