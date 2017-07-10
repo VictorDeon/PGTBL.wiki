@@ -44,7 +44,7 @@ Vamos utilizar a estratégia para ver quais idéias são viaveis, tem ou não ca
 |18. SASS e GULP|Utilizar um pré-processador de CSS chamado SASS para melhorar o código do _frontend_ e o _Gulp_ para automatizar algumas tarefas do javascript||:+1:||:five:|
 |19. SEO e Adword|Utilizar técnicas de _SEO_ e _Adword_ para melhorar a visibilidade do software no mercado||:+1:||:eight:|
 |20. Dificuldade das questões|Na lista de exercicio categorizar a dificuldade do exercício para inserir no iRAT, por exemplo, a professora seleciona que quer 5 questões fáceis, 3 médias e 2 difíceis e o software sorteia de acordo com as categorias|:+1:||:+1:|:one::three:|
-|21. Exportação de dados|Respostas dos alunos nas avaliações e o banco de questões.||:+1:|:+1|:one::three:|
+|21. Exportação de dados|Respostas dos alunos nas avaliações e o banco de questões.||:+1:|:+1:|:one::three:|
 |22. Criação de enquetes para montar os grupos|Desenvolver uma enquente em que os alunos irão responder e através das respostas o software irá montar os grupos, por exemplo, colocar um aluno que saiba inglês bem em cada grupo, e etc...|||:+1:|:one::three:|
 |23. Validação dos grupos|Assim que os grupos é criado a professora precisa validar os grupos, podendo editar antes deles serem mostrados aos alunos.|:+1:||:+1:|:eight:|
 
