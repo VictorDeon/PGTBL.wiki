@@ -18,8 +18,6 @@ Aprendizagem baseada em equipe ou TBL é uma estratégia de ensino aprendizagem 
 <a name="funcionamento"></a>
 ## Como funciona?
 
-Em relação aos grupo tem que ser de 5 a 7 pessoas e o professor forma os grupos e não os alunos
- 
 ### 3.1 Atividades:
  
 ![TBL](https://user-images.githubusercontent.com/14116020/27944196-a384ea22-62bb-11e7-8a7e-0d880bf700c2.png)
