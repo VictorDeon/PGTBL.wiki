@@ -48,7 +48,7 @@ A milestone correspondente a esta sprint se encontra [aqui](../milestone/1).
 <a name="conhecimento" /></a>
 ## Quadro de conhecimento
 
-* :sunglasses: - Tenho dominio sobre a tecnologia.
+* :sunglasses: - Tenho domínio sobre a tecnologia.
 * :relieved: - Tenho conhecimento da tecnologia e estou confiante.
 * :neutral_face: - Tenho conhecimento da tecnologia, mas ainda não estou confiante.
 * :confused: - Tenho conhecimento, mas ainda estou tendo muita dificuldade na tecnologia.
