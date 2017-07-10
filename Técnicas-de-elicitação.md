@@ -43,7 +43,12 @@ Vamos utilizar a estratégia para ver quais idéias são viaveis, tem ou não ca
 |17. UX|Utilização e documentação de técnicas de _UX - User Experience_|:+1:|:+1:|:+1:|:keycap_ten:|
 |18. SASS e GULP|Utilizar um pré-processador de CSS chamado SASS para melhorar o código do _frontend_ e o _Gulp_ para automatizar algumas tarefas do javascript||:+1:||:five:|
 |19. SEO e Adword|Utilizar técnicas de _SEO_ e _Adword_ para melhorar a visibilidade do software no mercado||:+1:||:eight:|
-|19. Dificuldade das questões|Na lista de exercicio categorizar a dificuldade do exercício para inserir no iRAT||:+1:|:+1:|:one::three:|
+|20. Dificuldade das questões|Na lista de exercicio categorizar a dificuldade do exercício para inserir no iRAT||:+1:|:+1:|:one::three:|
+|21. Exportação de dados|Respostas dos alunos nas avaliações e o banco de questões.|||
+
+* Novas ideias:
+Exportação de dados.
+Dificuldade das questões
 
 ### 360 View
 
