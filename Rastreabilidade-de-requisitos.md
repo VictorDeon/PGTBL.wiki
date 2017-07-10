@@ -8,7 +8,7 @@
 <a name="introducao" /></a>
 ## 1. Introdução
 
-O processo utilizado foi baseado no SAFe com várias adaptações pessoais.
+O processo utilizado foi baseado no SAFe com várias adaptações pessoais, o SAFe é separado em 3 níveis: Portifolio, Programa e Time.
 
 <a name="portifolio" /></a>
 ## 2. Nível de Portifolio
@@ -18,6 +18,8 @@ O Portfolio é o mais alto nível nível no SAFe, nesta etapa do trabalho o nív
 * Elicitação
 * Modelagem
 * Análise
+
+Nessa etapa é coletado o **tema de investimento** e os **épicos**
 
 ### 2.1 Técnicas de elicitação
 
