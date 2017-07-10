@@ -14,7 +14,6 @@
 
 * [[Framework i*]]
 * [[Diagrama de classe]]
-* [[Diagrama de sequência]]
 * [[Framework NFR]]
 * [[MER]]
 
