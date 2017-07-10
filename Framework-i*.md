@@ -1,3 +1,4 @@
+
 ## Definição
 
 O framework de modelagem i* (i-estrela), originalmente proposto por Yu, trata da modelagem de contextos organizacionais tomando como base os relacionamentos de dependência entre os atores participantes.
@@ -6,7 +7,7 @@ O principal objetivo no i* é representar, através de modelos, os atores partic
  
 Podemos ler suas dependências da seguinte forma: Ator1 depende do ator2 para atingir uma meta, ou fornecer um recurso ou realizar uma tarefa, e etc...
  
-De acordo com a legenda os atores são divididos em 3 que são os agentes, posições e papeis, no caso um agente ocupa uma posição e realiza um papel, tendo como relação de dependência as metas, tarefas, recursos e _softgoals_
+De acordo com a legenda os atores são divididos em 3 que são os agentes, posições e papéis, no caso um agente ocupa uma posição e realiza um papel, tendo como relação de dependência as metas, tarefas, recursos e _softgoals_
 
 _Softgoals_ são os requisitos não funcionais definido no [[Framework NFR]]
  
@@ -18,7 +19,7 @@ O modelo SD exibe os relacionamentos de dependência estratégica entre os atore
 
 ## Modelo SR (modelo de dependências estratégicas)
  
-Enquanto o modelo SD trata apenas dos relacionamentos externos entre os atores, o modelo SR é utilizado para descrever os relacionamentos internos. Ele possibilita a avaliação das possíveis alternativas de definição do processo, investigando mais detalhadamente as razões existentes, ou intencionalidades, por trás das dependências entre os atores.
+Enquanto o modelo SD trata apenas dos relacionamentos externos entre os atores, o modelo SR é utilizado para descrever os relacionamentos internos. Ele possibilita a avaliação das possíveis alternativas de definição do processo, investigado mais detalhadamente as razões existentes, ou intencionalidades, por trás das dependências entre os atores.
 
 Assim como o SD, o modelo SR também é composto por ligações de dependência:
 
@@ -31,3 +32,4 @@ Assim como o SD, o modelo SR também é composto por ligações de dependência:
 ## Referências
 
 Istar Wiki. Disponível em:  <http://istar.rwth-aachen.de/tiki-view_articles.php> Acesso em 17 de abril de 2017.
+
