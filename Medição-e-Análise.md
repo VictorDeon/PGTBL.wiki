@@ -95,7 +95,7 @@ Foi definido dois objetivos estratégicos para a coleta de métricas:
   </tr>
   <tr>
     <td>Foco de qualidade</td>
-    <td>Conhecimento da equipe em relação as tecnologias</td>
+    <td>Conhecimento da equipe em relação às tecnologias</td>
   </tr>
   <tr>
     <td>Ponto de vista</td>
@@ -115,7 +115,7 @@ As questões são o foco de qualidade que deve ser respondido através das métr
 |Tópico|Descrição|
 |------|---------|
 |**Foco na qualidade**|São as questões focadas na qualidade|
-|**Fontes de variáção**|É o que pode variar no decorrer da coleta das métricas para responder as questões|
+|**Fontes de variáção**|É o que pode variar no decorrer da coleta das métricas para responder às questões|
 |**Hipótese de Baseline**|Como a equipe no momento responderia essas questões|
 |**Impactos nas hipóteses de Baseline**|São os impactos que as fontes de variação causam nas hipóteses de baseline.|
 
@@ -125,7 +125,7 @@ As questões são o foco de qualidade que deve ser respondido através das métr
 
 * Q1.1 O software está com uma cobertura de código aceitável?
 
-* Q1.2 A qualidade do codigo está aceitavel?
+* Q1.2 A qualidade do codigo está aceitável?
 
 #### 3.1.2 Fontes de variáção
 
@@ -137,7 +137,7 @@ As questões são o foco de qualidade que deve ser respondido através das métr
 
 * No momento não há cobertura de código
 
-* O código está com uma qualidade aceitavel
+* O código está com uma qualidade aceitável
 
 #### 3.1.4 Impactos nas hipóteses de Baseline
 
@@ -159,7 +159,7 @@ As questões são o foco de qualidade que deve ser respondido através das métr
 
 * No momento a equipe tem um conhecimento prévio da tecnologia.
 
-* A técnologia que causa mais dificuldade no momento são os testes em javascript, e o deploy continuo.
+* A tecnologia que causa mais dificuldade no momento são os testes em javascript, e o deploy contínuo.
 
 #### 3.2.4 Impactos nas hipóteses de Baseline
 
@@ -260,7 +260,7 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
     <td>
         <ul>
             <li><b>Responsável</b>: Equipe de Gerência</li>
-            <li><b>Valor aceitavel</b>: Maior que 50% de cobertura de código, a medida a ser tomada caso não alcance é manter o nível de cobertura de código, e se possível aumentar o nível para que este alcance o nível ótimo.</li>
+            <li><b>Valor aceitável</b>: Maior que 50% de cobertura de código, a medida a ser tomada caso não alcance é manter o nível de cobertura de código, e se possível aumentar o nível para que este alcance o nível ótimo.</li>
             <li><b>Valor ótimo</b>: Maior que 90% de cobertura de código, a medida a ser tomada caso não alcance é manter o nível de cobertura de código e tentar alcançar o 100%.</li>
             <li><b>Valor preocupante</b>: Menor que 50% de cobertura de código, a medida a ser tomada caso não alcance é priorizar cobertura de testes como um fator crítico na equipe, e focar todos os esforços possíveis a fim de aumentar o nível de cobertura</li>
         </ul>
@@ -276,7 +276,7 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
         <ul>
             <li><b>Dimensão</b>: Segurança e Manutenibilidade na produção e evolução de software</li>
             <li><b>Característica</b>: Segurança</li>
-            <li><b>Subcaracterística</b>: Integridade - Verifica a integridade do sistema em relação ao código construído.</li>
+            <li><b>Subcaracterística</b>: Integridade - Verifique a integridade do sistema em relação ao código construído.</li>
             <li><b>Característica</b>​: Manutenibilidade</li>
             <li><b>Subcaracterística</b>: Testabilidade - Verifica se os testes do código construído estão cobrindo as linhas de código necessárias.</li>
         </ul>
@@ -288,11 +288,11 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
 
 <table>
   <tr>
-    <td colspan="2"><b>Questão 1.2 A qualidade do codigo está aceitavel?</b></td>
+    <td colspan="2"><b>Questão 1.2 A qualidade do código está aceitavel?</b></td>
   </tr>
   <tr>
     <td><b>Objetivo da medição</b></td>
-    <td>Verificar o índice de qualidade GPA (Grade Point Avarage) do codeclimate</td>
+    <td>Verificar o índice de qualidade GPA (Grade Point Average) do codeclimate</td>
   </tr>
   <tr>
     <td><b>Entidade</b></td>
@@ -322,7 +322,7 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
     <td>
         <ul>
             <li><b>Responsável</b>: Equipe de Gerência</li>
-            <li><b>Valor aceitavel</b>: Acima de 3.0, refatorar sempre que possível o código até atingir o valor ótimo.</li>
+            <li><b>Valor aceitável</b>: Acima de 3.0, refatorar sempre que possível o código até atingir o valor ótimo.</li>
             <li><b>Valor ótimo</b>: 4.0, manter a qualidade do código estável..</li>
             <li><b>Valor preocupante</b>: Abaixo de 3.0, priorizar a refatoração do código com urgência, e focar todos os esforços possíveis a fim de aumentar o GPA.</li>
         </ul>
@@ -340,7 +340,7 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
             <li><b>Característica</b>​: Manutenibilidade</li>
             <li><b>Subcaracterística</b>: Modificabilidade - Verificar a modificabilidade medindo a qualidade interna de código.</li>
             <li><b>Característica</b>: Segurança</li>
-            <li><b>Subcaracterística</b>: Integridade - Verifica a integridade do sistema em relação a produção do software</li>
+            <li><b>Subcaracterística</b>: Integridade - Verifique a integridade do sistema em relação a produção do software</li>
         </ul>
     </td>
   </tr>
@@ -350,7 +350,7 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
 
 <table>
   <tr>
-    <td colspan="2"><b>Questão 1.2 A qualidade do codigo está aceitavel?</b></td>
+    <td colspan="2"><b>Questão 1.2 A qualidade do código está aceitavel?</b></td>
   </tr>
   <tr>
     <td><b>Objetivo da medição</b></td>
@@ -374,7 +374,7 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
         <ul>
             <li><b>Responsável</b>: Equipe de Gerência</li>
             <li><b>Periodicidade ou Evento</b>​: por sprint</li>
-            <li><b>Procedimentos​</b>: A complexidade ciclomática será avaliada como métrica através da engine Rudon do Code Climate, ela é análisada por arquivo. O Flake8 fornece uma visualização prévia em tempo de desenvolvimento sobre vícios anti-patterns que possam impactar nesta métrica de forma que será necessário utilizar o Flake8 ao final de cada caso de uso, antes de fazer o merge. O Code Climate vem como complemento validador, é através dele que é avaliada a necessidade de refatoração</li>
+            <li><b>Procedimentos​</b>: A complexidade ciclomática será avaliada como métrica através da engine Rudon do Code Climate, ela é analisada por arquivo. O Flake8 fornece uma visualização prévia em tempo de desenvolvimento sobre vícios anti-patterns que possam impactar nesta métrica de forma que será necessário utilizar o Flake8 ao final de cada caso de uso, antes de fazer o merge. O Code Climate vem como complemento validador, é através dele que é avaliada a necessidade de refatoração</li>
             <li><b>Armazenamento</b>: ​ Resultados da sprint - Wiki</li>
         </ul>
     </td>
@@ -384,9 +384,9 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
     <td>
         <ul>
             <li><b>Responsável</b>: Equipe de Gerência</li>
-            <li><b>Valor aceitavel</b>: B, refatorar sempre que possível o código do arquivo até atingir o valor ótimo.</li>
+            <li><b>Valor aceitável</b>: B, refatorar sempre que possível o código do arquivo até atingir o valor ótimo.</li>
             <li><b>Valor ótimo</b>: A, manter a qualidade do código do arquivo estável..</li>
-            <li><b>Valor preocupante</b>: C, D e F, priorizar a refatoração do código do arquivo com urgência, e focar todos os esforços possíveis a fim de aumenta-lo para o valor ótimo.</li>
+            <li><b>Valor preocupante</b>: C, D e F, priorizar a refatoração do código do arquivo com urgência, e focar todos os esforços possíveis a fim de aumentá-lo para o valor ótimo.</li>
         </ul>
     </td>
   </tr>
@@ -402,7 +402,7 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
             <li><b>Característica</b>​: Manutenibilidade</li>
             <li><b>Subcaracterística</b>: Modificabilidade - Verificar a modificabilidade medindo a qualidade interna de código.</li>
             <li><b>Característica</b>​: Segurança</li>
-            <li><b>Subcaracterística</b>: Integridade - Verifica a integridade do sistema em relação a produção do software</li>
+            <li><b>Subcaracterística</b>: Integridade - Verifique a integridade do sistema em relação a produção do software</li>
         </ul>
     </td>
   </tr>
@@ -412,7 +412,7 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
 
 <table>
   <tr>
-    <td colspan="2"><b>Questão 1.2 A qualidade do codigo está aceitavel?</b></td>
+    <td colspan="2"><b>Questão 1.2 A qualidade do código está aceitavel?</b></td>
   </tr>
   <tr>
     <td><b>Objetivo da medição</b></td>
@@ -436,7 +436,7 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
         <ul>
             <li><b>Responsável</b>: Equipe de Gerência</li>
             <li><b>Periodicidade ou Evento</b>​: por sprint</li>
-            <li><b>Procedimentos</b>: A ferramenta codeclimate gera um gráfico chamado Churn onde terá vários pontos coloridos em diferentes posições do gráfico, é nesse gráfico que iremos coletar as informações.</li>
+            <li><b>Procedimentos</b>: A ferramenta code climate gera um gráfico chamado Churn onde terá vários pontos coloridos em diferentes posições do gráfico, é nesse gráfico que iremos coletar as informações.</li>
             <li><b>Armazenamento</b>: ​ Resultados da sprint - Wiki</li>
         </ul>
     </td>
@@ -454,7 +454,7 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
   </tr>
   <tr>
     <td><b>Indicadores</b></td>
-    <td>O resultado desta métrica será dado um gráfico com pontos coloridos separados em posições distintas, os arquivos que tiverem mais a esquerda e abaixo no gráfico terá uma cor normalmente verde a amarela, é um valor de ótimo para aceitavel, o os pontos/arquivos que tiverem a direita e a cima do gráfico téra corers laranja para vermelho que são valores preocupantes que necessitam ser observados. Pode ser útil para identificar churn alto, arquivos de baixa qualidade dentro de um repositório. O eixo x deste gráfico é o churn do arquivo, quanto mais a esquerda, é melhor. O eixo y é a qualidade, plotada pelo custo de remediação (quanto tempo levará para melhorar o arquivo), quanto mais abaixo é melhor.</td>
+    <td>O resultado desta métrica será dado um gráfico com pontos coloridos separados em posições distintas, os arquivos que tiverem mais a esquerda e abaixo no gráfico terá uma cor normalmente verde a amarela, é um valor de ótimo para aceitável, o os pontos/arquivos que tiverem a direita e acima do gráfico téra cores laranja para vermelho que são valores preocupantes que necessitam ser observados. Pode ser útil para identificar churn alto, arquivos de baixa qualidade dentro de um repositório. O eixo x deste gráfico é o churn do arquivo, quanto mais a esquerda, é melhor. O eixo y é a qualidade, plotada pelo custo de remediação (quanto tempo levará para melhorar o arquivo), quanto mais abaixo é melhor.</td>
   </tr>
   <tr>
     <td><b>Qualidade de Produto de Software</b></td>
@@ -464,7 +464,7 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
             <li><b>Característica</b>​: Manutenibilidade</li>
             <li><b>Subcaracterística</b>: Modificabilidade - Verificar a modificabilidade medindo a qualidade interna de código.</li>
             <li><b>Característica</b>: Segurança</li>
-            <li><b>Subcaracterística</b>: Integridade - Verifica a integridade do sistema em relação a produção do software</li>
+            <li><b>Subcaracterística</b>: Integridade - Verifique a integridade do sistema em relação a produção do software</li>
         </ul>
     </td>
   </tr>
@@ -474,7 +474,7 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
 
 <table>
   <tr>
-    <td colspan="2"><b>Questão 1.2 A qualidade do codigo está aceitavel?</b></td>
+    <td colspan="2"><b>Questão 1.2 A qualidade do código está aceitavel?</b></td>
   </tr>
   <tr>
     <td><b>Objetivo da medição</b></td>
@@ -508,7 +508,7 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
     <td>
         <ul>
             <li><b>Responsável</b>: Equipe de Gerência</li>
-            <li><b>Valor aceitavel</b>: Menor que 100 issues, Refatorar sempre que possível o código até atingir o valor aconselhado.</li>
+            <li><b>Valor aceitável</b>: Menor que 100 issues, Refatorar sempre que possível o código até atingir o valor aconselhado.</li>
             <li><b>Valor ótimo</b>: Nenhuma issue, Manter a qualidade do código estável.</li>
             <li><b>Valor preocupante</b>: Maior que 100 issues, Priorizar a refatoração do código com urgência utilizando de preferência folhas de estilo, e focar todos os esforços possíveis a fim de diminuir a quantidade de issues.</li>
         </ul>
@@ -526,7 +526,7 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
             <li><b>Característica</b>​: Manutenibilidade</li>
             <li><b>Subcaracterística</b>: Modificabilidade - Verificar a modificabilidade medindo a qualidade interna de código.</li>
             <li><b>Característica</b>​: Segurança</li>
-            <li><b>Subcaracterística</b>: Integridade - Verifica a integridade do sistema em relação a produção do software</li>
+            <li><b>Subcaracterística</b>: Integridade - Verifique a integridade do sistema em relação a produção do software</li>
         </ul>
     </td>
   </tr>
@@ -540,7 +540,7 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
   </tr>
   <tr>
     <td><b>Objetivo da medição</b></td>
-    <td>Verificar o quadro de conhecimento e ver quais técnologias precisa ser estudada com mais intensidade pela equipe de desenvolvimento, fazendo dojos, e tutoriais.</td>
+    <td>Verificar o quadro de conhecimento e ver quais tecnologias precisa ser estudada com mais intensidade pela equipe de desenvolvimento, fazendo dojos, e tutoriais.</td>
   </tr>
   <tr>
     <td><b>Entidade</b></td>
@@ -573,13 +573,13 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
             <li><b>Valor aceitavel</b>: :neutral_face:, Estudar a tecnologia sempre que houver tempo.</li>
             <li><b>Valor ótimo</b>: :sunglasses: e :relieved:, Tem dominio sobre a tecnologia.</li>
             <li><b>Valor preocupante</b>: :confused: e :worried:, Criar dojos e estudar a tecnologia mais a fundo com a equipe.</li>
-            <li><b>Desistência</b>: :trollface:, Encontrar outra tecnologia para substitui-la na função que ela ia desempenhar.</li>
+            <li><b>Desistência</b>: :trollface:, Encontrar outra tecnologia para substituí-la na função que ela ia desempenhar.</li>
         </ul>
     </td>
   </tr>
   <tr>
     <td><b>Indicadores</b></td>
-    <td>O resultado desta métrica será dado no quadro de conhecimento, na qual o eixo x será as técnologias empregadas no projeto e o eixo y será o nome dos integrantes da equipe, teŕa seis rostos que dirá se o integrante tem dóminio da tecnologia (:sunglasses: e :relieved:), está aprendendo e consegue se virar sozinho (:neutral_face:), está tendo dificuldades na tecnologia (:confused: e :worried:) ou se desistiu da tecnologia (:trollface:)</td>
+    <td>O resultado desta métrica será dado no quadro de conhecimento, na qual o eixo x será as tecnologias empregadas no projeto e o eixo y será o nome dos integrantes da equipe, teŕa seis rostos que dirá se o integrante tem domínio da tecnologia (:sunglasses: e :relieved:), está aprendendo e consegue se virar sozinho (:neutral_face:), está tendo dificuldades na tecnologia (:confused: e :worried:) ou se desistiu da tecnologia (:trollface:)</td>
   </tr>
 </table>
 
@@ -602,7 +602,7 @@ Junto com o processo de GQM que foi o paradigma que norteou a equipe durante as 
     <td>M1.1.1 Cobertura de Testes</td>
   </tr>
   <tr>
-    <td rowspan="4">Q1.2 A qualidade do codigo está aceitavel?</td>
+    <td rowspan="4">Q1.2 A qualidade do código está aceitavel?</td>
     <td>M1.2.1 Indice de qualidade GPA</td>
   </tr>
   <tr>
@@ -626,7 +626,7 @@ Junto com o processo de GQM que foi o paradigma que norteou a equipe durante as 
 
 ### 7.1 Qualidade de código
 
-O [PEP8 - Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/) estabelece padrões de codificação que devem ser utilizados na implementação do software. A partir do PEP8 foi desenvolvido a Folha de estilo que visa aplicar uniformidade na escrita de código buscando melhorar a qualidade do mesmo em termos de legibilidade e manutenabilidade. Nela constam parâmetros tais como espaçamentos, linhas em branco, nomes de funções, variáveis e afins, e pequenas técnicas simplistas que visam impactar em um código mais eficaz através da identificação de anti-patterns.
+O [PEP8 - Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/) estabelece padrões de codificação que devem ser utilizados na implementação do software. A partir do PEP8 foi desenvolvido a Folha de estilo que visa aplicar uniformidade na escrita de código buscando melhorar a qualidade do mesmo em termos de legibilidade e manutenibilidade. Nela constam parâmetros tais como espaçamentos, linhas em branco, nomes de funções, variáveis e afins, e pequenas técnicas simplistas que visam impactar em um código mais eficaz através da identificação de anti-patterns.
 
 ### 7.2 Integração Contínua
 
@@ -636,9 +636,9 @@ O Travis apresenta um dashboard com todas as builds feitas. As builds são feita
 
 ### 7.3 Usabilidade
 
-O framework Bootstrap será utilizado visando melhorar a experiência de usuário e implementar responsividade nas telas do sistema. Serão feitos protótipos de alta fidelidade e validados com o cliente antes da construção da interface, para que as mesmas sigam o protótipo aprovado pelo cliente sendo ele reutilizavel.
+O framework Bootstrap será utilizado visando melhorar a experiência de usuário e implementar responsividade nas telas do sistema. Serão feitos protótipos de alta fidelidade e validados com o cliente antes da construção da interface, para que as mesmas sigam o protótipo aprovado pelo cliente sendo ele reutilizável.
 
-Utilizar de algums ferramentas de UX para que o software possa ter uma boa aceitação no meio social, técnicas com 360 view entre outras...
+Utilizar de algumas ferramentas de UX para que o software possa ter uma boa aceitação no meio social, técnicas com 360 view entre outras...
 
 <a name="ferramentas" /></a>
 ## 8. Ferramentas Utilizadas
