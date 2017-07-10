@@ -25,9 +25,9 @@ Assim como o SD, o modelo SR também é composto por ligações de dependência:
 
 * **Means-ends**: As ligações de meio-fim indicam um relacionamento entre um nó fim e um meio para atingi-lo.
 
-* **Decomposition**: Já as ligações de decomposição de tarefas ligam um nó de tarefa a seus nós componentes, que segundo [Yu 1995] podem ser outras tarefas, objetivos, recursos ou objetivos-soft.
+* **Decomposition**: Já as ligações de decomposição de tarefas ligam um nó de tarefa a seus nós componentes, que segundo [Yu 1995] podem ser outras tarefas, objetivos, recursos ou objetivos-soft, nesse diagrama foi utilizado dois tipos de decomposição de tarefas o AND que é uma tarefa obrigatória, e o OR que diz que a tarefa é optativa, ela pode acontecer ou não.
 
-![i__sr](https://user-images.githubusercontent.com/14116020/27992012-b88182a0-645f-11e7-9161-4bceb6716d3a.png)
+![i__sr](https://user-images.githubusercontent.com/14116020/28044055-79dce1f0-65ab-11e7-96c0-725c11e7dc0b.png)
 
 ## Referências
 
