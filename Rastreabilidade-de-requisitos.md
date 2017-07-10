@@ -133,8 +133,8 @@ As dificuldades segue o planningpoker, cada nível equivale a dias de trabalho e
 |US02|FE02|Eu como usuário, desejo com as minhas credenciais de cadastro, logar no sistema TBL|Essencial|:three:|
 |US03|FE03|Eu como usuário, desejo me deslogar do sistema TBL|Essencial|:two:|
 |US04|FE04|Eu como administrador, desejo saber se o usuário é professor ou aluno|Essencial|:one:|
-|US05|FE05|Eu como administrador, desejo dar permissões de professor a usuários que se cadastrem como professor|Essencial|:one::three:|
-|US06|FE05|Eu como administrador, desejo dar permissões de aluno a usuários que se cadastrem como aluno|Essencial|:one::three:|
+|US05|FE05|Eu como professor, desejo ter permissões de professor|Essencial|:one::three:|
+|US06|FE05|Eu como aluno, desejo ter permissões de aluno|Essencial|:one::three:|
 |US06|FE06|Eu como administrador, desejo coletar métricas do meus software através de uma ferramenta de análise estática|Essencial|:one:|
 |US07|FE07|Eu como administrador, desejo ter um ambiente de deploy para inserção inicial no heroku|Essencial|:two::one:|
 |US08|FE07|Eu como administrador, desejo utilizar o banco de dados postgree como banco de dados de deploy|Essencial|:eight:|
