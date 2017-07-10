@@ -20,6 +20,8 @@ O objetivo dessa sprint é:
 * Criar prototipo de baixa fidelidade
 * Criar prototipo de alta fidelidade
 * Autenticação e autorização do sistema
+* Gerenciamento de grupos e disciplinas
+* Gerenciamento de sessões
 * Inicio de configuração de software
 
 <a name="tamanho" /></a>
