@@ -25,7 +25,7 @@ O gerenciamento da sprint será feito por quadros kanban, na qual teremos 4 quad
  
 ## Níveis
  
-Há uma adaptação em 3 principais níveis dentro do processo (portifolio, programa e time), o nível de portfólio é responsável por gerar boa parte da documentação do projeto aplicando as 3 atividades principais da engenharia de requisitos, que são elicitação, modelagem e análise, o nível de programa é onde irá documentar a arquitetura, as ferramentas de UX e definir o product backlog com sua rastreabilidade e o nível de time que é onde irá codificar a solução, está dividido em desenvolvimento que irá executar a sprint e gestão na qual irá aplicar as práticas do scrum.
+Há uma adaptação em 3 principais níveis dentro do processo (portifólio, programa e time), o nível de portfólio é responsável por gerar boa parte da documentação do projeto aplicando as 3 atividades principais da engenharia de requisitos, que são elicitação, modelagem e análise, o nível de programa é onde irá documentar a arquitetura, as ferramentas de UX e definir o product backlog com sua rastreabilidade e o nível de time que é onde irá codificar a solução, está dividido em desenvolvimento que irá executar a sprint e gestão na qual irá aplicar as práticas do scrum.
  
 ## Papéis
  
