@@ -16,33 +16,33 @@ A camada cliente será nosso [Frontend](https://github.com/TeamBasedLearning/Fro
 
 ![frontend_package](https://user-images.githubusercontent.com/14116020/27895828-fde3491c-61eb-11e7-8be9-d3725dd6a2ad.png)
 
-Os pacotes do frontend signficativos estão dentro da pasta src/app e são:
+Os pacotes do frontend significativos estão dentro da pasta src/app e são:
 
 * **app.component**: É o componente principal do app, o angular é _single page aplication_ ou _SPA_, logo ele precisa do component que irá ser sua página principal.
-* **app.module**: Aqui vai ser a comunicação entre os modulos ou apps do angular, podendo liberar a visualização para outros apps ou deixar privado entre outros recursos, ele que monta o aplicativo e seus componentes, cada app irá ter seu modulo e o modulo global iŕa juntar tudo.
+* **app.module**: Aqui vai ser a comunicação entre os módulos ou apps do angular, podendo liberar a visualização para outros apps ou deixar privado entre outros recursos, ele que monta o aplicativo e seus componentes, cada app irá ter seu módulo e o módulo global iŕa juntar tudo.
 * **main**: É o ponto de entrada principal do seu aplicativo, na qual irá compilar o aplicativo.
 * **app.routes**: É onde é mapeado as rotas do aplicativo, o angular é SPA, logo ele irá carregar uma única vez todo o css e etc..
-* **Components**: na pasta principal é inserido os componentes globais do sistema, como botão, formularios e etc...
+* **Components**: na pasta principal é inserido os componentes globais do sistema, como botão, formulários e etc...
 * **pipes**: são como se fosse helpers ou filtros que serão utilizados em variáveis de template com o caracter | ele ajuda a fazer algo, como filtrar um campo, e etc...
-* **services**: É como se fosse as controllers do mvc, ela é responsavel pela comunicação dos components com a API
-* **componets do app1 e app2**: são os componentes de um determinado app ou modulo
-* **app.config**: Aqui fica algumas variáveis globais para o componente usar, por exemplo, a rota da API, ou alguma string e etc...
+* **services**: É como se fosse as controllers do mvc, ela é responsável pela comunicação dos componentes com a API
+* **components do app1 e app2**: são os componentes de um determinado app ou módulo
+* **app.config**: Aqui ficam algumas variáveis globais para o componente usar, por exemplo, a rota da API, ou alguma string e etc...
 
 ### 2.2 Servidor
 
-A camada de servidor será nosso [Backend](https://github.com/TeamBasedLearning/Backend), será implementado utilizando o framework [Django](https://www.djangoproject.com/) na versão 1.11 que no momento é a mais atual, porém usaremos o [Django Rest Framework](http://www.django-rest-framework.org/) que é um conjunto de ferramentas poderoso e flexível para a construção de APIs da Web criadas com o Django, essa API será a comunicação entre o cliente e o servidor, na qual o servidor irá cria-lo e o cliente irá consumi-lo.
+A camada de servidor será nosso [Backend](https://github.com/TeamBasedLearning/Backend), será implementado utilizando o framework [Django](https://www.djangoproject.com/) na versão 1.11 que no momento é a mais atual, porém usaremos o [Django Rest Framework](http://www.django-rest-framework.org/) que é um conjunto de ferramentas poderoso e flexível para a construção de APIs da Web criadas com o Django, essa API será a comunicação entre o cliente e o servidor, na qual o servidor irá criá-lo e o cliente irá consumi-lo.
 
 #### 2.2.1 Pacotes Significativos do Ponto de Vista da Arquitetura
 
 ![backend_package](https://user-images.githubusercontent.com/14116020/27895834-08b8d578-61ec-11e7-9fe7-5ff4e40957dc.png)
 
-Os pacotes do backend signficativos são:
+Os pacotes do backend significativos são:
 
 * **model**: faz interface com o banco de dados, é responsável por leitura, validação e escrita de dados.
 * **view**: contém a camada lógica do sistema e a comunicação com a API.
-* **serializers**: contém a transformação dos dados da model em objetos serializaveis pela API, no caso JSON
-* **urls**: São as rotas onde ficará disponivel cada modela da API no navegador
-* **admin**: contém a instancia da model que fará parte do sistema de administração do django, lá pode-se fazer CRUD das models.
+* **serializers**: contém a transformação dos dados da model em objetos serializáveis pela API, no caso JSON
+* **urls**: São as rotas onde ficará disponível cada modela da API no navegador
+* **admin**: contém a instância da modelo que fará parte do sistema de administração do django, lá pode-se fazer CRUD das models.
 * **app**: arquivo que contém informações da aplicação do django.
 * **tests**: contém os testes unitários feitos no sistema.
 * **factories**: contém as fábricas de objetos do sistema.
@@ -55,4 +55,4 @@ Os pacotes do backend signficativos são:
 
 ## 3 Qualidade
 
-A arquitetura utilizada no sistema afeta diretamente sua capacidade de manutenção, facilitando-a, já que sua implementação estará devidamente organizada, separando o que é lógica de negocio, ou backend, do que é iterface, frontend.
+A arquitetura utilizada no sistema afeta diretamente sua capacidade de manutenção, facilitando-a, já que sua implementação estará devidamente organizada, separando o que é lógica de negócio, ou backend, do que é interface, frontend.
