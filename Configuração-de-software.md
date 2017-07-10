@@ -13,7 +13,7 @@
 1. <a href="#objetivos">Objetivos.</a>
 1. <a href="#pratica">Práticas de Gerência de Configuração Adotadas.</a>
 1. <a href="#ferramentas">Ferramentas Utilizadas.</a>
-1. <a href="#branchs">Política de branchs.</a>
+1. <a href="#branchs">Política de branches.</a>
 
 <a name="objetivos" /></a>
 ## 1. Objetivos
@@ -34,7 +34,7 @@ Ocorrendo essa integração frequente, é possível visualizar problemas na inte
 |:--------:|:--------|
 |Git|Ferramenta utilizada para o controle e versionamento do código|
 |GitHub|Plataforma onde será hospedado o repositório do código da aplicação|
-|Zenhub|Pluguin para criação do kanban de projeto, e outras ferramentas agil no github|
+|Zenhub|Plugin para criação do kanban de projeto, e outras ferramentas agil no github|
 |Travis CI|Ferramenta responsável por realizar a integração contínua das funcionalidades realizadas|
 |Coveralls|Ferramenta para cobertura de testes|
 |Codeclimate|Ferramenta de análise estática de código, usado para coletar métricas e melhorar a qualidade do código|
@@ -45,7 +45,7 @@ Ocorrendo essa integração frequente, é possível visualizar problemas na inte
 |AWS|Ferramenta final para deploy da aplicação|
 
 <a name="branchs" /></a>
-## 4. Política de branchs
+## 4. Política de branches
 
 ![Política de branchs](https://cloud.githubusercontent.com/assets/14116020/21487025/bcc38f2c-cba6-11e6-9447-f392a31a2b2d.png)
 
@@ -55,9 +55,9 @@ Assim que cada funcionalidade for completada, será aberto um pull request (feit
 
 O servidor de integração contínua estará funcionando em cima da branch master e devel. Ao fim de cada release, será realizado um rebase da branch devel para a branch master e então será realizado o processo de integração contínua do projeto. Tanto a branch master como a devel estarão em constante atualização, para que as próximas funcionalidades a serem implementadas tenham sempre o projeto mais atualizado possível.
 
-### 4.1 Estilo das branchs
+### 4.1 Estilo das branches
 
-As branchs deverão ser nomeadas de acordo com a issue e sua descrição, seguindo o formato: `issue_<numero-da-issue>_nome_descritivo`. Exemplo: `issue_02_notificação`.
+As branches deverão ser nomeadas de acordo com a issue e sua descrição, seguindo o formato: `issue_<número-da-issue>_nome_descritivo`. Exemplo: `issue_02_notificação`.
 
 ### 4.2 Estilo dos commits
 
@@ -66,7 +66,7 @@ Os commits deverão ser feitos em inglês, referenciando a issue de trabalho e o
 Exemplo:
  
 ```
-Crating a simple user CRUD.
+Creating a simple user CRUD.
 
 Issue #03
     
