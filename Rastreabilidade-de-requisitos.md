@@ -160,11 +160,16 @@ As dificuldades segue o planningpoker, cada nível equivale a dias de trabalho e
 |US28|FE16|Eu como professor, desejo visualizar alunos de uma turma de uma disciplinas que criei|Essencial|:five:|
 |US29|FE16|Eu como professor, desejo inserir alunos de uma turma de uma disciplinas que criei|Essencial|:five:|
 |US30|FE16|Eu como professor, desejo deletar alunos de uma turma de uma disciplinas que criei|Essencial|:two:|
-|US31|FE17|Eu como professor, desejo que ao fechar a turma ou atingir o limite seja criado os grupos de alunos de maneira automatica|Essencial|:eight:|
-|US32|FE17|Eu como professor, desejo visualizar os grupos criados aleatoriamente|Essencial|:eight:|
-|US33|FE17|Eu como professor, desejo editar os grupos criados aleatoriamente|Essencial|:five:|
-|US34|FE17|Eu como professor, desejo criar novos grupos de alunos|Essencial|:five:|
-|US35|FE17|Eu como professor, desejo deletar os grupos criados aleatoriamente|Essencial|:three:|
+|US31|FE15|Eu como professor deseja ter a opção de fechar a turma sem ela ter sido completada.|Alta|
+|US32|FE17|Eu como professor, desejo que ao fechar a turma ou atingir o limite seja criado os grupos de alunos de maneira automatica|Essencial|:eight:|
+|US33|FE17|Eu como professor, desejo visualizar os grupos criados aleatoriamente|Essencial|:eight:|
+|US34|FE17|Eu como professor, desejo editar os grupos criados aleatoriamente|Essencial|:five:|
+|US35|FE17|Eu como professor, desejo criar novos grupos de alunos|Essencial|:five:|
+|US36|FE17|Eu como professor, desejo deletar os grupos criados aleatoriamente|Essencial|:three:|
+|US37|FE18|Eu como professor, desejo criar sessões do TBL|Essencial|:five:|
+|US38|FE18|Eu como professor, desejo visualizar as sessões do TBL criadas|Essencial|:eight:|
+|US39|FE18|Eu como professor, desejo editar as sessões do TBL.|Essencial|:five:|
+|US40|FE18|Eu como professor, desejo deletar as sessões do TBL|Essencial|:three:|
 
 <a name="time" /></a>
 ## 4. Nível de Time
