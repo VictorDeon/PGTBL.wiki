@@ -204,12 +204,12 @@ Nesta seção, os recursos do sistema serão descritos usando uma abordagem de a
 
 |Recurso|Descrição|
 |:-----:|:--------|
-|Administrar Disciplinas e alunos|O professor pode adicionar, remover, criar e editar disciplinas e turmas e disponibilizar a senha de acesso a elas para os alunos entrarem. além de poder remover estudantes da turma ou da disciplina e adiciona-lo em outras turmas e disciplinas de sua autoria e gerenciar suas notas.|
-|Criar conta|O professor e os alunos pode criar sua contas no sistema, apenas passando seus dados pessoas como nome, email, senha, e usuario, porém o aluno terá como usuário sua mátricula na escola ou universidade|
+|Administrar Disciplinas e alunos|O professor pode adicionar, remover, criar e editar disciplinas e turmas e disponibilizar a senha de acesso a elas para os alunos entrarem. além de poder remover estudantes da turma ou da disciplina e adicioná-lo em outras turmas e disciplinas de sua autoria e gerenciar suas notas.|
+|Criar conta|O professor e os alunos pode criar sua contas no sistema, apenas passando seus dados pessoais como nome, email, senha, e usuário, porém o aluno terá como usuário sua matrícula na escola ou universidade|
 |Gerenciar dados pessoais|O usuário poderá editar sua senha e dados pessoais do usuário conforme necessário.|
-|Funcionalidades do TBL|Funcionalidades relacionadas as fases de preparação, garantia de preparo ou RAT, iRAT, gRAT e apelações, Aplicação de conceitos e avaliação em pares|
-|Relatorio|O professor terá um dashboard com relatorios do desempenho dos alunos em cada questão da avaliação, tendo um feedback para o que ele deve focar mais nas aulas.|
-|Rank e Gameficação|Terá também um rank de grupos, na qual o primeiro colocado ficará exposto no **Hall da Fama** que será visto por novos alunos dos próximos semestres, não há rank individual por que o objetivo não é a competição e sim a colaboração.|
+|Funcionalidades do TBL|Funcionalidades relacionadas às fases de preparação, garantia de preparo ou RAT, iRAT, gRAT e apelações, Aplicação de conceitos e avaliação em pares|
+|Relatório|O professor terá um dashboard com relatórios do desempenho dos alunos em cada questão da avaliação, tendo um feedback para o que ele deve focar mais nas aulas.|
+|Rank e Gamificação|Terá também um rank de grupos, na qual o primeiro colocado ficará exposto no **Hall da Fama** que será visto por novos alunos dos próximos semestres, não há rank individual porque o objetivo não é a competição e sim a colaboração.|
  
 <a name="restricoes"></a>
 ## 5. Restrições
