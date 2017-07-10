@@ -42,7 +42,7 @@ Trata-se de uma estratégia reconhecida para compreender as interações entre a
 |**Objetivo**|Descrever como funciona a montagem dos grupos de alunos no software|
 |**Atores**|Professor e Aluno|
 |**Recursos**|Software|
-|**Episódios**|O professor irá fechar a turma caso não tenha batido o limite de alunos, ou se bater fechará automaticamente, com isso o professor diponibilizará uma enquete para os alunos responderem, e através dessa enquete os grupos serão montados automaticamente pelo software com os alunos dessa turma de maneira randomica e organizado através das respostas dessa enquete, assim que for criado os grupos o professor irá validar, podendo editar os grupos antes de o software disponibilizar a lista para os alunos olherem quem são os membros do seu grupo.|
+|**Episódios**|O professor irá fechar a turma caso não tenha batido o limite de alunos, ou se bater fechará automaticamente, com isso o professor disponibilizará uma enquete para os alunos responderem, e através dessa enquete os grupos serão montados automaticamente pelo software com os alunos dessa turma de maneira randômica e organizado através das respostas dessa enquete, assim que for criado os grupos o professor irá validar, podendo editar os grupos antes de o software disponibilizar a lista para os alunos olharem quem são os membros do seu grupo.|
 
 ### Cenário 05
  
@@ -76,7 +76,7 @@ Trata-se de uma estratégia reconhecida para compreender as interações entre a
 |**Objetivo**|Descrever como funciona a etapa de criação e disponibilização da lista de exercícios na etapa de preparação|
 |**Atores**|Professor e aluno|
 |**Recursos**|Software|
-|**Episódios**|Quando o professor disponibilizar o material para os alunos estudarem ele fará uma lista com uma quantidade grande de exercicios com sua respectiva resposta categorizada em níveis de dificuldade, essa lista pode ser armazenada e utilizada em outros semestres, aconselhado 100 ou mais, para que o aluno possa usar para práticar o que ele estudou, as questões criadas na lista será de multipla escolha e ao ser respondida dará o feedback ao aluno da resposta correta e o porque dela, para que o aluno possa saber o porque da resposta, essa lista de questões criadas servirá de base para criar as avaliações, no caso será por sorteio das questões, as questões criada deve ser categorizada em níveis de dificuldade, na qual o aluno vai subindo de nível até chegar no último na medida que responde a lista de exercicios, o professor poderá definir na criação da avaliação quantas questões fáceis, médias e difíceis irá ter na prova, a lista pode ser editada quando quiser pelo professor.|
+|**Episódios**|Quando o professor disponibilizar o material para os alunos estudarem ele fará uma lista com uma quantidade grande de exercícios com sua respectiva resposta categorizada em níveis de dificuldade, essa lista pode ser armazenada e utilizada em outros semestres, aconselhado 100 ou mais, para que o aluno possa usar para praticar o que ele estudou, as questões criadas na lista será de múltipla escolha e ao ser respondida dará o feedback ao aluno da resposta correta e o porque dela, para que o aluno possa saber o porque da resposta, essa lista de questões criadas servirá de base para criar as avaliações, no caso será por sorteio das questões, as questões criada deve ser categorizada em níveis de dificuldade, na qual o aluno vai subindo de nível até chegar no último na medida que responde a lista de exercícios, o professor poderá definir na criação da avaliação quantas questões fáceis, médias e difíceis irá ter na prova, a lista pode ser editada quando quiser pelo professor.|
  
 ### Cenário 08
  
@@ -87,7 +87,7 @@ Trata-se de uma estratégia reconhecida para compreender as interações entre a
 |**Objetivo**|Descrever como funciona a criação das avaliação individuais iRAT e em grupo gRAT|
 |**Atores**|Professor|
 |**Recursos**|Software|
-|**Episódios**|Assim que a lista de exercicio for criada e categorizada em níves de dificuldade, o professor iŕa definir quantas questões vai querer em cada nível de dificuldade e o software automaticamente sorteia essas questões no para criar a avaliação iRAT e disponibiliza a avaliação para o professor. Como será sorteado as questões da lista de exercicio é aconselhado ter muita questão na lista de exercício em cada nível, ao finalizar a criação da avaliação iRAT o sistema irá fazer uma cópia da avaliação e criar automaticamente a avaliação em grupo gRAT, com as mesmas perguntas e respostas, porém com um layout de raspadinha e lógica de acerto diferente, tendo feedbacks em tempo de prova quando o aluno acertar ou raspar todas as respostas recebendo zero na questão. O professor terá um campo para inserir os pesos das avaliações iRAT, gRAT e avaliação prática, ela definirão a nota da sessão e ele terá como disponibilizar essas avaliações aos alunos no dia da prova.|
+|**Episódios**|Assim que a lista de exercício for criada e categorizada em níveis de dificuldade, o professor iŕa definir quantas questões vai querer em cada nível de dificuldade e o software automaticamente sorteia essas questões no para criar a avaliação iRAT e disponibiliza a avaliação para o professor. Como será sorteado às questões da lista de exercício é aconselhado ter muita questão na lista de exercício em cada nível, ao finalizar a criação da avaliação iRAT o sistema irá fazer uma cópia da avaliação e criar automaticamente a avaliação em grupo gRAT, com as mesmas perguntas e respostas, porém com um layout de raspadinha e lógica de acerto diferente, tendo feedbacks em tempo de prova quando o aluno acertar ou raspar todas as respostas recebendo zero na questão. O professor terá um campo para inserir os pesos das avaliações iRAT, gRAT e avaliação prática, ela definirão a nota da sessão e ele terá como disponibilizar essas avaliações aos alunos no dia da prova.|
 
  
 ### Cenário 09
@@ -166,3 +166,4 @@ Trata-se de uma estratégia reconhecida para compreender as interações entre a
 |**Atores**|Professor|
 |**Recursos**|Software|
 |**Episódios**|No final do semestre o professor irá retirar os alunos da turma para deixar vago novos alunos no próximo semestre, os alunos poderá entrar novamente na turma no próximo semestre se for o caso.|
+
