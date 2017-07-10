@@ -157,7 +157,7 @@ Entretanto, eles jamais devem substituir as atividades de análise, design e ava
 ## Ferramentas de UX
 
 * [Kanban](https://github.com/TeamBasedLearning/Backend/projects/1)
-* [[Sitemaps]]()
-* [[Wireframes]]()
-* [[Protótipos]]()
-* [[Storyboards]]()
+* [[Sitemap]]
+* [[Wireframe]]
+* [[Protótipo]]
+* [[Storyboard]]
