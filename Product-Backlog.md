@@ -1,15 +1,15 @@
 ## 1. Finalidade
 
-Nesse documento está presente o conjunto de atividades necessárias para a construção da solução proposta. Há um relação direta entre cada História de Usuário e suas respectivas tarefas com o sistema de _issues_ disponibilizado pelo GitHub em conjunto com a poderosa extensão ZenHub, disponível para os navegadores Google Chrome e Mozilla Firefox.
+Nesse documento está presente o conjunto de atividades necessárias para a construção da solução proposta. Há um relação direta entre cada História de Usuário e suas respectivas tarefas com o sistema de _issues_ disponibilizado pelo GitHub em conjunto com a poderosa extensão _ZenHub_, disponível para os navegadores Google Chrome e Mozilla Firefox.
 
 ## 2. Ferramenta
 
-A ferramenta utilizada foi o **zenhub**, para instala-la no só baixar o pluguin e instalar no seu navegador, a partir dai já conseguirá ver toda organização das issues projeto a partir da ferramenta.
+A ferramenta utilizada foi o **zenhub**, para instalá-la no só baixar o plugin e instalar no seu navegador, a partir daí já conseguirá ver toda organização das issues projeto a partir da ferramenta.
 
 Link: https://www.zenhub.com/
 
 ## 3. Organização
-  
+ 
 Essa extensão permite uma melhor organização das _issues_ em diferentes quadros, dependendo de sua relevância e do estado corrente do projeto. Os seguintes quadros estão disponíveis na ferramenta ([Clique aqui para visualizar o quadro](https://github.com/TeamBasedLearning/Service/wiki/Product-Backlog/_edit#boards?repos=95727668)):
 
 * **Epic**: Épicos do software.
@@ -28,7 +28,7 @@ Essa extensão permite uma melhor organização das _issues_ em diferentes quadr
 
 * **Done:** Código já revisado que pode ser anexado ao _Core_ na próxima release.
 
-* **Closed:** _Issues_ fechadas já anexadas ao _Core_.
+* **Closed:** _Issues_ fechadas já anexado ao _Core_.
 
 ![kanban](https://user-images.githubusercontent.com/14116020/28004729-f37fb54e-651c-11e7-8598-5d773aae7973.png)
 
@@ -65,3 +65,4 @@ As histórias de usuários se encontram na [release do produto](https://github.c
 A sprint 06 é destinado a dividas técnicas das sprints anteriores e a finalização do projeto para a release
 
 ## 4.2 Release 02
+
