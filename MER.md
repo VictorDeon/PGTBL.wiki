@@ -67,6 +67,9 @@ A partir das informações obtidas, esse modelo conceitual será utilizado para 
 |classes|[Classes](#classes)|opcional|Turmas da disciplina|
 
 <a name="classeroom">**ClasseRoom**</a>
+
+|Atributo|Tipo|Caracteristica|Descrição|
+|--------|----|--------------|---------|
 |title|string|obrigatorio|Título da disciplina|
 |discipline|[Discipline](#discipline)|obrigatorio|Disciplina na qual a turma pertence|
 |groups|List<[Group](#group)>|obrigatorio|Grupos que irá participar do TBL|
