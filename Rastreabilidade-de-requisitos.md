@@ -43,7 +43,7 @@ Na atividade para validar as histórias levantadas, utilizamos da técnica proto
 
 **3.1.1 Prototipação**
 
-[[Protótipo]]
+[[Wireframe]]
 
 <a name="time" /></a>
 ## 4. Nível de Time
@@ -67,34 +67,48 @@ Dado que um dos objetivos dos stakeholders é a implantação do TBL (Team Based
 ![2](https://user-images.githubusercontent.com/14116020/28046055-46b68a04-65b7-11e7-828a-435af1fd6a6f.png)
 ![3](https://user-images.githubusercontent.com/14116020/28046056-47fa06c0-65b7-11e7-944e-d439bc035254.png)
 
-### [EP02: Administração de Disciplinas e turmas]
+### [EP02: Administração de Disciplinas e turmas](../issues/4)
 
+![1](https://user-images.githubusercontent.com/14116020/28046165-24a2d32c-65b8-11e7-96a7-402db33da0e5.png)
 
-### [EP03: Administração de alunos e grupos]
+### [EP03: Administração de alunos e grupos](../issues/30)
 
+![1](https://user-images.githubusercontent.com/14116020/28046187-4fbedd94-65b8-11e7-88df-f81bc847cd83.png)
 
-### [EP04: Administração de sessões do TBL]
+### [EP04: Administração de sessões do TBL](../issues/31)
 
+![1](https://user-images.githubusercontent.com/14116020/28046218-8083bdfa-65b8-11e7-8db5-4f294f94958c.png)
 
-### [EP05: Preparação]
+### [EP05: Preparação](../issues/6)
 
+Em construção...
 
-### [EP06: Garantia de preparo individual ou iRAT]
+### [EP06: Garantia de preparo individual ou iRAT](../issues/7)
 
+Em construção...
 
-### [EP07: Garantia de preparo em grupo ou gRAT]
+### [EP07: Garantia de preparo em grupo ou gRAT](../issues/11)
 
+Em construção...
 
-### [EP08: Apelação]
+### [EP08: Apelação](../issues/9)
 
+Em construção...
 
-### [EP09: Aplicação de conceitos]
+### [EP09: Aplicação de conceitos](../issues/10)
 
+Em construção...
 
-### [EP10: Avaliação em pares]
+### [EP10: Avaliação em pares](../issues/12)
 
+Em construção...
 
-### [EP11: Relatorio]
+### [EP11: Relatorio](../issues/13)
 
+Em construção...
 
-### [EP12: Gameficação]
+### [EP12: Gameficação](../issues/14)
+
+Em construção...
+
+### [EP13: Home page](../issues/67)
