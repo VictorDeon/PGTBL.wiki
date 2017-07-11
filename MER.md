@@ -8,41 +8,39 @@ A partir das informações obtidas, esse modelo conceitual será utilizado para 
 
 ## Entidades e Atributos
 
+<a name="feature">**Feature**</a>
+
+|Atributo|Tipo|Caracteristica|Descrição|
+|--------|----|--------------|---------|
+|title|string|obrigatório|Título da notícia|
+|description|string|obrigatório|corpo da notícia|
+|link|Link|opcional|Link da notícia|
+
+<a name="news">**News**</a>
+
+|Atributo|Tipo|Caracteristica|Descrição|
+|--------|----|--------------|---------|
+|title|string|obrigatório|Título da notícia|
+|description|string|obrigatório|corpo da notícia|
+|link|Link|opcional|Link da notícia|
+|tags|List<string>|opcional|tags da notícia|
+|image|Image|opcional|Imagem da notícia|
+
 <a name="user">**User**</a>:
 
 |Atributo|Tipo|Caracteristica|Descrição|
 |--------|----|--------------|---------|
-|name|string|obrigatorio|Nome do usuário|
-|identify|integer|obrigatorio|Matricula do aluno ou identificador do professor|
+|name|string|obrigatório|Nome do usuário|
+|username|integer|obrigatório|Matrícula do aluno ou identificador do professor|
 |last_login|date|automatico|Ultimo momento que o usuário logou|
 |created_at|date|automatico|Data de criação da conta|
-|university|string|obrigatorio|Universidade do usuário|
-|contact|[Contact](#contact)|obrigatorio|Contato do usuario|
+|university|string|obrigatório|Universidade do usuário|
+|email|string|obrigatório|Email do usuario|
+|is_active|boolean|obrigatório|Verifica se o usuário está logado|
+|is_staff|boolean|obrigatório|Verifica se o usuário é super administrador|
+|is_teacher|boolean|obrigatório|Verifica se o usuário é professor|
+|is_student|boolean|obrigatório|Verifica se o usuário é aluno|
 |photo|image|opcional|Imagem do usuario|
-
-<a name="contact">**Contact**</a>:
-
-|Atributo|Tipo|Caracteristica|Descrição|
-|--------|----|--------------|---------|
-|email|string|obrigatorio|Email do usuário|
-|phone|[Phone](#phone)|opcional|Telefone do usuário|
-|address|[Address](#address)|opcional|Endereço do usuário|
-
-<a name="phone">**Phone**</a>:
-
-|Atributo|Tipo|Caracteristica|Descrição|
-|--------|----|--------------|---------|
-|ddd|integer|obrigatorio|DDD do telefone do usuário|
-|number|integer|obrigatorio|Número do telefone do usuário|
-
-<a name="address">**Address**</a>:
-
-|Atributo|Tipo|Caracteristica|Descrição|
-|--------|----|--------------|---------|
-|country|string|opcional|País do usuário|
-|state|string|obrigatorio|Estado do usuário|
-|city|string|obrigatorio|Cidade do usuário|
-|complement|string|opcional|Complemento do endereço, por exemplo, quadra, bloco, apartamento e etc...|
 
 <a name="teacher">**Teacher -> User**</a>:
 
@@ -51,214 +49,112 @@ A partir das informações obtidas, esse modelo conceitual será utilizado para 
 |disciplines|List<[Discipline](#discipline)>|opcional|Disciplinas que o professor ministra|
 
 <a name="student">**Student -> User**</a>:
-  
+ 
 |Atributo|Tipo|Caracteristica|Descrição|
 |--------|----|--------------|---------|
-|classes|List<[Classes](#classes)>|opcional|Turmas da disciplina que o aluno participa|
+|classes|List<[ClassRoom](#classroom)>|opcional|Turmas da disciplina que o aluno participa|
 
 <a name="discipline">**Discipline**</a>:
 
 |Atributo|Tipo|Caracteristica|Descrição|
 |--------|----|--------------|---------|
-|title|string|obrigatorio|Título da disciplina|
+|title|string|obrigatório|Título da disciplina|
 |description|string|opcional|Descrição da disciplina|
-|course|string|obrigatorio|Curso na qual pertence a disciplina|
-|teacher|[User](#user)<[Teacher](#teacher)>|obrigatorio|Professor que ministra a disciplina|
-|classes|[Classes](#classes)|opcional|Turmas da disciplina|
+|course|string|obrigatório|Curso na qual pertence a disciplina|
+|teacher|[User](#user)<[Teacher](#teacher)>|obrigatório|Professor que ministra a disciplina|
+|classes|List<[ClassRoom](#classroom)>|opcional|Turmas da disciplina|
+|hall_of_fame|[HallOfFame](#halloffame)|opcional|Hall da fama da disciplina|
 
 <a name="classeroom">**ClasseRoom**</a>
 
 |Atributo|Tipo|Caracteristica|Descrição|
 |--------|----|--------------|---------|
-|title|string|obrigatorio|Título da disciplina|
-|discipline|[Discipline](#discipline)|obrigatorio|Disciplina na qual a turma pertence|
-|groups|List<[Group](#group)>|obrigatorio|Grupos que irá participar do TBL|
-|students|[Student](#student)|opcional|Lista de alunos da turma|
-|rank|[Rank](#rank)|obrigatorio|Rank de grupos da turma|
-
-<a name="material">**Material**</a>:
-
-|Atributo|Tipo|Caracteristica|Descrição|
-|--------|----|--------------|---------|
-|name|string|obrigatorio|Nome do material de apoio da disciplina|
-|description|string|opcional|Descrição do material de apoio|
-|link|string|opcional|Link para algum site que possa ajudar os alunos|
-|file|File|obrigatorio|Arquivos (pdf, doc e etc...) que os alunos possam utilizar|
+|title|string|obrigatório|Título da disciplina|
+|password|string|obrigatório|Senha de acesso a turma|
+|number_of_student|integer|obrigatório|Número máximo de alunos na turma|
+|discipline|[Discipline](#discipline)|obrigatório|Disciplina na qual a turma pertence|
+|groups|List<[Group](#group)>|obrigatório|Grupos que irá participar do TBL|
+|students|List<[Student](#student)>|opcional|Lista de alunos da turma|
+|rank|[Rank](#rank)|obrigatório|Rank de grupos da turma|
 
 <a name="group">**Group**</a>:
 
 |Atributo|Tipo|Caracteristica|Descrição|
 |--------|----|--------------|---------|
-|name|string|obrigatorio|Nome do grupo|
-|group_class|[Group](#group)|obrigatorio|Disciplina na qual o grupo pertence|
-|group_tests|List<[GroupTest](#group_test)>|obrigatorio|Lista de provas teoricas em grupo|
-|pratical_tests|List<[PraticalTest](#pratical_test)>|obrigatorio|Lista de provas práticas em grupo|
-|students|List<[Student](#student)>|obrigatorio|Lista de estudantes que faz parte do grupo|
+|name|string|obrigatório|Nome do grupo|
+|group_class|[Group](#group)|obrigatório|Disciplina na qual o grupo pertence|
+|students|List<[Student](#student)>|obrigatório|Lista de estudantes que faz parte do grupo|
+|rank_position|integer|opcional|Posição no rank|
 
 <a name="rank">**Rank**</a>:
 
 |Atributo|Tipo|Caracteristica|Descrição|
 |--------|----|--------------|---------|
-|groups|List<[Group](#group)>|obrigatorio|Grupos que irão participar do rank|
+|groups|List<[Group](#group)>|obrigatório|Grupos que irão participar do rank|
+|classroom|[ClassRoom](#classroom)|opcional|Turmas da disciplina|
+
+<a name="halloffame">**HallofFame**</a>:
+
+|Atributo|Tipo|Caracteristica|Descrição|
+|--------|----|--------------|---------|
+|groups|List<[Group](#group)>|obrigatório|Grupos 1° colocados dos semestres anteriores|
+|discipline|[Discipline](#discipline)|obrigatório|Disciplina na qual o hall of fame pertence|
 
 <a name="tblsession">**TBLSession**</a>
 
 |Atributo|Tipo|Caracteristica|Descrição|
 |--------|----|--------------|---------|
-|materials|List<[Material](#material)>|obrigatorio|Matérias da sessão de TBL.|
-|exercise|[Exercise](#exercise)|obrigatorio|Lista de exercício da sessão de TBL.|
-|dashboard|[Dashboard](#dashboard)|obrigatorio|Relatória da sessão de TBL.|
-|iRAT|[IndividualTest](#individual_test)|obrigatorio|Teste individual iRAT da sessão de TBL..|
-|gRAT|[GroupTest](#group_test)|obrigatorio|Teste em grupo gRAT da sessão de TBL.|
-|pratical_test|[PraticalTest](#pratical_test)|obrigatorio|Teste prático da sessão de TBL.|
+|materials|List<[Material](#material)>|obrigatório|Matérias da sessão de TBL.|
+|exercise|[Exercise](#exercise)|obrigatório|Lista de exercício da sessão de TBL.|
+|dashboard|[Dashboard](#dashboard)|obrigatório|Relatória da sessão de TBL.|
+|iRAT|[IndividualTest](#individual_test)|obrigatório|Teste individual iRAT da sessão de TBL..|
+|gRAT|[GroupTest](#group_test)|obrigatório|Teste em grupo gRAT da sessão de TBL.|
+|pratical_test|[PraticalTest](#pratical_test)|obrigatório|Teste prático da sessão de TBL.|
 |peer_review|[PeerReview](#peer_review)|opcional|Avaliação em pares da sessão de TBL.|
 
-<a name="test">**Test**</a>:
-
-|Atributo|Tipo|Caracteristica|Descrição|
-|--------|----|--------------|---------|
-|TBL_session|[TBLSession](#tblsession)|obrigatorio|Sessão de TBL|
-|questions|List<[Question](#question)>|obrigatorio|Lista de perguntas da prova|
-|grade|List<[Grade](#grade)>|opcional|Notas da prova|
-
-<a name="individual_test">**IndividualTest -> Test**</a>:
-
-|Atributo|Tipo|Caracteristica|Descrição|
-|--------|----|--------------|---------|
-|student|[Student](#student)|obrigatorio|Estudante que irá realizar a prova|
-
-<a name="group_test">**GroupTest -> Test**</a>:
-
-|Atributo|Tipo|Caracteristica|Descrição|
-|--------|----|--------------|---------|
-|group|[Group](#group)|obrigatorio|Grupo na qual a prova pertence|
-
-<a name="pratical_test">**PraticalTest -> Test**</a>:
-
-|Atributo|Tipo|Caracteristica|Descrição|
-|--------|----|--------------|---------|
-|group|[Group](#group)|obrigatorio|Grupo na qual a prova pertence|
-
-<a name="dashboard">**Dashboard**</a>:
-
-|Atributo|Tipo|Caracteristica|Descrição|
-|--------|----|--------------|---------|
-|individual_test|[IndividualTest](#individual_test)|obrigatorio|Prova individual|
-|group_test|[GroupTest](#group_test)|obrigatorio|Prova em grupo|
-|correct_answers|integer|automatico|Número de respostas corretas da prova|
-|wrong_answers|integer|automatico|Número de respostas incorretas da prova|
-
-<a name="grade">**Grade**</a>:
-
-|Atributo|Tipo|Caracteristica|Descrição|
-|--------|----|--------------|---------|
-|grade|float|obrigatorio|Nota da prova|
-
-<a name="question">**Question**</a>:
-
-|Atributo|Tipo|Caracteristica|Descrição|
-|--------|----|--------------|---------|
-|correct_answer|[Answer](#answer)|obrigatorio|Resposta da questão|
-|answer|string|obrigatorio|Resposta que o usuário ou grupo inseriu|
-|reviews|List<[Review](#review)>|opcional|Recursos que entraram para aquela questão|
-
-<a name="answer">**Answer**</a>:
-
-|Atributo|Tipo|Caracteristica|Descrição|
-|--------|----|--------------|---------|
-|correct|integer|obrigatorio|Resposta da questão|
-|description|string|obrigatorio|Justificativa da resposta|
-
-<a name="review">**Review**</a>:
-
-|Atributo|Tipo|Caracteristica|Descrição|
-|--------|----|--------------|---------|
-|description|string|obrigatorio|Justificativa para a entrada do recurso contra a questão|
-|answer|string|opcional|Resposta para a justificativa|
-
 ## Relacionamentos entre classes
-
-* USER tem CONTACT:
-
-  - Um usuário tem informações de contato, e uma informação de contato pertence a um único usuário
-  - **Cardinalidade**: 1x1
-
-* CONTACT tem ADDRESS:
-
-  - Uma informação de contato tem um único endereço, e um endereço pertence somente a uma informação de contato
-  - **Cardinalidade**: 1x1
-
-* CONTACT tem PHONE:
-
-  - Uma informação de contato tem um único telefone, e um telefone pertence somente a uma informação de contato
-  - **Cardinalidade**: 1x1
 
 * TEACHER ministra DISCIPLINE:
 
   - Um professor ministra várias disciplinas, porém uma disciplina pode pertencer a um único professor.
-  - **Cadinalidade**: 1xn
+  - **Carnalidade**: 1xn
 
-* DISCIPLINE tem MATERIAL:
+* DISCIPLINE tem CLASSROOM:
 
-  - Uma disciplina pode ter vários materias de suporte como pdfs, livros e etc..., e um material pode pertencer a várias disciplinas
-  - **Cardinalidade**: nxm
-
-* DISCIPLINE tem GROUP:
-
-  - Uma disciplina tem vários grupos de alunos, porém um grupo pertecem apenas a uma disciplina
+  - Uma disciplina tem várias turmas, porém uma turma só pertence a uma única disciplina.
   - **Cardinalidade**: 1xn
 
-* GROUP tem HANK:
+* DISCIPLINE tem HALLOFFAME:
+
+  - Uma disciplina apresenta um hall da fama, e um hall da fama pertence a uma única disciplina
+  - **Cardinalidade**: 1x1
+
+* CLASSROOM tem GROUP:
+
+  - Uma turma tem vários grupos de alunos, porém um grupo pertencem apenas a uma turma
+  - **Cardinalidade**: 1xn
+
+* CLASSROOM tem STUDENT:
+
+  - Uma turma tem vários estudantes, e um estudante pertencer a várias turmas de disciplinas diferentes.
+  - **Cardinalidade**: nxm
+
+* CLASSROOM tem TBLSESSION:
+
+ - Uma turma tem várias sessões de TBL, porém uma sessão de TBL pertence a uma única turma.
+ - **Cardinalidade**: 1xn
+
+* GROUP pertence HANK:
 
   - Um grupo pode esta em um rank, e um rank apresenta vários grupos
   - **Cardinalidade**: nx1
 
-* GROUP realiza GROUP_TEST:
-  
-  - Um grupo realiza vários testes em grupo, porém um teste em grupo pertence somente a um único grupo
-  - **Cardinalidade**: 1xn
+* GROUP pertence HALLOFFAME:
 
-* GROUP_TEST tem DASHBOARD:
-  
-  - Uma prova em grupo é gerado um relatorio, e um relatorio pertence a uma prova em grupo
-  - **Cardinalidade**: 1x1
-  
-* GROUP realiza PRATICAL_TEST:
-  
-  - Um grupo realiza várias provas práticas, porém uma prova prática pertence somente a um único grupo
-  - **Cardinalidade**: 1xn
+  - Um grupo pode pertencer ao hall da fama de uma disciplina, e um hall da fama pode ter vários grupos.
+  - **Cardinalidade**: nx1
 
 * GROUP tem STUDENT:
 
   - Um grupo tem vários estudantes, porém um estudante pode pertencer a vários grupos de disciplinas diferentes
-  - **Cardinalidade**: nxm 
-
-* STUDENT realiza INDIVIDUAL_TEST:
-
-  - Um estudante realiza várias provas individuais na disciplina, porém uma prova pertence a um único estudante da disciplina
-  - **Cardinalidade**: 1xn
-
-* INDIVIDUAL_TEST tem DASHBOARD:
-
-  - Uma prova individual é gerado um relatorio, e um relatorio pertence a uma prova individual
-  - **Cardinalidade**: 1x1
-
-* TEST tem GRADE:
-
-  - Uma prova tem uma nota, e uma nota pertence somente a uma prova
-  - **Cardinalidade**: 1x1
-
-* TEST tem QUESTION:
-
-  - Uma prova pode ter várias questões, porém uma questão pertence somente a uma prova
-  - **Cardinalidade**: 1xn
-
-* QUESTION tem ANSWER:
-
-  - Uma questão tem resposta, e uma resposta pertence a uma questão
-  - **Cardinalidade**: 1x1
-
-* QUESTION tem REVIEW:
-
-  - Uma questão poder ter várias apelações, e uma apelação pertence a um questão
-  - **Cardinalidade**: 1xn
+  - **Cardinalidade**: nxm
