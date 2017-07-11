@@ -54,11 +54,9 @@ A partir das informações obtidas, esse modelo conceitual será utilizado para 
   
 |Atributo|Tipo|Caracteristica|Descrição|
 |--------|----|--------------|---------|
-|absent_class|integer|obrigatorio|Faltas que o aluno já teve|
-|group|[Group](#group)|obrigatorio|Grupo na qual o estudante pertence|
-|individual_test|List<[IndividualTest](#individual_test)>|obrigatorio|Lista de provas individuais que o estudante realiza|
+|classes|List<[Classes](#classes)>|opcional|Turmas da disciplina que o aluno participa|
 
-<a name="discipline">**Descipline**</a>:
+<a name="discipline">**Discipline**</a>:
 
 |Atributo|Tipo|Caracteristica|Descrição|
 |--------|----|--------------|---------|
@@ -66,8 +64,14 @@ A partir das informações obtidas, esse modelo conceitual será utilizado para 
 |description|string|opcional|Descrição da disciplina|
 |course|string|obrigatorio|Curso na qual pertence a disciplina|
 |teacher|[User](#user)<[Teacher](#teacher)>|obrigatorio|Professor que ministra a disciplina|
-|materials|List<[Material](#material)>|opcional|Materias de apoio a disciplina|
+|classes|[Classes](#classes)|opcional|Turmas da disciplina|
+
+<a name="classeroom">**ClasseRoom**</a>
+|title|string|obrigatorio|Título da disciplina|
+|discipline|[Discipline](#discipline)|obrigatorio|Disciplina na qual a turma pertence|
 |groups|List<[Group](#group)>|obrigatorio|Grupos que irá participar do TBL|
+|students|[Student](#student)|opcional|Lista de alunos da turma|
+|rank|[Rank](#rank)|obrigatorio|Rank de grupos da turma|
 
 <a name="material">**Material**</a>:
 
@@ -83,7 +87,7 @@ A partir das informações obtidas, esse modelo conceitual será utilizado para 
 |Atributo|Tipo|Caracteristica|Descrição|
 |--------|----|--------------|---------|
 |name|string|obrigatorio|Nome do grupo|
-|discipline|[Discipline](#discipline)|obrigatorio|Disciplina na qual o grupo pertence|
+|group_class|[Group](#group)|obrigatorio|Disciplina na qual o grupo pertence|
 |group_tests|List<[GroupTest](#group_test)>|obrigatorio|Lista de provas teoricas em grupo|
 |pratical_tests|List<[PraticalTest](#pratical_test)>|obrigatorio|Lista de provas práticas em grupo|
 |students|List<[Student](#student)>|obrigatorio|Lista de estudantes que faz parte do grupo|
@@ -94,12 +98,24 @@ A partir das informações obtidas, esse modelo conceitual será utilizado para 
 |--------|----|--------------|---------|
 |groups|List<[Group](#group)>|obrigatorio|Grupos que irão participar do rank|
 
+<a name="tblsession">**TBLSession**</a>
+|Atributo|Tipo|Caracteristica|Descrição|
+|--------|----|--------------|---------|
+|materials|List<[Material](#material)>|obrigatorio|Matérias da sessão de TBL.|
+|exercise|[Exercise](#exercise)|obrigatorio|Lista de exercício da sessão de TBL.|
+|dashboard|[Dashboard](#dashboard)|obrigatorio|Relatória da sessão de TBL.|
+|iRAT|[IndividualTest](#individual_test)|obrigatorio|Teste individual iRAT da sessão de TBL..|
+|gRAT|[GroupTest](#group_test)|obrigatorio|Teste em grupo gRAT da sessão de TBL.|
+|pratical_test|[PraticalTest](#pratical_test)|obrigatorio|Teste prático da sessão de TBL.|
+|peer_review|[PeerReview](#peer_review)|opcional|Avaliação em pares da sessão de TBL.|
+
 <a name="test">**Test**</a>:
 
 |Atributo|Tipo|Caracteristica|Descrição|
 |--------|----|--------------|---------|
+|TBL_session|[TBLSession](#tblsession)|obrigatorio|Sessão de TBL|
 |questions|List<[Question](#question)>|obrigatorio|Lista de perguntas da prova|
-|grade|[Grade](#grade)|opcional|Nota da prova|
+|grade|List<[Grade](#grade)>|opcional|Notas da prova|
 
 <a name="individual_test">**IndividualTest -> Test**</a>:
 
@@ -125,8 +141,8 @@ A partir das informações obtidas, esse modelo conceitual será utilizado para 
 |--------|----|--------------|---------|
 |individual_test|[IndividualTest](#individual_test)|obrigatorio|Prova individual|
 |group_test|[GroupTest](#group_test)|obrigatorio|Prova em grupo|
-|correct_answer|integer|automatico|Número de respostas corretas da prova|
-|wrong_answer|integer|automatico|Número de respostas incorretas da prova|
+|correct_answers|integer|automatico|Número de respostas corretas da prova|
+|wrong_answers|integer|automatico|Número de respostas incorretas da prova|
 
 <a name="grade">**Grade**</a>:
 
@@ -175,7 +191,7 @@ A partir das informações obtidas, esse modelo conceitual será utilizado para 
 
 * TEACHER ministra DISCIPLINE:
 
-  - Um professor ministra várias disciplinas, porém uma disciplina pode pertencer a vários professores.
+  - Um professor ministra várias disciplinas, porém uma disciplina pode pertencer a um único professor.
   - **Cadinalidade**: 1xn
 
 * DISCIPLINE tem MATERIAL:
