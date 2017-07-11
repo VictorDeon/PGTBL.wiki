@@ -1,6 +1,6 @@
 ## Definição:
 
-Um diagrama de classe UML descreve o objeto e informações de estruturas usadas pelo seu aplicativo, internamente e comunicação com seus usuários. Ele descreve as informações sem referência a qualquer implementação específica.[1](https://msdn.microsoft.com/pt-br/library/dd409437.aspx)
+Um diagrama de classe UML descreve o objeto e informações de estruturas usadas pelo seu aplicativo, internamente e comunicação com seus usuários. Ele descreve as informações sem referência a qualquer implementação específica.[[1](https://msdn.microsoft.com/pt-br/library/dd409437.aspx)]
 
 **Observação**: Os diagramas abaixo vão ser criados ao longo do projeto.
 
