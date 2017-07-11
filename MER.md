@@ -102,6 +102,7 @@ A partir das informações obtidas, esse modelo conceitual será utilizado para 
 |groups|List<[Group](#group)>|obrigatorio|Grupos que irão participar do rank|
 
 <a name="tblsession">**TBLSession**</a>
+
 |Atributo|Tipo|Caracteristica|Descrição|
 |--------|----|--------------|---------|
 |materials|List<[Material](#material)>|obrigatorio|Matérias da sessão de TBL.|
