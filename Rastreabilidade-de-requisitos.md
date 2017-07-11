@@ -1,7 +1,7 @@
 ## Sumário
 
 1. <a href="#introducao">Introdução.</a>
-1. <a href="#portifolio">Nível de portifolio.</a>
+1. <a href="#portifolio">Nível de portfolio.</a>
 1. <a href="#programa">Nível de programa.</a>
 1. <a href="#time">Nível de time</a>
 1. <a href="#rastreabilidade">Rastreabilidade</a>
@@ -9,12 +9,12 @@
 <a name="introducao" /></a>
 ## 1. Introdução
 
-O processo utilizado foi baseado no SAFe com várias adaptações pessoais, o SAFe é separado em 3 níveis: Portifolio, Programa e Time.
+O processo utilizado foi baseado no SAFe com várias adaptações pessoais, o SAFe é separado em 3 níveis: Portfólio, Programa e Time.
 
 <a name="portifolio" /></a>
-## 2. Nível de Portifolio
+## 2. Nível de Portfolio
 
-O Portfolio é o mais alto nível nível no SAFe, nesta etapa do trabalho o nível de portfólio é evidenciado pelas seguintes atividades, que são as etapas básicas da engenharia de requisitos:
+O Portfólio é o mais alto nível nível no SAFe, nesta etapa do trabalho o nível de portfólio é evidenciado pelas seguintes atividades, que são as etapas básicas da engenharia de requisitos:
 
 * Elicitação
 * Modelagem
@@ -112,3 +112,5 @@ Em construção...
 Em construção...
 
 ### [EP13: Home page](../issues/67)
+
+![1](https://user-images.githubusercontent.com/14116020/28046311-2bb2575e-65b9-11e7-9304-893ba245fb83.png)
