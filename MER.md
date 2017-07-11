@@ -65,7 +65,7 @@ A partir das informações obtidas, esse modelo conceitual será utilizado para 
 |classes|List<[ClassRoom](#classroom)>|opcional|Turmas da disciplina|
 |hall_of_fame|[HallOfFame](#halloffame)|opcional|Hall da fama da disciplina|
 
-<a name="classeroom">**ClasseRoom**</a>
+<a name="classroom">**ClasseRoom**</a>
 
 |Atributo|Tipo|Caracteristica|Descrição|
 |--------|----|--------------|---------|
@@ -93,7 +93,7 @@ A partir das informações obtidas, esse modelo conceitual será utilizado para 
 |groups|List<[Group](#group)>|obrigatório|Grupos que irão participar do rank|
 |classroom|[ClassRoom](#classroom)|opcional|Turmas da disciplina|
 
-<a name="halloffame">**HallofFame**</a>:
+<a name="halloffame">**HALLOFFAME**</a>:
 
 |Atributo|Tipo|Caracteristica|Descrição|
 |--------|----|--------------|---------|
@@ -141,8 +141,8 @@ A partir das informações obtidas, esse modelo conceitual será utilizado para 
 
 * CLASSROOM tem TBLSESSION:
 
- - Uma turma tem várias sessões de TBL, porém uma sessão de TBL pertence a uma única turma.
- - **Cardinalidade**: 1xn
+  - Uma turma tem várias sessões de TBL, porém uma sessão de TBL pertence a uma única turma.
+  - **Cardinalidade**: 1xn
 
 * GROUP pertence HANK:
 
