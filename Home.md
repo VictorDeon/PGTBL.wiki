@@ -61,7 +61,6 @@ Os documentos abaixos são de leitura obrigatória para quem irá contribuir com
   - [[Canvas de projeto]]: Uma visão simplificada do projeto.
   - [[Cenários]]: Mostra os principais cenários que a pessoa que irá usar o software irá passar.
   - [[Framework i*]]: Diagrama dos cenários, exemplificando as dependências entre um e outro através do modelo SD e o fluxo dentro do software através do modelo SR.
-  - [[Diagrama de Sequência]]: Exemplifica em alto nível o fluxo de atividades no uso do software.
   - [[Framework NFR]]: Diagrama dos principais características não funcionais do software.
   - [[Sitemap]]: Dará um mapeamento do site em alto nível
   - [[Wireframe]]: Basicamente é um protótipo de baixa fidelidade, não há preocupação com o design, apenas com o formato e componentes de cada página.
