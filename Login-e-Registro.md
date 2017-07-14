@@ -6,9 +6,9 @@
 <a name="login"></a>
 ## 1. Login
 
-![authentication_login](https://user-images.githubusercontent.com/14116020/28054652-2c371308-65ec-11e7-818e-3c2ff87efdec.png)
+![login](https://user-images.githubusercontent.com/14116020/28232891-85d5c884-68c9-11e7-841b-8d7e15372f7f.png)
 
 <a name="registro"></a>
 ## 2. Registro
 
-![authentication_register](https://user-images.githubusercontent.com/14116020/28054654-2f671e9c-65ec-11e7-83c1-4ebd38255fb3.png)
+![signin](https://user-images.githubusercontent.com/14116020/28232893-8786e74e-68c9-11e7-9714-8ed6928fc309.png)
