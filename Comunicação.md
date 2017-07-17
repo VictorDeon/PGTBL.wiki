@@ -58,6 +58,6 @@ Como especificado, o meio de comunicação da equipe se da por meio do whatsapp 
 ## 6. Reuniões e Dojos
 
 |Atividade|Meio|Dia|Horário|Local|Membros presentes|
-|:-------:|:--:|:--------:|:-----:|:----|
+|:--------|:--:|:-:|:-----:|:----|:----------------|
 |Elicitação de requisitos com o cliente e apresentação do projeto|Presencial|10/07/2017|14h|FGA|Victor Arnaud e Cristiane Soares Ramos|
 |Validação do protótipo e reunião com o cliente|Presencial|07/08/2017|13h|FGA|Victor Arnaud e Cristiane Soares Ramos|
