@@ -6,6 +6,7 @@
 |:--:|:----:|:--------|:----------|
 |04/07/2017|0.1.0|Iniciando plano de comunicação|[Victor Arnaud](https://github.com/VictorArnaud)|
 |04/07/2017|1.0.0|Finalizando a primeira versão do documento|[Victor Arnaud](https://github.com/VictorArnaud)|
+|17/07/2017|1.1.0|Inserindo tabela de reuniões|[Victor Arnaud](https://github.com/VictorArnaud)|
 
 ## Sumário
 
@@ -14,6 +15,7 @@
 1. <a href="#ferramentas">Ferramentas utilizadas para comunicação.</a>
 1. <a href="#estrategia">Estratégia de comunicação.</a>
 1. <a href="#comunicacao">Comunicação interna.</a>
+1. <a href="#reunioes">Reuniões e Dojos.</a>
 
 <a name="objetivo" /></a>
 ## 1. Objetivo
@@ -52,3 +54,10 @@ Como especificado, o meio de comunicação da equipe se da por meio do whatsapp 
 |Avisos rápidos|Whatsapp|Sob demanda|N/A|N/A|
 |Elicitação de requisitos|Presencial|Sob demanda|Sob demanda|FGA|
 
+<a name="reunioes" /></a>
+## 6. Reuniões e Dojos
+
+|Atividade|Meio|Dia|Horário|Local|Membros presentes|
+|:-------:|:--:|:--------:|:-----:|:----|
+|Elicitação de requisitos com o cliente e apresentação do projeto|Presencial|10/07/2017|14h|FGA|Victor Arnaud e Cristiane Soares Ramos|
+|Validação do protótipo e reunião com o cliente|Presencial|07/08/2017|13h|FGA|Victor Arnaud e Cristiane Soares Ramos|
