@@ -63,7 +63,6 @@ Os documentos abaixos são de leitura obrigatória para quem irá contribuir com
   - [[Framework i*]]: Diagrama dos cenários, exemplificando as dependências entre um e outro através do modelo SD e o fluxo dentro do software através do modelo SR.
   - [[Framework NFR]]: Diagrama dos principais características não funcionais do software.
   - [[Sitemap]]: Dará um mapeamento do site em alto nível
-  - [[Wireframe]]: Basicamente é um protótipo de baixa fidelidade, não há preocupação com o design, apenas com o formato e componentes de cada página.
   - [[Protótipo]]: Aqui ficará o link e algumas fotos do protótipo de alta fidelidade.
   - [[Storyboards]]: Uma pequena história em quadrinhos do uso do software em uma instituição de ensino
 
