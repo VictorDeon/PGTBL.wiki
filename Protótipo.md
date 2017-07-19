@@ -12,8 +12,10 @@ Criação do protótipo reutilizável de alta fidelidade utilizando HTML/CSS, JA
 
 O protótipo se encontra no repositório: https://github.com/TeamBasedLearning/Prototype
 
+Os wireframes foram criados no papel e não será documentado já que seu uso só serve de base para criação do protótipo.
+
 ## Como usar:
 
 * Baixe o repositório
 
-* Vai no arquivo prototype.html e abra ele com o navegador firefox ou google chrome.
+* Vai no arquivo home.html e abra ele com o navegador firefox ou google chrome.
