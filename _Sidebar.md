@@ -26,7 +26,6 @@
 
 * [Kanban](https://github.com/TeamBasedLearning/Backend/projects/1)
 * [[Sitemap]]
-* [[Wireframe]]
 * [[Protótipo]]
 * [[Storyboards]]
 
