@@ -4,9 +4,10 @@
 
 |Data|Versão|Descrição|Responsavel|
 |:--:|:----:|:--------|:----------|
-|04/07/2016|0.1.0|Iniciando documento|[Victor Arnaud](https://github.com/VictorArnaud)|
-|04/07/2016|1.0.0|Finalizando a primeira versão do documento|[Victor Arnaud](https://github.com/VictorArnaud)|
-|05/07/2016|1.1.0|Adicionando o estilo dos commits na política de branchs|[Victor Arnaud](https://github.com/VictorArnaud)|
+|04/07/2017|0.1.0|Iniciando documento|[Victor Arnaud](https://github.com/VictorArnaud)|
+|04/07/2017|1.0.0|Finalizando a primeira versão do documento|[Victor Arnaud](https://github.com/VictorArnaud)|
+|05/07/2017|1.1.0|Adicionando o estilo dos commits na política de branchs|[Victor Arnaud](https://github.com/VictorArnaud)|
+|22/07/2017|1.2.0|Trocando o docker pelo vagrant por enquanto|[Victor Arnaud](https://github.com/VictorArnaud)|
 
 ## Sumário
 
@@ -38,7 +39,7 @@ Ocorrendo essa integração frequente, é possível visualizar problemas na inte
 |Travis CI|Ferramenta responsável por realizar a integração contínua das funcionalidades realizadas|
 |Coveralls|Ferramenta para cobertura de testes|
 |Codeclimate|Ferramenta de análise estática de código, usado para coletar métricas e melhorar a qualidade do código|
-|Docker|Ferramenta responsável por criar um ambiente de teste e produção|
+|Vagrant|Ferramenta responsável por criar um ambiente de teste e produção|
 |GULP|Ferramenta para automatização de build do frontend|
 |SASS|Pré processador de CSS, deixa o css mais organizado e limpo para manutenção|
 |Heroku|Ferramenta inicial para deploy da aplicação|
