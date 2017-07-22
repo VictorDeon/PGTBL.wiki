@@ -55,6 +55,6 @@ A milestone correspondente a esta sprint se encontra [aqui](../milestone/1).
 * :worried: - Não conheço a tecnologia ainda.
 * :trollface: - Desisti da tecnologia.
 
-|Nome/Tecnologia|Python|Django|Django Rest Framework|Pytest|Angular4|NativeScript|Jasmine|Docker|TravisCI|Heroku|AWS|Bootstrap|Gulp|SASS|
+|Nome/Tecnologia|Python|Django|Django Rest Framework|Pytest|Angular4|NativeScript|Jasmine|Vagrant|TravisCI|Heroku|AWS|Bootstrap|Gulp|SASS|
 |:--------------|-|-|-|-|-|-|-|-|-|-|-|-|-|-|
-|Victor Arnaud|:relieved:|:neutral_face:|:confused:|:confused:|:confused:|:worried:|:worried:|:confused:|:neutral_face:|:neutral_face:|:confused:|:relieved:|:worried:|:worried:|
+|Victor Arnaud|:relieved:|:neutral_face:|:confused:|:confused:|:neutral_face:|:worried:|:worried:|:confused:|:neutral_face:|:neutral_face:|:confused:|:relieved:|:worried:|:worried:|
