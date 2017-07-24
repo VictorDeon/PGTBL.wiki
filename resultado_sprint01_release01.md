@@ -93,9 +93,9 @@ IMAGEM DO CHURN
 * :worried: - Não conheço a tecnologia ainda.
 * :trollface: - Desisti da tecnologia.
 
-|Nome/Tecnologia|Python|Django|Django Rest Framework|Pytest|Angular4|NativeScript|Jasmine|Docker|TravisCI|Heroku|AWS|Bootstrap|Gulp|SASS|
-|:--------------|-|-|-|-|-|-|-|-|-|-|-|-|-|-|
-|Victor Arnaud|||||||||||||||
+|Nome/Tecnologia|Python|Django|Django Rest Framework|Pytest|Angular4|NativeScript|Jasmine|Vagrant|docker|TravisCI|Heroku|AWS|Bootstrap|Gulp|LESS|
+|:--------------|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|
+|Victor Arnaud||||||||||||||||
 
 <a name="relatorios" /></a>
 ## 7. Relatórios
