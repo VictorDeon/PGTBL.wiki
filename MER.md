@@ -28,19 +28,18 @@ A partir das informações obtidas, esse modelo conceitual será utilizado para 
 
 <a name="user">**User**</a>:
 
-|Atributo|Tipo|Caracteristica|Descrição|
+|Atributo|Tipo|Característica|Descrição|
 |--------|----|--------------|---------|
-|name|string|obrigatório|Nome do usuário|
-|username|integer|obrigatório|Matrícula do aluno ou identificador do professor|
-|last_login|date|automatico|Ultimo momento que o usuário logou|
-|created_at|date|automatico|Data de criação da conta|
-|university|string|obrigatório|Universidade do usuário|
-|email|string|obrigatório|Email do usuario|
-|is_active|boolean|obrigatório|Verifica se o usuário está logado|
+|email|string|obrigatório|Email que será usado como username do usuário|
+|name|string|obrigatório|Nome completo do usuário|
+|institution|string|obrigatório|Universidade ou Escola que o usuário está inserido|
+|photo|image|opcional|Foto do usuário|
+|is_active|boolean|obrigatório|Verifica se o usuário está ativo no sistema|
 |is_staff|boolean|obrigatório|Verifica se o usuário é super administrador|
-|is_teacher|boolean|obrigatório|Verifica se o usuário é professor|
-|is_student|boolean|obrigatório|Verifica se o usuário é aluno|
-|photo|image|opcional|Imagem do usuario|
+|is_teacher|boolean|obrigatório|Verifica se o usuário é professor ou aluno|
+|last_login|date|automático|Ultimo momento que o usuário logou|
+|created_at|date|automático|Data de criação da conta|
+|updated_at|date|automático|Data de modificação da informações da conta|
 
 <a name="teacher">**Teacher -> User**</a>:
 
