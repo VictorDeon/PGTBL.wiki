@@ -39,9 +39,9 @@ Ocorrendo essa integração frequente, é possível visualizar problemas na inte
 |Travis CI|Ferramenta responsável por realizar a integração contínua das funcionalidades realizadas|
 |Coveralls|Ferramenta para cobertura de testes|
 |Codeclimate|Ferramenta de análise estática de código, usado para coletar métricas e melhorar a qualidade do código|
-|Vagrant|Ferramenta responsável por criar um ambiente de teste e produção|
+|Vagrant e Docker|Ferramentas responsáveis por criar um ambientes de teste e produção|
 |GULP|Ferramenta para automatização de build do frontend|
-|SASS|Pré processador de CSS, deixa o css mais organizado e limpo para manutenção|
+|LESS|Pré processador de CSS, deixa o css mais organizado e limpo para manutenção|
 |Heroku|Ferramenta inicial para deploy da aplicação|
 |AWS|Ferramenta final para deploy da aplicação|
 
