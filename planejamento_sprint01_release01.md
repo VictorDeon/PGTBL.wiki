@@ -57,4 +57,4 @@ A milestone correspondente a esta sprint se encontra [aqui](../milestone/1).
 
 |Nome/Tecnologia|Python|Django|Django Rest Framework|Pytest|Angular4|NativeScript|Jasmine|Vagrant|docker|TravisCI|Heroku|AWS|Bootstrap|Gulp|LESS|
 |:--------------|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|
-|Victor Arnaud|:relieved:|:neutral_face:|:confused:|:confused:|:confused:|:worried:|:worried:|:neutral_fase:|:neutral_face:|:neutral_face:|:neutral_fase:|:worried:|:relieved:|:worried:|:worried:|
+|Victor Arnaud|:relieved:|:neutral_face:|:confused:|:confused:|:confused:|:worried:|:worried:|:neutral_face:|:neutral_face:|:neutral_face:|:neutral_face:|:worried:|:relieved:|:worried:|:worried:|
