@@ -36,7 +36,7 @@ A camada de servidor será nosso [Backend](https://github.com/TeamBasedLearning/
 
 ![backend_package](https://user-images.githubusercontent.com/14116020/28756659-0bc58d4a-7549-11e7-823e-0532df6f953e.png)
 
-Os pacotes do app:
+Os pacotes dos apps:
 
 * **model**: faz interface com o banco de dados, é responsável por leitura, validação e escrita de dados no banco de dados.
 * **view**: contém a camada lógica do sistema e a comunicação com a API por meio de rotas.
