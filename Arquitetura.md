@@ -34,20 +34,20 @@ A camada de servidor será nosso [Backend](https://github.com/TeamBasedLearning/
 
 #### 2.2.1 Pacotes Significativos do Ponto de Vista da Arquitetura
 
-![backend_package](https://user-images.githubusercontent.com/14116020/27895834-08b8d578-61ec-11e7-9fe7-5ff4e40957dc.png)
+![backend_package](https://user-images.githubusercontent.com/14116020/28756659-0bc58d4a-7549-11e7-823e-0532df6f953e.png)
 
 Os pacotes do backend significativos são:
 
-* **model**: faz interface com o banco de dados, é responsável por leitura, validação e escrita de dados.
-* **view**: contém a camada lógica do sistema e a comunicação com a API.
+* **model**: faz interface com o banco de dados, é responsável por leitura, validação e escrita de dados no banco de dados.
+* **view**: contém a camada lógica do sistema e a comunicação com a API por meio de rotas.
 * **serializers**: contém a transformação dos dados da model em objetos serializáveis pela API, no caso JSON
 * **urls**: São as rotas onde ficará disponível cada modela da API no navegador
 * **admin**: contém a instância da modelo que fará parte do sistema de administração do django, lá pode-se fazer CRUD das models.
 * **app**: arquivo que contém informações da aplicação do django.
 * **tests**: contém os testes unitários feitos no sistema.
-* **factories**: contém as fábricas de objetos do sistema.
-* **__init__**: É o arquivo que define que sua pasta é um pacote python
+* **__init__**: É o arquivo que define que sua pasta é um pacote python.
 * **migrations**: pasta com todas as migrações das modelos para o banco, são os SQLs.
+* **locale**: Pasta que irá ter toda a tradução do software para pt-BR
 
 ### 2.3 Modelo
 
