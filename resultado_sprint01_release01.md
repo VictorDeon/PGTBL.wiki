@@ -38,9 +38,9 @@ O burndown indica a frequência de trabalho da equipe durante a sprint.
 
 Na coluna vertical, é indicado o número total de pontos planejados para aquela sprint e na coluna horizontal as datas contidas no intervalo da duração da sprint.
 
-A linha azul indica os pontos planejados, é decrescente de forma constante e indica que idealmente os pontos devem diminuir gradativamente e constantemente ao passar da sprint.
+A linha cinza indica os pontos planejados, é decrescente de forma constante e indica que idealmente os pontos devem diminuir gradativamente e constantemente ao passar da sprint.
 
-A linha vermelha representa o progresso real da equipe, ou seja, a quantidade de pontos concluído e o período da conclusão.
+A linha azul representa o progresso real da equipe, ou seja, a quantidade de pontos concluído e o período da conclusão.
 
 Esse indicador auxilia a equipe à observar a constância dos pontos concluídos e portanto melhorar nas próximas sprints fazendo com que o sistema receba um incremento com uma alta frequência.
 
@@ -64,31 +64,94 @@ IMAGEM DO VELOCITY
 
 |Pontos Positivos|Pontos Negativos|Pontos de melhoria|
 |:---------------|:---------------|:-----------------|
+|Tempo para estudo da tecnologia e desenvolvimento|Não domínio sobre as tecnologias gerando bastante tempo de estudo para realizar o projeto|Estudar a tecnologia do frontend angular4|
+|Documentação quase completa|Não realização do frontend pela falta de conhecimento da tecnologia angular4|Aprofundar e melhorar progressivamente a qualidade do código apesar de que de acordo com as métricas ela está ótima|
+|Todos os possíveis casos de testes feitos|Documentação gerou constantes mudanças ao longo da sprint|Melhorar o diagrama de classe e gerar mais diagramas UML e ferramentas de UX.|
+|Protótipo de alta fidelidade da sprint feito e reutilizável|||
 
 <a name="revisao" /></a>
 ## 6. Revisão da sprint
 
+FAZER FEEDBACK COM OS STAKEHOLDERS
 
 <a name="metricas" /></a>
 ## 7. Métricas coletadas
 
-### 7.1 GPA e Quantidade de issues
+### 7.1 Qualidade do projeto
 
-IMAGEM DO GPA
+Qualidade geral do projeto e sua nota de certificação. Vai de A (ótimo) até F (péssimo)
 
-### 7.2 Complexidade ciclomática
+![certification](https://user-images.githubusercontent.com/14116020/28756928-f3edd7d0-754e-11e7-9b6b-f18e3f561d04.png)
 
-IMAGEM DO CYCLO
+Qualidade de cada arquivo ao longo do tempo em cada commit. Vai de A (ótimo) até F (péssimo)
 
-### 7.3 Cobertura de Código
+![quality](https://user-images.githubusercontent.com/14116020/28757183-b10c93de-7553-11e7-8dc5-64fcd9224750.png)
 
-IMAGEM DA COBERTURA DE CÓDIGO
+![file1](https://user-images.githubusercontent.com/14116020/28757234-8af886c0-7554-11e7-8db0-3a453278151b.png)
+![file2](https://user-images.githubusercontent.com/14116020/28757235-8cf9d712-7554-11e7-98da-f7f25c38e08a.png)
 
-### 7.4 CHURN
+### 7.1 Quantidade de issues por categoria
 
-IMAGEM DO CHURN
+Evolução do número de issues ao longo do tempo. Cada linha representa quantas issues Codacy detectou por categoria e como eles se envolveram em commits recentes, as categorias que se mantiverem 100% não aparece no gráfico, pois não há issues nessa categoria. Quanto mais baixo os valores melhores.
 
-### 7.5 Conhecimento
+* **Erro Prone** - Código que pode se comportar anormalmente na produção
+* **Code Complexity** - Código complexo a ser simplificado
+* **Code Style**: - Regras para especificar um padrão de codificação
+* **Unused Code** - código inoperante que pode ser removido
+* **Security**: - Problemas de segurança que devem ser abordados
+* **Compatibility**: - Garante compatibilidade com versões anteriores do seu código
+* **Documentation**: - Verificações básicas da documentação
+* **Performance**: - Problemas que podem ter um impacto no desempenho em seu código
+
+![issues](https://user-images.githubusercontent.com/14116020/28756999-79e6ee34-7550-11e7-8a53-f5fc601be06d.png)
+
+### 7.2 Níves de gravidade em issues
+
+Evolução da gravidade das issues ao longo do tempo. Cada seção representa a porcentagem de avisos(warning), informações(info) e erros(error) que Codacy detectou.
+
+* **Info** - O tipo de problema mais baixo aparecerá como azul; Documentação e algum estilo de código são mostrados desta maneira;
+* **Warning** - Você deve ter cuidado com estes, eles são baseados em padrões de código e convenções;
+* **Error** - Tire seu tempo para corrigir isso, embora o código possa ser executado, esses problemas mostram um código que é muito suscetível a problemas. Esses erros são propensos a erros e / ou podem ter problemas sérios em relação à segurança e compatibilidade.
+
+![severity](https://user-images.githubusercontent.com/14116020/28757006-951edab8-7550-11e7-8e37-6f588c7c166d.png)
+
+### 7.3 CHURN e Complexidade Ciclomatica
+
+Churn representa o número de vezes que cada arquivo foi alterado no git. Quando associamos esse valor à complexidade de um arquivo, podemos detectar **hotspots**(pontos que merecem atenção) nos projetos. Os arquivos que aparecem no canto superior direito (alta complexidade e alta churn) indicam um problema de manutenção e provavelmente precisam ser refatorados.
+
+![complexy](https://user-images.githubusercontent.com/14116020/28757121-a9302294-7552-11e7-948f-69809fde96c1.png)
+
+### 7.4 Cobertura de Código
+
+Evolução da cobertura de código do software ao longo do tempo.
+
+![coverage1](https://user-images.githubusercontent.com/14116020/28757190-dc339076-7553-11e7-81b8-8a969d5439bb.png)
+
+![coverage2](https://user-images.githubusercontent.com/14116020/28757192-ddda7502-7553-11e7-8b66-0815b1446f38.png)
+
+### 7.5 Segurança
+
+* **Auth**: A autenticação está presente em quase todos os aplicativos da web hoje em dia.
+* **CSRF**: Cross-Site Request Forgery (CSRF) é um ataque que obriga um usuário final a executar ações indesejadas em um aplicativo web no qual eles estão atualmente autenticados.
+* **Command Injection**: A injeção de comando é um ataque em que o objetivo é a execução de comandos arbitrários no sistema operacional host.
+* **Cookies**: Um cookie HTTP é um pequeno pedaço de dados enviado de um site e armazenado no computador do usuário pelo navegador enquanto o usuário está navegando.
+* **Cryptography**: Cryptography é uma técnica de segurança amplamente utilizada e existem várias funções criptográficas, mas nem todas elas são seguras.
+* **DoS**: O ataque de Negação de Serviço (DoS) está focado em tornar um recurso (site, aplicativo, servidor) indisponível para o propósito que foi projetado.
+* **File Access**: Um invasor pode usar caminhos especiais para acessar arquivos que não devem estar acessíveis.
+* **HTTP**: Os cabeçalhos HTTP são um vetor de ataque comum para usuários malignos.
+* **Input validation**: A entrada não validada pode originar ataques de Injeção SQL, por exemplo.
+* **Insecure modules/libraries**: Considere possíveis implicações de segurança associadas a alguns módulos.
+* **Mass assignment**: A atribuição de massa é uma característica do Rails que permite que um aplicativo crie um registro a partir dos valores de um hash.
+* **Other**: Outros problemas de segurança específicos da linguagem de programação.
+* **Regex**: O Regex pode ser usado em um ataque de Negação de Serviço, que explora o fato de que a maioria das implementações de Expressão Regular podem atingir situações de computação pesada que os fazem funcionar muito devagar (exponencialmente relacionado ao tamanho da entrada).
+* **Routes**: Rotas mal configuradas podem dar acesso não desejado a um invasor.
+* **SQL Injection**: Um ataque de injeção SQL consiste em inserção ou "injeção" de uma consulta SQL através dos dados de entrada do cliente para o aplicativo.
+* **SSL**: Simplesmente usar SSL não é suficiente para garantir que os dados que você está enviando são seguros. Os ataques do homem no meio são bem conhecidos e amplamente utilizados.
+* **XSS**: O XSS permite que os invasores injetem scripts do lado do cliente em páginas da Web vistas por outros usuários.
+
+![security](https://user-images.githubusercontent.com/14116020/28757154-58267ee2-7553-11e7-83ab-61af84d128e2.png)
+
+### 7.6 Conhecimento
 
 * :sunglasses: - Tenho domínio sobre a tecnologia.
 * :relieved: - Tenho conhecimento da tecnologia e estou confiante.
@@ -106,8 +169,7 @@ IMAGEM DO CHURN
 
 ### 8.1 Tempo
 
-|Ajustes no cronograma|Impactor|Medida tomada|
-|---------------------|--------|-------------|
+Não houve ajuste no cronograma.
 
 ### 8.2 Escopo
 
@@ -118,8 +180,3 @@ IMAGEM DO CHURN
 
 |Riscos ocorridos|Impacto|Estratégia de controle|Resultado|
 |:---------------|-------|----------------------|---------|
-
-### 8.4 Custos e aquisições
-
-|Item adquirido|Necessidade/Finalidade|Valor(R$)|Quantidade|Total(R$)|Fornecedor|
-|:------------:|:--------------------:|:-------:|:--------:|:-------:|:--------:|
