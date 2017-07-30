@@ -8,14 +8,6 @@ A partir das informações obtidas, esse modelo conceitual será utilizado para 
 
 ## Entidades e Atributos
 
-<a name="feature">**Feature**</a>
-
-|Atributo|Tipo|Caracteristica|Descrição|
-|--------|----|--------------|---------|
-|title|string|obrigatório|Título da notícia|
-|description|string|obrigatório|corpo da notícia|
-|link|Link|opcional|Link da notícia|
-
 <a name="news">**News**</a>
 
 |Atributo|Tipo|Caracteristica|Descrição|
@@ -32,7 +24,8 @@ A partir das informações obtidas, esse modelo conceitual será utilizado para 
 |--------|----|--------------|---------|
 |email|string|obrigatório|Email que será usado como username do usuário|
 |name|string|obrigatório|Nome completo do usuário|
-|institution|string|obrigatório|Universidade ou Escola que o usuário está inserido|
+|institution|string|opcional|Universidade ou Escola que o usuário está inserido|
+|course|string|opcional|Curso da universidade ou período escolar|
 |photo|image|opcional|Foto do usuário|
 |is_active|boolean|obrigatório|Verifica se o usuário está ativo no sistema|
 |is_staff|boolean|obrigatório|Verifica se o usuário é super administrador|
@@ -43,19 +36,19 @@ A partir das informações obtidas, esse modelo conceitual será utilizado para 
 
 <a name="teacher">**Teacher -> User**</a>:
 
-|Atributo|Tipo|Caracteristica|Descrição|
+|Atributo|Tipo|Característica|Descrição|
 |--------|----|--------------|---------|
 |disciplines|List<[Discipline](#discipline)>|opcional|Disciplinas que o professor ministra|
 
 <a name="student">**Student -> User**</a>:
  
-|Atributo|Tipo|Caracteristica|Descrição|
+|Atributo|Tipo|Característica|Descrição|
 |--------|----|--------------|---------|
 |classes|List<[ClassRoom](#classroom)>|opcional|Turmas da disciplina que o aluno participa|
 
 <a name="discipline">**Discipline**</a>:
 
-|Atributo|Tipo|Caracteristica|Descrição|
+|Atributo|Tipo|Característica|Descrição|
 |--------|----|--------------|---------|
 |title|string|obrigatório|Título da disciplina|
 |description|string|opcional|Descrição da disciplina|
@@ -66,7 +59,7 @@ A partir das informações obtidas, esse modelo conceitual será utilizado para 
 
 <a name="classroom">**ClasseRoom**</a>
 
-|Atributo|Tipo|Caracteristica|Descrição|
+|Atributo|Tipo|Característica|Descrição|
 |--------|----|--------------|---------|
 |title|string|obrigatório|Título da disciplina|
 |password|string|obrigatório|Senha de acesso a turma|
@@ -78,7 +71,7 @@ A partir das informações obtidas, esse modelo conceitual será utilizado para 
 
 <a name="group">**Group**</a>:
 
-|Atributo|Tipo|Caracteristica|Descrição|
+|Atributo|Tipo|Característica|Descrição|
 |--------|----|--------------|---------|
 |name|string|obrigatório|Nome do grupo|
 |group_class|[Group](#group)|obrigatório|Disciplina na qual o grupo pertence|
@@ -87,21 +80,21 @@ A partir das informações obtidas, esse modelo conceitual será utilizado para 
 
 <a name="rank">**Rank**</a>:
 
-|Atributo|Tipo|Caracteristica|Descrição|
+|Atributo|Tipo|Característica|Descrição|
 |--------|----|--------------|---------|
 |groups|List<[Group](#group)>|obrigatório|Grupos que irão participar do rank|
 |classroom|[ClassRoom](#classroom)|opcional|Turmas da disciplina|
 
 <a name="halloffame">**HALLOFFAME**</a>:
 
-|Atributo|Tipo|Caracteristica|Descrição|
+|Atributo|Tipo|Característica|Descrição|
 |--------|----|--------------|---------|
 |groups|List<[Group](#group)>|obrigatório|Grupos 1° colocados dos semestres anteriores|
 |discipline|[Discipline](#discipline)|obrigatório|Disciplina na qual o hall of fame pertence|
 
 <a name="tblsession">**TBLSession**</a>
 
-|Atributo|Tipo|Caracteristica|Descrição|
+|Atributo|Tipo|Característica|Descrição|
 |--------|----|--------------|---------|
 |materials|List<[Material](#material)>|obrigatório|Matérias da sessão de TBL.|
 |exercise|[Exercise](#exercise)|obrigatório|Lista de exercício da sessão de TBL.|
