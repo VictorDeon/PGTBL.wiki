@@ -36,7 +36,7 @@ A camada de servidor será nosso [Backend](https://github.com/TeamBasedLearning/
 
 ![backend_package](https://user-images.githubusercontent.com/14116020/28756659-0bc58d4a-7549-11e7-823e-0532df6f953e.png)
 
-Os pacotes do backend significativos são:
+Os pacotes do app:
 
 * **model**: faz interface com o banco de dados, é responsável por leitura, validação e escrita de dados no banco de dados.
 * **view**: contém a camada lógica do sistema e a comunicação com a API por meio de rotas.
@@ -47,7 +47,25 @@ Os pacotes do backend significativos são:
 * **tests**: contém os testes unitários feitos no sistema.
 * **__init__**: É o arquivo que define que sua pasta é um pacote python.
 * **migrations**: pasta com todas as migrações das modelos para o banco, são os SQLs.
-* **locale**: Pasta que irá ter toda a tradução do software para pt-BR
+* **locale**: Pasta que irá ter toda a tradução do software para pt-BR.
+
+Os pacotes do projeto settings:
+
+* **settings**: São as configurações gerais do software com implementação para produção.
+* **local_settings**: São configurações do software para ambiente de desenvolvimento, sobrescrevendo algumas configurações do settings quando usando para desenvolvimento.
+* **urls**: Arquivo que terá o mapeamento de rotas de todo o projeto com todas as aplicações.
+* **wsgi**: Arquivo usado para deploy do projeto.
+
+Os pacotes gerais do projeto tbl:
+
+* **Vagrantfile**: Arquivo que gerencia a máquina virtual de desenvolvimento, criado para desenvolvedores que queiram desenvolver em sistemas operacionais diferentes do Linux, como Windows ou Mac, precisa ter o [Vagrant](https://www.vagrantup.com/docs/installation/) instalado.
+* **Dockerfile**: Arquivo que gerencia o container de deploy da aplicação tbl.
+* **docker-compose**: Arquivo que gerencia todos os containers de deploy da aplicação.
+* **.travis**: Arquivo que gerencia a entrega continua da aplicação através da ferramenta Travis CI no github.
+* **conftest**: Arquivo que faz o django utilizar o pytest para rodar seus testes.
+* **Makefile**: Arquivo de atalhos para comandos muito usados pelos desenvolvedores.
+* **requirements**: Arquivos para instalar dependências da aplicação através do comando ```pip3 install -r requirements.txt``` para ambiente de deploy e ```pip3 install -r requirements-dev.txt``` para ambiente de desenvolvimento.
+* **manage**: Arquivo de configuração geral do django.
 
 ### 2.3 Modelo
 
