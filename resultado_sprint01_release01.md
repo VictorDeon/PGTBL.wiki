@@ -13,7 +13,7 @@
 <a name="relato" /></a>
 ## 1. Relato da Sprint
 
-O foco principal da sprint 01 foi dar o pontapé inicial no projeto e tinha como objetivo principal a documentação do projeto e o sistema de autenticação
+O foco principal da sprint 01 foi dar o pontapé inicial no projeto e tinha como objetivos principais a documentação do projeto e o sistema de autenticação.
 
 <a name="fechamento" /></a>
 ## 2. Fechamento da Sprint e Revisão
@@ -65,26 +65,30 @@ IMAGEM DO VELOCITY
 |Pontos Positivos|Pontos Negativos|Pontos de melhoria|
 |:---------------|:---------------|:-----------------|
 
-<a name="metricas" /></a>
-## 6. Métricas coletadas
+<a name="revisao" /></a>
+## 6. Revisão da sprint
 
-### 6.1 GPA e Quantidade de issues
+
+<a name="metricas" /></a>
+## 7. Métricas coletadas
+
+### 7.1 GPA e Quantidade de issues
 
 IMAGEM DO GPA
 
-### 6.2 Complexidade ciclomática
+### 7.2 Complexidade ciclomática
 
 IMAGEM DO CYCLO
 
-### 6.3 Cobertura de Código
+### 7.3 Cobertura de Código
 
 IMAGEM DA COBERTURA DE CÓDIGO
 
-### 6.4 CHURN
+### 7.4 CHURN
 
 IMAGEM DO CHURN
 
-### 6.5 Conhecimento
+### 7.5 Conhecimento
 
 * :sunglasses: - Tenho domínio sobre a tecnologia.
 * :relieved: - Tenho conhecimento da tecnologia e estou confiante.
@@ -98,24 +102,24 @@ IMAGEM DO CHURN
 |Victor Arnaud||||||||||||||||
 
 <a name="relatorios" /></a>
-## 7. Relatórios
+## 8. Relatórios
 
-### 7.1 Tempo
+### 8.1 Tempo
 
 |Ajustes no cronograma|Impactor|Medida tomada|
 |---------------------|--------|-------------|
 
-### 7.2 Escopo
+### 8.2 Escopo
 
 |Mudanças no escopo|Impacto|
 |:-----------------|-------|
 
-### 7.3 Riscos
+### 8.3 Riscos
 
 |Riscos ocorridos|Impacto|Estratégia de controle|Resultado|
 |:---------------|-------|----------------------|---------|
 
-### 7.4 Custos e aquisições
+### 8.4 Custos e aquisições
 
 |Item adquirido|Necessidade/Finalidade|Valor(R$)|Quantidade|Total(R$)|Fornecedor|
 |:------------:|:--------------------:|:-------:|:--------:|:-------:|:--------:|
