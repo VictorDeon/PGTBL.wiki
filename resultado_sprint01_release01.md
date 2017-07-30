@@ -185,3 +185,12 @@ Não houve ajuste no cronograma.
 |Mudança no escopo|Alto|Planejar novamente o projeto|Foi tranquilo, devido que a implementação não tinha começado ainda|
 |Baixo domínio sobre a tecnologia|Muito alto|Treinamentos constantes sobre os diversos aspectos da tecnologia empregada|Cumprimento do escopo da sprint, porém custou um tempo significativo de estudo da tecnologia.|
 |Funcionalidades com maior dificuldade que o esperado|Alto|Estudo prévio sobre as tecnologias mais desafiadoras relativas ao projeto|A parte de configuração do software foi mais difícil do que o esperado, levando muito tempo e estudo.|
+
+### 8.4 Aquisição
+
+|Item|Necessidade/Finalidade|Valor(R$)|Quantidade|Total(R$)|Fornecedor/Serviço|
+|:------------------:|:--------------------:|:-------:|:--------:|:-------:|:--------:|
+|Manutenção Notebook HP Pavilion dm4|Desenvolvimento|R$ ...|1|R$ ...|Feira dos importados|
+
+### 8.5 Custo
+
