@@ -57,7 +57,6 @@ Etapa de finalização da aquisição dos recursos, garantindo que todo o proces
 **Observações**:
 
 * O valor do dólar no mês de Julho de 2017 que realizamos o planejamento foi de US$ 1,00 = R$ 3,1341
-* R$ média/kWh foi uma média que tiramos dos x meses da conta de energia de acordo com a CEB para o desenvolvimento do projeto.
 * Energia: Adotemos um meio termo e assumamos que um computador opera a 130 watts e que ele permanece ligado 6 horas por dia ao longo de um mês, vamos calcular a operação ao longo de 1 ano e meio. Sendo assim, temos a seguinte equação:
 
 ```
