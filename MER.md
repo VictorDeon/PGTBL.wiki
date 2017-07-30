@@ -10,13 +10,14 @@ A partir das informações obtidas, esse modelo conceitual será utilizado para 
 
 <a name="news">**News**</a>
 
-|Atributo|Tipo|Caracteristica|Descrição|
+|Atributo|Tipo|Característica|Descrição|
 |--------|----|--------------|---------|
 |title|string|obrigatório|Título da notícia|
 |description|string|obrigatório|corpo da notícia|
 |link|Link|opcional|Link da notícia|
 |tags|List<string>|opcional|tags da notícia|
 |image|Image|opcional|Imagem da notícia|
+|created_at|date|automático|Data de criação da noticia|
 
 <a name="user">**User**</a>:
 
