@@ -13,23 +13,23 @@
 <a name="relato" /></a>
 ## 1. Relato da Sprint
 
-O foco principal da sprint 01 foi dar o pontapé inicial no projeto e tinha como objetivos principais a documentação do projeto e o sistema de autenticação.
+O foco principal da sprint 01 foi dar o pontapé inicial no projeto e tinha como objetivos principais a documentação do projeto, protótipo de alta fidelidade do sistema de autenticação e a API do sistema de autenticação.
 
 <a name="fechamento" /></a>
 ## 2. Fechamento da Sprint e Revisão
 
 ### 2.1 Histórias de usuário fechadas
 
-IMAGEM DA MILESTONES DE ISSUED FECHADAS
+![issues](https://user-images.githubusercontent.com/14116020/28756853-063ea204-754d-11e7-81c1-caebefa244ad.png)
 
 ### 2.2 Dívidas técnicas
 
-IMAGEM DA MILESTONES DE ISSUED ABERTAS
+Não há dívidas técnicas
 
 ### 2.3 Pontuação
 
-* **Pontuação total**:
-* **Pontos Concluídos**:
+* **Pontuação total**: 96
+* **Pontos Concluídos**: 96
 
 <a name="burndown" /></a>
 ## 3. Burndown Chart
@@ -44,7 +44,7 @@ A linha vermelha representa o progresso real da equipe, ou seja, a quantidade de
 
 Esse indicador auxilia a equipe à observar a constância dos pontos concluídos e portanto melhorar nas próximas sprints fazendo com que o sistema receba um incremento com uma alta frequência.
 
-IMAGEM DO BURNDOWN
+![burndown](https://user-images.githubusercontent.com/14116020/28756846-eba8735c-754c-11e7-8929-76eba175261e.png)
 
 <a name="velocity" /></a>
 ## 4. Velocity
