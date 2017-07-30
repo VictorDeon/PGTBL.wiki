@@ -48,6 +48,7 @@ Os pacotes dos apps:
 * **__init__**: É o arquivo que define que sua pasta é um pacote python.
 * **migrations**: pasta com todas as migrações das modelos para o banco, são os SQLs.
 * **locale**: Pasta que irá ter toda a tradução do software para pt-BR.
+* **permissions**: Arquivo de implementação de permissões do aplicativo.
 
 Os pacotes do projeto settings:
 
