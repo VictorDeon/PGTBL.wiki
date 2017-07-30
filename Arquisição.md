@@ -52,7 +52,7 @@ Etapa de finalização da aquisição dos recursos, garantindo que todo o proces
 |Notebook HP Pavilion dm4|Desenvolvimento|R$ 2.199,00|1|R$ 2.199,00|HP|
 |Energia|Desenvolvimento e Planejamento|R$ 0,0452|1872 kW/h|R$ 846,144|CEB|
 |Internet|Desenvolvimento e Planejamento|R$ 120,00|20 meses|R$ R$ 2.400,00|GVT|
-|Servidor AWS|Desenvolvimento|US$0.061|12 meses|R$ 1.641,60|AWS|
+|Servidor AWS|Deploy|US$0.061|12 meses|R$ 1.641,60|AWS|
 
 **Observações**:
 
