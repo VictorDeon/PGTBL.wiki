@@ -6,7 +6,7 @@ Um diagrama de classe UML descreve o objeto e informações de estruturas usadas
 
 ### Modelo de domínio
 
-![diagramadeclasse](https://user-images.githubusercontent.com/14116020/28051347-1ae0da42-65da-11e7-9fec-10affdb843ea.png)
+![diagramadeclasse](https://user-images.githubusercontent.com/14116020/28756660-0d770a88-7549-11e7-8ab1-4ea3fadcc160.png)
 
 ### Diagrama de classe
 
