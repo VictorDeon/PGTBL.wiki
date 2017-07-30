@@ -15,10 +15,9 @@ O objetivo dessa sprint é:
 
 * Realizar e validar os planos de gerenciamento
 * Fazer o relatório dos planos de gerenciamento da release
-* Criar toda documentação do projeto (incluindo diagrama de classe, sequência, i* nfr e etc...)
+* Começar a criar toda documentação do projeto (incluindo diagrama de classe, sequência, i* nfr e etc...)
 * Aplicar técnicas de elicitação (brainstorm)
-* Criar prototipo de baixa fidelidade
-* Criar prototipo de alta fidelidade
+* Criar protótipo de alta fidelidade
 * Autenticação e autorização do sistema
 * Inicio de configuração de software
 
@@ -42,8 +41,8 @@ A milestone correspondente a esta sprint se encontra [aqui](../milestone/1).
 
 * **Pontos de dívida técnica**: 0 pontos
 * **Pontos adicionados**: 0 pontos
-* **Pontos planejados**: 130 pontos
-* **Pontuação total**: 130 pontos
+* **Pontos planejados**: 96 pontos
+* **Pontuação total**: 96 pontos
 
 <a name="conhecimento" /></a>
 ## Quadro de conhecimento
