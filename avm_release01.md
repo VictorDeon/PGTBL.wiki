@@ -20,26 +20,25 @@ Para isso foi definido o uso das métricas descritas na seção seguinte. Além 
 
 |Sigla|Significado|Descrição/Fórmula|
 |:---:|:----------|:----------------|
-|PC|Pontos Completados na Sprint|Pontos completos em cada sprint, considerando somente as histórias agregadas ao cliente|
-|PA|Pontos Adicionados a Sprint|São os pontos adicionados em cada sprint, podendo ser positivos ou negativos|
-|PR|Pontos Replanejados da Sprint|São os pontos replanejados em cada sprint, podendo ser positivos ou negativos|
-|PRP|Pontos Planejados na Release|É a soma dos Pontos Planejados Inicialmente para a Release + PA + PR|
-|RPC|Pontos Completos na Release atualmente|É a soma dos pontos completos na release, de acordo com as sprints(PC).|
-|PPC|Porcentagem Planejada Completa da Release|Número da Sprinte atual / Número total de sprints|
-|CP|Custo por ponto|Um ponto equivale a uma hora de trabalho, logo equivale ao (Preço do profissional por hora) * (Quantidade de integrantes trabalhando nesse ponto)|
-|APC|Porcentagem Real Completa da Release|PC / PRP|
-|BAC|Custo Total Planejado|PRP * CP|
-|AC|Custo Real da Sprint|RPC * CP)|
-|PV|Valor Planejado da Sprint|PPC * BAC|
-|EV|Valor Agregado da Sprint|APC * BAC|
-|CV|Variação De Custo|EV - AC|
-|SV|Variação De Planejamento|EV - PV|
-|CPI|Índice de Performance de Custo|EV / AC|
-|SPI|Índice de performance planejado|EV / PV|
+|PC (Points Completed)|Pontos Completados na Sprint|Pontos completos em cada sprint, considerando somente as histórias agregadas ao cliente|
+|PSP (Planned Store Points)|Pontos Planejados na Release|É a soma dos Pontos Planejados Inicialmente para a Release|
+|SPC (Story Points Completed)|Pontos Completados na Release atualmente|É a soma dos pontos completos na release, de acordo com as sprints.|
+|EPC (Expected Percent Complete)|Porcentagem Planejada Concluída da Release|Número de sprints completadas / total de sprints|
+|APC (Actual Percent Complete)|Porcentagem Atual da Release|SPC / PSP|
+|CP (Cost Point)|Custo por ponto|Um ponto equivale a uma hora de trabalho, logo equivale ao (Preço do profissional por hora) * (Quantidade de integrantes trabalhando nesse ponto)|
+|BAC (Budget At Complete)|Custo Total Planejado da Release, orçamento do projeto.|PSP * CP|
+|AC (Atual Cost)|Custo Atual da Release|SPC * CP)|
+|PV (Planned Value)|O valor do trabalho planejado para ser realizado com base no orçamento AC <= EV|EPC * BAC|
+|EV (Earned Value)|O valor real do trabalho realmente realizado com base no orçamento, EV >= AC|APC * BAC|
+|CV (Cost Variance)|Variação De Custo|EV - AC|
+|SV (Schedule Variance)|Variação De Planejamento|EV - PV|
+|CPI (Cost Performance Index)|Índice de Performance de Custo, CPI > 1 abaixo do orçamento, CPI = 1 está no orçamento e CPI < 1 está acima do orçamento |EV / AC|
+|SPI (Schedule Performance Index)|Índice de performance de planejado, SPI > 1 o projeto está a frente do previsto, SPI = 1 o projeto está de acordo com o cronograma, SPI < 1 o projeto está atrás do previsto pelo cronograma.|EV / PV|
+|EAC (Estimate At Complete)|Estimativa final de custo da release|AC + 1/CPI * (BAC - EV)|
 
 <a name="evm" /></a>
 ## EVM
 
-|Sprint|PC|PA|PR|PRP|RPC|APC|PPC|CP|BAC|AC|PV|EV|CV|SV|CPI|SPI|
-|:----:|--|--|--|---|---|---|---|--|---|--|--|--|--|---|--|---|
-|Sprint01|96|0|0|250|96|38%|16%|R$ 15.33|R$ 3.832,50|R$ 1.471,68|R$ 638.75|R$ 1.471,68|0,00|832,93|1|2.30|
+|Sprint|PC|PSP|SPC|EPC|APC|CP|BAC|AC|PV|EV|CV|SV|CPI|SPI|EAC|
+|:----:|--|---|---|---|---|--|---|--|--|--|--|--|---|---|---|
+|Sprint01|96|250|96|38%|16%|R$ 15.33|R$ 3.832,50|R$ 1.471,68|R$ 638.75|R$ 1.471,68|0,00|832,93|1|2.30|
