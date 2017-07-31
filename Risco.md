@@ -71,7 +71,7 @@ Os riscos devem ser divididos em 2 grupos de acordo com seu tipo, positivo (RP) 
 |:-:|:-:|:---------|:-------------|:--------|
 |RP01|design for agradável|utilização de técnicas de UX|satisfação dos usuário|Gerenciamento de projetos|
 |RP02|terceiros se interessarem com o projeto|da visibilidade da plataforma|financiamento do software|Externo|
-|RP03|a equipe de design ou tests quiser colaborar com o projeto|desenvolvimento profissional|maior qualidade na interface de usuário e confiabilidade|Externos|
+|RP03|a equipe de design ou testes quiser colaborar com o projeto|desenvolvimento profissional|maior qualidade na interface de usuário e confiabilidade|Externos|
 
 <a name="qualificacao" /></a>
 ## 4. Qualificação dos riscos
@@ -108,7 +108,7 @@ O impacto mede o quão prejudicial um risco é ao projeto como um todo, a seguir
 |**4**|4|8 |12|16|20|
 |**5**|5|10|15|20|25|
 
-Com o resultado da matriz de probabilidade, temos a seguinte estratégia de gerenciamento de riscos.
+#### 4.2.1 Estratégia de gerenciamento de riscos negativos.
 
 * **Aceitação do risco**: Não fazer nada a respeito do risco, porém tentar resolver o problema que será gerado no projeto, isso significa que se o problema realmente acontecer, você vai lidar com ele, em vez de antecipar qualquer esforço para impedir que ocorra.
 
@@ -122,32 +122,56 @@ Com o resultado da matriz de probabilidade, temos a seguinte estratégia de gere
 |Médio|6-14 |Mitigação do risco|
 |Alto |15-25|Prevenção do risco|
 
+#### 4.2.2 Estratégia de gerenciamento de riscos positivos.
+
+* **Aceitação do risco**: Essa estratégia consiste em aceitar a oportunidade caso ocorra, porém não persegui-la.
+
+* **Melhorar o risco**: Essa estratégia é usada para aumentar a probabilidade ou impacto de um risco positivo. Identificar e maximizar os principais fatores desse risco pode trazer grandes avanços para os objetivos do projeto.
+
+* **Explorar o risco**: Essa estratégia pode ser escolhida para riscos em que exista o desejo de garantir que a oportunidade seja concretizada. Ela procura eliminar incertezas e garante o acontecimento do risco.
+
+|Nível de prioridade|Intervalo da matriz|Ação a ser tomada|
+|:-----------------:|:-----------------:|:----------------|
+|Baixo|1-5  |Aceitação do risco|
+|Médio|6-14 |Melhorar o risco|
+|Alto |15-25|Explorar o risco|
+
 <a name="controle-negativo" /></a>
 ## 5. Controle de riscos negativos
 
 |Risco|Probabilidade|Impacto|Prioridade|Estratégia de controle|Responsável|
 |:---:|:------------|:------|:---------|:---------------------|:----------|
-|Desistência|1 - Muito baixa|5 - muito alto|5 - Baixo: Aceitação do risco|Procurar motivação para continuar|Victor Arnaud|
-|Falha no planejamento do projeto|2 - Baixa|4 - Alto|8 - Médio: Mitigação do risco|Planejar novamente o projeto|Victor Arnaud|
-|Mudanças no escopo|4 - Alta|4 - Alto|16 - Alto: Prevenção do risco|Ajustar e priorizar os documentos e funcionalidades|Victor Arnaud|
-|Não cumprimento do escopo|4 - Alta|2 - Baixo|8 - Médio: Mitigação do risco|Continuar trabalhando e adquirir motivação|Victor Arnaud|
-|Baixo domínio sobre a tecnologia|3 - Moderada|5 - Muito alta|15 - Alto: Prevenção do risco|Treinamentos constantes sobre os diversos aspectos da tecnologia empregada|Victor Arnaud|
-|Funcionalidades com maior dificuldade que o esperado|3 - Alta|4 - Alto|12 - Médio: Mitigação do risco|Estudo prévio sobre as tecnologias mais desafiadoras relativas ao projeto|Victor Arnaud|
-|Não respeito aos prazos e cronogramas|3 - Moderada|4 - Alto|12 - Médio: Mitigação do risco|Comprometimento constante para manter o alinhamento as atividades e datas de entrega|Victor Arnaud|
-|Baixa utilização do sistema|2 - Alta|5 - Muito alta|10 - Média: Mitigação do risco|Maior investimento na divulgação da aplicação e na UX dela|Victor Arnaud|
-|Alta utilização do sistema|3 - Moderado|5 - Muito alta|15 - Alto: Prevenção do risco|Aumentar a capacidade de armazenamento e processamento dos servidores a medida que aumenta a utilização do sistema|Victor Arnaud|
-|Arquitetura não estar sólida para a construção do sistema|3 - Moderado|5 - Muito alta|15 - Alto: Prevenção do risco|Implementar as funcionalidades críticas primeiro para validar a arquitetura utilizada|Victor Arnaud|
+|RN01|1 - Muito baixa|5 - muito alto|5 - Baixo: Aceitação do risco|Procurar motivação para continuar|Victor Arnaud|
+|RN02|2 - Baixa|4 - Alto|8 - Médio: Mitigação do risco|Planejar novamente o projeto|Victor Arnaud|
+|RN03|4 - Alta|4 - Alto|16 - Alto: Prevenção do risco|Ajustar e priorizar os documentos e funcionalidades|Victor Arnaud|
+|RN04|3 - Moderada|4 - Alto|12 - Médio: Mitigação do risco|Replanejamento do projeto|Victor Arnaud|
+|RN05|3 - Moderada|5 - Muito alta|15 - Alto: Prevenção do risco|Treinamentos constantes sobre os diversos aspectos da tecnologia empregada|Victor Arnaud|
+|RN06|3 - Moderada|4 - Alto|12 - Médio: Mitigação do risco|Comprometimento constante para manter o alinhamento as atividades e datas de entrega|Victor Arnaud|
+|RN07|2 - Alta|5 - Muito alta|10 - Média: Mitigação do risco|Maior investimento na divulgação da aplicação e na UX dela|Victor Arnaud|
+|RN08|3 - Moderado|5 - Muito alta|15 - Alto: Prevenção do risco|Aumentar a capacidade de armazenamento e processamento dos servidores a medida que aumenta a utilização do sistema|Victor Arnaud|
+|RN09|3 - Moderado|5 - Muito alta|15 - Alto: Prevenção do risco|Implementar as funcionalidades críticas primeiro para validar a arquitetura utilizada|Victor Arnaud|
+|RN10|3 - Moderado|5 - Muito alta|15 - Alto: Prevenção do risco|Adquirir dinheiro para consertar o equipamento o mais rápido possível|Victor Arnaud|
+|RN11|4 - Alta|5 - Muito alta|20 - Alto: Prevenção do risco|Melhorar a forma de comunicação da equipe, escolhendo outras formas de comunicação e melhorar o comprometimento da mesma|Victor Arnaud|
 
 <a name="controle-positivo"></a>
 ## 6. Controle de riscos positivos
 
+|Risco|Probabilidade|Impacto|Prioridade|Estratégia de controle|Responsável|
+|:---:|:------------|:------|:---------|:---------------------|:----------|
+|RP01|5 - Muito alta|5 - Muito alta|25 - Alto: Explorar o risco|Estudar e aplicar técnicas de UX no projeto.|Victor Arnaud|
+|RP02|4 - Alta|5 - Muito alta|20 - Alto: Explorar o risco|Fazer uma boa divulgação do projeto.|Victor Arnaud|
+|RP03|3 - Moderada|4 - Alta|12 - Médio: Melhorar o risco|Ao finalizar o projeto divulgar para terceiros melhorarem o mesmo.|Victor Arnaud|
 
 <a name="swot"></a>
 ## 7. Análise SWOT
 
 A metodologia utilizada para identificação dos Riscos será a aplicação da técnica SWOT (Forças, Oportunidades, Fraquezas e Ameaças). Essa metodologia examina o projeto buscando aumentar a abrangência dos riscos identificados, incluindo riscos gerados internamente.
 
-Para sua aplicação deve-se separar os riscos em 4 quadrantes em que o primeiro representa as forças, o segundo oportunidades, o terceiro Fraquezas e o quarto ameaças, a tabela abaixo exemplifica essa organização:
+Para sua aplicação deve-se separar os riscos em 4 quadrantes em que o primeiro representa as forças, o segundo oportunidades, o terceiro Fraquezas e o quarto as ameaças, a tabela abaixo exemplifica essa organização:
 
 |Forças|Oportunidades|
+|------|-------------|
+|ahuahua|hedgorejgvioe|
 |Fraquezas|Ameaças|
+|---------|-------|
+|pgrkgpor|awdoakda|
