@@ -27,7 +27,7 @@ Para isso foi definido o uso das métricas descritas na seção seguinte. Além 
 |APC (Actual Percent Complete)|Porcentagem Atual da Release|SPC / PSP|
 |CP (Cost Point)|Custo por ponto|Um ponto equivale a uma hora de trabalho, logo equivale ao (Preço do profissional por hora) * (Quantidade de integrantes trabalhando nesse ponto)|
 |BAC (Budget At Complete)|Custo Total Planejado da Release, orçamento do projeto.|PSP * CP|
-|AC (Actual Cost)|Custo Atual da Release|SPC * CP)|
+|AC (Actual Cost)|Custo Atual da Release|SPC * CP|
 |PV (Planned Value)|O valor do trabalho planejado para ser realizado com base no orçamento AC <= EV|EPC * BAC|
 |EV (Earned Value)|O valor real do trabalho realmente realizado com base no orçamento, EV >= AC|APC * BAC|
 |CV (Cost Variance)|Variação De Custo|EV - AC|
