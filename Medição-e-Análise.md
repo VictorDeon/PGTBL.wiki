@@ -250,7 +250,7 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
         <ul>
             <li><b>Responsável</b>: Equipe de Gerência</li>
             <li><b>Periodicidade ou Evento</b>​: por sprint</li>
-            <li><b>Procedimentos​</b>: Será verificado utilizando uma ferramenta de cobertura de teste chamada [codacy](https://www.codacy.com/app/VictorArnaud/TBL-Service/dashboard) que rodará dentro do software, ela gera um tracking dos arquivos que necessitam de teste. Esse tracking demonstra uma porcentagem para cada arquivo, que indica a cobertura de testes deste.</li>
+            <li><b>Procedimentos​</b>: Será verificado utilizando uma ferramenta de cobertura de teste chamada codacy que rodará dentro do software, ela gera um tracking dos arquivos que necessitam de teste. Esse tracking demonstra uma porcentagem para cada arquivo, que indica a cobertura de testes deste.</li>
             <li><b>Armazenamento</b>: ​ Resultados da sprint - Wiki</li>
         </ul>
     </td>
@@ -642,9 +642,9 @@ Utilizar de algumas ferramentas de UX para que o software possa ter uma boa acei
 
 * [Travis CI](https://travis-ci.org/) - Integração contínua.
 
-* [pylint](https://pypi.python.org/pypi/flake8/) - Adequação a folha de estilo; Análise estática; Prevenção de impacto em Complexidade Ciclomática.
+* [pylint](https://www.pylint.org/) - Adequação a folha de estilo; Análise estática; Prevenção de impacto em Complexidade Ciclomática.
 
-* [Codacy](https://codeclimate.com/) - Avaliação das métricas de qualidade de código e cobertura de testes.
+* [Codacy](https://www.codacy.com/app/VictorArnaud/TBL-Service/dashboard) - Avaliação das métricas de qualidade de código e cobertura de testes.
 
 * [Bootstrap](http://getbootstrap.com/) - Framework para implementação de interface de usuário responsiva e melhoria da experiência de usuário como um todo.
 
