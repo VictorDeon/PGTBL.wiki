@@ -14,6 +14,7 @@
 1. <a href="#tabela">Tabela dos riscos encontrados</a>
 1. <a href="#qualificacao">Qualificação dos riscos</a>
 1. <a href="#controle">Controle de riscos</a>
+1. <a href="#swot">Análise SWOT</a>
 
 <a name="objetivos" /></a>
 ## 1. Objetivos
@@ -38,20 +39,39 @@ Visa definir um processo para qual os membros da equipe de gerência devem segui
 <a name="tabela" /></a>
 ## 3. Tabela dos riscos encontrados
 
-Todos os riscos encontrados que podem prejudicar de alguma forma o projeto.
+Os riscos devem ser divididos em 2 grupos de acordo com seu tipo, positivo (RP) e negativo (RN) tanto na documentação quanto na interpretação e esses grupos são divididos em 4 categorias:
 
-|Risco|Impacto|Principais causas|
-|:---:|:-----:|:----------------|
-|Desistência|Projeto não será concluído até o prazo estipulado|Desmotivação ou falta de conhecimento|
-|Falha no planejamento do projeto|Projeto incompleto até a data estipulada|Inexperiência da equipe de gerência|
-|Mudanças no escopo|Ajustes em toda a documentação do projeto|Falha de planejamento|
-|Não cumprimento do escopo|Projeto final faltando funcionalidades|Falta de conhecimento ou motivação|
-|Baixo domínio sobre a tecnologia|Implementações incorretas, necessitando de refatorações e aumentando o custo do projeto|Falta de conhecimento|
-|Funcionalidades com maior dificuldade que o esperado|Aumento do tempo de desenvolvimento do projeto, aumentando o custo|Falta de conhecimento|
-|Não respeito aos prazos e cronogramas|Atraso no desenvolvimento das atividades e entregas|Falta de comprometimento|
-|Baixa utilização do sistema|Menor integração entre os usuários da aplicação|Falta de divulgação|
-|Alta utilização do sistema|Sobrecarregamento dos servidores da aplicação|Pouco investimento nos servidores|
-|Arquitetura não estar sólida para a construção do sistema|Possibilidade de a aplicação não conseguir ser construída e entregue|Falta de priorização e comprometimento|
+* **Técnico**: Os riscos técnicos abordam os requisitos, tecnologia, complexidade, interfaces, desempenho e confiabilidade e qualidade.
+
+* **Externo**: Os riscos externos abordam fornecedores, mercado, cliente e condições climáticas.
+
+* **Organizacional**: Os riscos organizacionais abordam as dependências do projeto, recursos, financiamento e priorização.
+
+* **Gerenciamento de projetos**: Os riscos de gerenciamento do projeto abordam a estimativa, planejamento, controle e a comunicação.
+
+### 3.1 Riscos Negativos (RN)
+
+|ID|Se|por conta da|o impacto será|categoria|
+|:-:|:-:|:---------|:-------------|:--------|
+|RN01|houver desistência de membros da equipe|desmotivação ou falta de conhecimento|incapacidade de conclusão do projeto até o prazo estipulado ou a anulação do mesmo.|Organizacional|
+|RN02|houver falha no planejamento do projeto|inexperiência da equipe de gerência|o projeto incompleto até a data estipulada.|Gerenciamento de projetos|
+|RN03|houver mudança no escopo|falha de planejamento ou pedido do cliente|ajustes em toda a documentação e código do projeto.|Técnico|
+|RN04|o prazo do projeto for reduzido|decisão do cliente|o replanejamento do projeto.|Gerenciamento de projetos|
+|RN05|a equipe não tiver domínio sobre as tecnologias|falta de conhecimento|implementações incorretas, necessitando de refatorações e aumentando o custo do projeto.|Técnico|
+|RN06|não houver respeito aos prazos e cronogramas|falta de comprometimento da equipe|o atraso no desenvolvimento das atividades e entregas.|Gerenciamento de projetos|
+|RN07|houver baixa utilização do sistema|falta de divulgação|a menor integração entre os usuários da aplicação.|Externo|
+|RN08|houver sobrecarregamento dos servidores da aplicação|pouco investimento nos servidores|Travamento e descontentamento dos usuários que utilizam o sistema.|Técnico|
+|RN09|a arquitetura não estiver sólida para a construção do sistema|falta de priorização e comprometimento|a possibilidade de a aplicação não conseguir ser construída e entregue|Gerenciamento de projetos|
+|RN10|houver perda de equipamentos|da falta de segurança ou falha nos equipamentos|aumento do custo do projeto.|Organizacional|
+|RN11|houver problemas na comunicação da equipe|da equipe ser numerosa ou por falta de comprometimento dos membros|dificuldade no gerenciamento.|Gerenciamento de projetos|
+
+### 3.2 Riscos Positivos (RP)
+
+|ID|Se|por conta da|o impacto será|categoria|
+|:-:|:-:|:---------|:-------------|:--------|
+|RP01|design for agradável|utilização de técnicas de UX|satisfação dos usuário|Gerenciamento de projetos|
+|RP02|terceiros se interessarem com o projeto|da visibilidade da plataforma|financiamento do software|Externo|
+|RP03|a equipe de design ou tests quiser colaborar com o projeto|desenvolvimento profissional|maior qualidade na interface de usuário e confiabilidade|Externos|
 
 <a name="qualificacao" /></a>
 ## 4. Qualificação dos riscos
@@ -96,15 +116,14 @@ Com o resultado da matriz de probabilidade, temos a seguinte estratégia de gere
 
 * **Prevenção do risco**: Evitar completamente o risco, trata-se de fazer mudanças (às vezes drásticas) em seu plano do projeto e cronograma, para evitar o problema em potencial.
 
-
 |Nível de prioridade|Intervalo da matriz|Ação a ser tomada|
 |:-----------------:|:-----------------:|:----------------|
 |Baixo|1-5  |Aceitação do risco|
 |Médio|6-14 |Mitigação do risco|
 |Alto |15-25|Prevenção do risco|
 
-<a name="controle" /></a>
-## 5. Controle de riscos
+<a name="controle-negativo" /></a>
+## 5. Controle de riscos negativos
 
 |Risco|Probabilidade|Impacto|Prioridade|Estratégia de controle|Responsável|
 |:---:|:------------|:------|:---------|:---------------------|:----------|
@@ -118,3 +137,17 @@ Com o resultado da matriz de probabilidade, temos a seguinte estratégia de gere
 |Baixa utilização do sistema|2 - Alta|5 - Muito alta|10 - Média: Mitigação do risco|Maior investimento na divulgação da aplicação e na UX dela|Victor Arnaud|
 |Alta utilização do sistema|3 - Moderado|5 - Muito alta|15 - Alto: Prevenção do risco|Aumentar a capacidade de armazenamento e processamento dos servidores a medida que aumenta a utilização do sistema|Victor Arnaud|
 |Arquitetura não estar sólida para a construção do sistema|3 - Moderado|5 - Muito alta|15 - Alto: Prevenção do risco|Implementar as funcionalidades críticas primeiro para validar a arquitetura utilizada|Victor Arnaud|
+
+<a name="controle-positivo"></a>
+## 6. Controle de riscos positivos
+
+
+<a name="swot"></a>
+## 7. Análise SWOT
+
+A metodologia utilizada para identificação dos Riscos será a aplicação da técnica SWOT (Forças, Oportunidades, Fraquezas e Ameaças). Essa metodologia examina o projeto buscando aumentar a abrangência dos riscos identificados, incluindo riscos gerados internamente.
+
+Para sua aplicação deve-se separar os riscos em 4 quadrantes em que o primeiro representa as forças, o segundo oportunidades, o terceiro Fraquezas e o quarto ameaças, a tabela abaixo exemplifica essa organização:
+
+|Forças|Oportunidades|
+|Fraquezas|Ameaças|
