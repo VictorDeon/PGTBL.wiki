@@ -67,7 +67,7 @@ IMAGEM DO VELOCITY
 |Tempo para estudo da tecnologia e desenvolvimento|Não domínio sobre as tecnologias gerando bastante tempo de estudo para realizar o projeto|Estudar a tecnologia do frontend angular4|
 |Documentação quase completa|Não realização do frontend pela falta de conhecimento da tecnologia angular4|Aprofundar e melhorar progressivamente a qualidade do código apesar de que de acordo com as métricas ela está ótima|
 |Todos os possíveis casos de testes feitos|Documentação gerou constantes mudanças ao longo da sprint|Melhorar o diagrama de classe e gerar mais diagramas UML e ferramentas de UX.|
-|Protótipo de alta fidelidade da sprint feito e reutilizável|Distribuição de pontos exagerado gerando um alto custo do projeto|Melhorar a distribuição de pontos por issues|
+|Protótipo de alta fidelidade da sprint feito e reutilizável||Melhorar a distribuição de pontos por issues|
 
 <a name="revisao" /></a>
 ## 6. Revisão da sprint
@@ -167,18 +167,14 @@ Evolução da cobertura de código do software ao longo do tempo.
 <a name="relatorios" /></a>
 ## 8. Relatórios
 
-### 8.1 Controle do cronograma.
-
-Não houve ajuste no cronograma e o projeto está dentro do prazo estipulado, não houve pendências.
-
-### 8.2 Controle de mudança
+### 8.1 Controle de mudança
 
 |Mudanças|Requerente|Responsável pela análise|Motivo|Ação tomada|Impacto|Tempo estimado|Custo Estimado|
 |:-------|----------|------------------------|------|-----------|-------|--------------|--------------|
 |Mudança no sitemap|Stakeholder|Equipe de gestão|Inserir a avaliação em pares dentro das sessões do TBL.|Modificar todo o sitemap para adaptar a avaliação dentro das sessões|Baixo: não havia começado a implementar o sistema ainda|3h|R$ 50,00|
 |Retirar wireframes|Victor Arnaud|Equipe de gestão|Estava dando muito trabalho e não agregava tanto valor.|Fazer wireframes no papel para servir de base para o protótipo de alta fidelidade|Baixo.|5 minutos|R$ 0|
 
-### 8.3 Controle de Riscos
+### 8.2 Controle de Riscos
 
 |Riscos ocorridos|Impacto|Estratégia de controle|Resultado|Tempo da estratégia|Custo|
 |:---------------|-------|----------------------|---------|------------------|-----|
@@ -186,13 +182,13 @@ Não houve ajuste no cronograma e o projeto está dentro do prazo estipulado, n�
 |Baixo domínio sobre a tecnologia|Alto:Prevenção|Treinamentos constantes sobre os diversos aspectos da tecnologia empregada|Cumprimento do escopo da sprint, porém custou um tempo significativo de estudo da tecnologia.|20h|R$ 306,60|
 |Funcionalidades com maior dificuldade que o esperado|Alto:Prevenção|Estudo prévio sobre as tecnologias mais desafiadoras relativas ao projeto|A parte de configuração do software foi mais difícil do que o esperado, levando muito tempo e estudo.|10h|R$ 153,30|
 
-### 8.4 Controle de Aquisição
+### 8.3 Controle de Aquisição
 
 |Item|Necessidade/Finalidade|Valor(R$)|Quantidade|Total(R$)|Fornecedor/Serviço|
 |:------------------:|:--------------------:|:-------:|:--------:|:-------:|:--------:|
 |Manutenção Notebook HP Pavilion dm4|Desenvolvimento|R$ ...|1|R$ ...|Feira dos importados|
 
-### 8.5 Controle de Custo
+### 8.4 Controle de Custo
 
 |Sigla|Significado|Descrição/Fórmula|Valor|Resultado|
 |:---:|:----------|:----------------|:----|:--------|
@@ -211,3 +207,15 @@ Não houve ajuste no cronograma e o projeto está dentro do prazo estipulado, n�
 |CPI (Cost Performance Index)|Índice de Performance de Custo, CPI > 1 abaixo do orçamento, CPI = 1 está no orçamento e CPI < 1 está acima do orçamento |EV / AC|1.00|O custo está no orçamento.|
 |SPI (Schedule Performance Index)|Índice de performance de planejado, SPI > 1 o projeto está a frente do previsto, SPI = 1 o projeto está de acordo com o cronograma, SPI < 1 o projeto está atrás do previsto pelo cronograma.|EV / PV|2.30|O projeto está a frente do previsto.|
 |EAC (Estimate At Complete)|Estimativa final de custo da release|AC + 1/CPI * (BAC - EV)|R$ 3.832,50|A estimativa de custo do projeto está de acordo com o orçamento.|
+
+### 8.5 Custo da sprint
+
+|Processo|Custo|
+|--------|-----|
+|Controle de mudança|R$ 50,00|
+|Controle de Riscos|R$ 475,23|
+|Controle de Aquisição|R$ ??|
+|Controle de Custo|R$ 1.471,68|
+|Total|R$ 1.996,91|
+|Orçamento|R$ 3.832,50|
+|Valor final|R$ ??|
