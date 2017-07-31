@@ -167,9 +167,9 @@ Evolução da cobertura de código do software ao longo do tempo.
 <a name="relatorios" /></a>
 ## 8. Relatórios
 
-### 8.1 Controle de Tempo
+### 8.1 Controle do cronograma.
 
-Não houve ajuste no cronograma.
+Não houve ajuste no cronograma e o projeto está dentro do prazo estipulado, não houve pendências.
 
 ### 8.2 Controle de mudança
 
@@ -180,11 +180,11 @@ Não houve ajuste no cronograma.
 
 ### 8.3 Controle de Riscos
 
-|Riscos ocorridos|Impacto|Estratégia de controle|Resultado|
-|:---------------|-------|----------------------|---------|
-|Mudança no escopo|Alto|Planejar novamente o projeto|Foi tranquilo, devido que a implementação não tinha começado ainda|
-|Baixo domínio sobre a tecnologia|Muito alto|Treinamentos constantes sobre os diversos aspectos da tecnologia empregada|Cumprimento do escopo da sprint, porém custou um tempo significativo de estudo da tecnologia.|
-|Funcionalidades com maior dificuldade que o esperado|Alto|Estudo prévio sobre as tecnologias mais desafiadoras relativas ao projeto|A parte de configuração do software foi mais difícil do que o esperado, levando muito tempo e estudo.|
+|Riscos ocorridos|Impacto|Estratégia de controle|Resultado|Tempo da estratégia|Custo|
+|:---------------|-------|----------------------|---------|------------------|-----|
+|Mudança no escopo|Alto:Prevenção|Planejar novamente o projeto|Foi tranquilo, devido que a implementação não tinha começado ainda|1h|R$ 15,33|
+|Baixo domínio sobre a tecnologia|Alto:Prevenção|Treinamentos constantes sobre os diversos aspectos da tecnologia empregada|Cumprimento do escopo da sprint, porém custou um tempo significativo de estudo da tecnologia.|20h|R$ 306,60|
+|Funcionalidades com maior dificuldade que o esperado|Alto|Estudo prévio sobre as tecnologias mais desafiadoras relativas ao projeto|A parte de configuração do software foi mais difícil do que o esperado, levando muito tempo e estudo.|10h|R$ 153,30|
 
 ### 8.4 Controle de Aquisição
 
