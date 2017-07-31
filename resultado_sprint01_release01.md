@@ -194,21 +194,20 @@ Não houve ajuste no cronograma.
 
 ### 8.5 Custo
 
-|Sigla|Significado|Descrição/Fórmula|Valor|
-|:---:|:----------|:----------------|:----|
-|PC|Pontos Completados|Pontos completos em cada sprint, considerando somente as histórias agregadas ao cliente|96|
-|PA|Pontos Adicionados|São os pontos adicionados em cada sprint, podendo ser positivos ou negativos|0|
-|PR|Pontos Replanejados|São os pontos replanejados em cada sprint, podendo ser positivos ou negativos|0|
-|PRP|Pontos Planejados Da Release|É a soma dos Pontos Planejados Inicialmente para a Release + PA + PR|250|
-|RPC|Pontos Completos Na Release|É a soma dos pontos completos na release, de acordo com as sprints(PC).|96|
-|APC|Porcentagem Completa Real|Pontos Completos Sprint(PC) / Pontos Planejados Totais(PRP)|38%|
-|PPC|Porcentagem Planejada Completa|Número da Sprinte atual / Número total de sprints|16%|
-|CP|Custo por ponto|Um ponto equivale a um dia de trabalho, logo equivale ao (Preço do profissional por hora)  * (Quantidade de integrantes trabalhando nesse ponto)|R$ 15.33|
-|BAC|Custo Total Planejado|Pontos Planejados na release (PRP) * Custo do ponto(CP)|R$ 3.832,50|
-|AC|Custo Real|Pontos Completos na Release (RPC) * Custo Do Ponto(CP)|R$ 1.471,68|
-|PV|Valor Planejado|Porcentagem planejada Completa (PPC) * Custo Total Planejado (BAC)|R$ 638.75|
-|EV|Valor Agregado|Porcentagem Completa Real (APC) * Custo Total Planejado (BAC)|R$ 1.471,68|
-|CV|Variação De Custo|Valor Agregado(EV) - Custo Real(AC)|0.00|
-|SV|Variação De Cronograma|Valor Agregado(EV) - Valor Planejado(PV)|832,93|
-|CPI|Índice de performance de custo|Valor Agregado(EV) / Custo Real(AC)|1|
-|SPI|Índice de performance planejado|Valor Agregado(EV) / Valor Planejado(PV)|2.30|
+|Sigla|Significado|Descrição/Fórmula|Valor|Resultado|
+|:---:|:----------|:----------------|:----|:--------|
+|PC (Points Completed)|Pontos Completados na Sprint|Pontos completos em cada sprint, considerando somente as histórias agregadas ao cliente|96|100% dos pontos foram queimados.|
+|PSP (Planned Store Points)|Pontos Planejados na Release|É a soma dos Pontos Planejados Inicialmente para a Release|250||
+|SPC (Story Points Completed)|Pontos Completados na Release atualmente|É a soma dos pontos completos na release, de acordo com as sprints.|96||
+|EPC (Expected Percent Complete)|Porcentagem de sprints planejada e completada da release|Número de sprints completadas / Total de sprints|16%||
+|APC (Actual Percent Complete)|Porcentagem de issues planejadas e completada da release|SPC / PSP|38%||
+|CP (Cost Point)|Custo por ponto|Um ponto equivale a uma hora de trabalho, logo equivale ao (Preço do profissional por hora) * (Quantidade de integrantes trabalhando nesse ponto)|15.33||
+|BAC (Budget At Complete)|Custo Total Planejado da Release ou Orçamento da release.|PSP * CP|R$ 3.832,50||
+|AC (Actual Cost)|Custo Atual da Release|SPC * CP|R$ 1.471,68|Custo dentro do orçamento|
+|EV (Earned Value)|O valor ganho realizado com base no orçamento, EV tem que ser maior ou igual ao valor do custo atual AC|APC * BAC|R$ 1.471,68|O ganho com o projeto está alinhado com os custos|
+|PV (Planned Value)|O valor planejado para ser realizado com base no orçamento. O EV tem que ser maior ou igual ao PV|EPC * BAC|R$ 638.75|Valor planejado está abaixo do valor ganho, isso é excelente.|
+|CV (Cost Variance)|Variação De Custo, É a diferença entre o valor ganho e o custo do projeto atualmente|EV - AC, se tiver positivo você está ganhando acima dos custos do projeto.|Não houve variação, o projeto está andando alinhado com os custos||
+|SV (Schedule Variance)|Variação De Planejamento, é a diferença entre o trabalho que você já fez e o trabalho que você planejou fazer, se der positivo quer dizer que você fez tudo que planejou e um pouco mais.|EV - PV|832.93|Todo o planejamento foi concluído e ainda fez um pouco mais.|
+|CPI (Cost Performance Index)|Índice de Performance de Custo, CPI > 1 abaixo do orçamento, CPI = 1 está no orçamento e CPI < 1 está acima do orçamento |EV / AC|1.00|O custo está no orçamento.|
+|SPI (Schedule Performance Index)|Índice de performance de planejado, SPI > 1 o projeto está a frente do previsto, SPI = 1 o projeto está de acordo com o cronograma, SPI < 1 o projeto está atrás do previsto pelo cronograma.|EV / PV|2.30|O projeto está a frente do previsto.|
+|EAC (Estimate At Complete)|Estimativa final de custo da release|AC + 1/CPI * (BAC - EV)|R$ 3.832,50|A estimativa de custo do projeto está de acordo com o orçamento.|
