@@ -169,9 +169,23 @@ A metodologia utilizada para identificação dos Riscos será a aplicação da t
 
 Para sua aplicação deve-se separar os riscos em 4 quadrantes em que o primeiro representa as forças, o segundo oportunidades, o terceiro Fraquezas e o quarto as ameaças, a tabela abaixo exemplifica essa organização:
 
+* **Força**: O que o projeto e a equipe tem de especial, o que a deixa forte. Ambiente interno a organização.
+
+* **Oportunidade**: Oportunidades para melhorar a força do projeto ou da equipe. Ambiente externo a organização.
+
+* **Fraquezas**: O que o projeto ou a equipe tem que as deixa vulneráveis a falhas. Ambiente interno a organização.
+
+* **Ameaças**: Ameaças que podem fazer o projeto ou a equipe falhar. Ambiente externo a organização.
+
 |Forças|Oportunidades|
 |------|-------------|
-|ahuahua|hedgorejgvioe|
+|Equipe motivada e multifuncional|Extensão do software implementada por alunos e terceiros - software livre|
+|Cliente motivado|O software ser financiado|
+|Integrante com conhecimento em testes, desenvolvimento, design, gerencia e configuração de software|O software ser utilizados em universidades e escolas|
+
 |Fraquezas|Ameaças|
 |---------|-------|
-|pgrkgpor|awdoakda|
+|Pouco contato com a tecnologia|Tecnologia do frontend nova e um pouco instável ainda|
+|Não tem renda para ter um servidor fixo|Equipamento velho|
+|Não há investimento|Não utilização do software como TCC|
+|Conciliar o desenvolvimento, e a gestão do projeto com a faculdade|Não aceitação do software por partes das universidades ou escolas por ser um metodologia que tira o professor do comodismo|
