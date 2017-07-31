@@ -23,7 +23,7 @@ Para isso foi definido o uso das métricas descritas na seção seguinte. Além 
 |PC (Points Completed)|Pontos Completados na Sprint|Pontos completos em cada sprint, considerando somente as histórias agregadas ao cliente|
 |PSP (Planned Store Points)|Pontos Planejados na Release|É a soma dos Pontos Planejados Inicialmente para a Release|
 |SPC (Story Points Completed)|Pontos Completados na Release atualmente|É a soma dos pontos completos na release, de acordo com as sprints.|
-|EPC (Expected Percent Complete)|Porcentagem Planejada Concluída da Release|Número de sprints completadas / total de sprints|
+|EPC (Expected Percent Complete)|Porcentagem Planejada Concluída da Release|Número de sprints completadas / Total de sprints|
 |APC (Actual Percent Complete)|Porcentagem Atual da Release|SPC / PSP|
 |CP (Cost Point)|Custo por ponto|Um ponto equivale a uma hora de trabalho, logo equivale ao (Preço do profissional por hora) * (Quantidade de integrantes trabalhando nesse ponto)|
 |BAC (Budget At Complete)|Custo Total Planejado da Release, orçamento do projeto.|PSP * CP|
