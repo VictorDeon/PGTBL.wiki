@@ -68,8 +68,10 @@ De acordo com experiência de concepção, elaboração, construção e transiç
 
 Média de trabalho por semana: 20 horas (4 horas por dia da semana). Logo:
 
+```
 Custo por aluno de engenharia de software: R$ 15,33
 Custo por semana: Média de trabalho x Custo = 20 x 15,33 = R$ 306,60
+```
 
 Já que o projeto tem duração de três semestre em que cada semestre tem duração de dezessete semanas, de acordo com o semestre estipulado no guia do calouro, o custo total levando em consideração apenas a hora aluno é:
 
@@ -77,9 +79,11 @@ Já que o projeto tem duração de três semestre em que cada semestre tem dura�
 projeto = 3 x 17 semanas = 51 semanas x 306,60 = 15.636,6
 ```
 
+```
 R$ 15.636,6 por integrante da engenharia de software
 R$ 15.636,6 custo do time (1 integrante)
- 	 	
+ ```
+	 	
 Esse é o custo para o projeto do software, na qual teremos um gerentes de projeto e um desenvolvedor:
 
 |Papel|Quantidade de membros|Custo por hora de trabalho de cada membro|Horas trabalhadas na semana por cada membro|Custo total na semana|Duração do projeto em semanas|Custo total no projeto|
@@ -131,4 +135,4 @@ O orçamento do software encontra-se na tabela abaixo:
 
 ### 4. Controlar Custos
 
-Para controlar os custos será utilizado como base: o [AVM]() que é uma adaptação da EVM tradicional, agregando valores de custo, cronograma e escopo, tudo isso relacionado com uma baseline planejada no inicio da release.
+Para controlar os custos será utilizado como base: o **AVM** que é uma adaptação da EVM tradicional, agregando valores de custo, cronograma e escopo, tudo isso relacionado com uma baseline planejada no inicio da release, os EVM estão localizados em cada release do projeto.
