@@ -94,11 +94,7 @@ Esse é o custo para o projeto do software, na qual teremos um gerentes de proje
 
 **Observação**: Como tanto o desenvolvedor como o gerente é um estudante, o preço dos dois não irá variar, porém o preço por hora de trabalho de um desenvolvedor e de um gerente é completamente diferente.
 
-### 2.2 Riscos
-
-Em Construção...
-
-### 2.3 Equipamentos e serviços
+### 2.2 Equipamentos e serviços
 
 Os custos de equipamentos e serviços forma definidos no [plano de gerenciamento de aquisição](https://github.com/TeamBasedLearning/Service/wiki/Arquisi%C3%A7%C3%A3o) do projeto.
 
@@ -108,7 +104,7 @@ Os custos de equipamentos e serviços forma definidos no [plano de gerenciamento
 |Serviço|R$ 4.887,744|
 |Total|R$ 7.086,744|
 
-### 2.4 Ferramentas
+### 2.3 Ferramentas
 
 Todas as ferramentas utilizadas no projeto são gratuitas. Abaixo consta a lista de ferramentas utilizadas durante o projeto
 
