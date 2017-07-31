@@ -42,4 +42,4 @@ Para isso foi definido o uso das métricas descritas na seção seguinte. Além 
 
 |Sprint|PC|PA|PR|PRP|RPC|APC|PPC|CP|BAC|AC|PV|EV|CV|SV|CPI|SPI|
 |:----:|--|--|--|---|---|---|---|---|--|--|--|--|--|---|---|
-|Sprint01|96|0|0|282|96|34%|16%|R$ 66,32|R$ 17.292,24|R$ 5.886,72|R$ 2.766,76|R$ 5.879,36||
+|Sprint01|96|0|0|282|96|34%|16%|R$ 66,32|R$ 17.292,24|R$ 5.886,72|R$ 2.766,76|R$ 5.879,36|-7.36|2939.68|0.999|2|
