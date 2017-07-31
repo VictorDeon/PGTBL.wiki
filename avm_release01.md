@@ -27,8 +27,9 @@ Para isso foi definido o uso das métricas descritas na seção seguinte. Além 
 |RPC|Pontos Completos Na Release|É a soma dos pontos completos na release, de acordo com as sprints(PC).|
 |APC|Porcentagem Completa Real|Pontos Completos Sprint(PC) / Pontos Planejados Totais(PRP)|
 |PPC|Porcentagem Planejada Completa|Número da Sprinte atual / Número total de sprints|
-|BAC|Custo Total Planejado|Pontos Planejados Totais(PRP) * Custo do ponto|
-|AC|Custo Real|Pontos Completos Reais (PCR) * Custo Do Ponto|
+|CP|Custo por ponto|Um ponto equivale a um dia de trabalho, logo equivale ao (Preço do profissional por hora) * (Horas de trabalho diárias) * (Quantidade de integrantes trabalhando nesse ponto)|
+|BAC|Custo Total Planejado|Pontos Planejados Totais(PRP) * Custo do ponto(CP)|
+|AC|Custo Real|Pontos Completos Reais (PCR) * Custo Do Ponto(CP)|
 |PV|Valor Planejado|Porcentagem planejada Completa (PPC) * Custo Total Planejado (BAC)|
 |EV|Valor Agregado|Porcentagem Completa Real (APC) * Custo Total Planejado (BAC)|
 |CV|Variação De Custo|Valor Agregado(EV) - Custo Real(AC)|
@@ -39,6 +40,6 @@ Para isso foi definido o uso das métricas descritas na seção seguinte. Além 
 <a name="evm" /></a>
 ## EVM
 
-O EVM do projeto pode ser encontrado <a href="#">aqui</a>.
-
-IMAGEM DO AVMAGILE
+|Sprint|PC|PA|PR|PRP|RPC|APC|PPC|CP|BAC|AC|PV|EV|CV|SV|CPI|SPI|
+|:----:|--|--|--|---|---|---|---|---|--|--|--|--|--|---|---|
+|Sprint01|96|0|0|282|96|34%|16%|R$ 66,32|R$ 17.292,24|R$ 5.886,72|R$ 2.766,76|R$ 5.879,36||
