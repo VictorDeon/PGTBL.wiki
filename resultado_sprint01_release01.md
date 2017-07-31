@@ -100,7 +100,7 @@ Evolução do número de issues ao longo do tempo. Cada linha representa quantas
 
 ![issues](https://user-images.githubusercontent.com/14116020/28756999-79e6ee34-7550-11e7-8a53-f5fc601be06d.png)
 
-### 7.1.1 Nível de gravidade em issues
+#### 7.1.1 Nível de gravidade em issues
 
 Evolução da gravidade das issues ao longo do tempo. Cada seção representa a porcentagem de avisos(warning), informações(info) e erros(error) que Codacy detectou.
 
