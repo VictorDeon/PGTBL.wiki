@@ -38,7 +38,7 @@ O processo de medição deve ser estabelecido durante o projeto para assegurar q
 
 O processo utilizado será o GQM já que o GQM é uma abordagem mais específica, pois define questões para um objetivo específico e a partir das questões são definidas as métricas. A ideia base desta abordagem é, para cada meta estabelecida dentro da organização, identificar questões possíveis de serem respondidas com a análise de medidas coletadas para métricas, sendo a Medição então fundamentada em metas que a organização visa alcançar. O modelo de medida proposto por este método contém três níveis: **conceitual** (objetivos), **operacional** (questões) e **quantitativo** (métricas).
 
-Um processo de medição de software direcionado aos objetivos produz medidas que provêem informações para importantes questões de negócio previamente identificadas. Uma vez que as medidas podem ser rastreadas de volta aos objetivos da organização, as atividades de coleta de dados não são executadas apenas pelo ato de coletar medidas, e sim com o propósito de que os dados coletados sejam analisados de forma a manter o foco nestes objetivos.
+Um processo de medição de software direcionado aos objetivos produz medidas que proveem informações para importantes questões de negócio previamente identificadas. Uma vez que as medidas podem ser rastreadas de volta aos objetivos da organização, as atividades de coleta de dados não são executadas apenas pelo ato de coletar medidas, e sim com o propósito de que os dados coletados sejam analisados de forma a manter o foco nestes objetivos.
 
 O GQM é composto das seguintes fases:
 
@@ -115,7 +115,7 @@ As questões são o foco de qualidade que deve ser respondido através das métr
 |Tópico|Descrição|
 |------|---------|
 |**Foco na qualidade**|São as questões focadas na qualidade|
-|**Fontes de variáção**|É o que pode variar no decorrer da coleta das métricas para responder às questões|
+|**Fontes de variação**|É o que pode variar no decorrer da coleta das métricas para responder às questões|
 |**Hipótese de Baseline**|Como a equipe no momento responderia essas questões|
 |**Impactos nas hipóteses de Baseline**|São os impactos que as fontes de variação causam nas hipóteses de baseline.|
 
@@ -125,9 +125,9 @@ As questões são o foco de qualidade que deve ser respondido através das métr
 
 * Q1.1 O software está com uma cobertura de código aceitável?
 
-* Q1.2 A qualidade do codigo está aceitável?
+* Q1.2 A qualidade do código está aceitável?
 
-#### 3.1.2 Fontes de variáção
+#### 3.1.2 Fontes de variação
 
 * Complexidade de código
 
@@ -151,7 +151,7 @@ As questões são o foco de qualidade que deve ser respondido através das métr
 
 * Q2.1 A equipe está tendo conhecimento suficiente para desenvolver a aplicação?
 
-#### 3.2.2 Fontes de variáção
+#### 3.2.2 Fontes de variação
 
 * Conhecimento da equipe em relação a tecnologia.
 
@@ -174,17 +174,17 @@ Será feito o uso de cinco métricas de qualidade de código e uma de conhecimen
 
 * Cobertura de Testes;
 
-* indice de qualidade GPA;
+* índice de qualidade (Certification);
 
-* Complexidade Ciclomática dos arquivos;
+* Segurança;
 
 * Quantidade de issues geradas pela ferramenta de análise estática;
 
-* Churn: Alterações de arquivo;
+* Churn: Alterações de arquivo e Complexidade ciclomática;
 
 * Quadro de conhecimento
 
-O acompanhamento dos valores das métricas será realizado com auxílio das ferramentas discutidas em [Ferramentas Utilizadas](#ferramentas). As métricas são coletadas a partir da branch dev. A coleta é realizada após a finalização de cada funcionalidade e serão utilizadas para avaliar a necessidade de refatoração, conforme deliberado em cada métrica e possivelmente apontar vícios de programação, de forma que a equipe de gerência pode sugerir melhorias antes da codificação de novas funcionalidades e antes de disponibilizar o código na branch master.
+O acompanhamento dos valores das métricas será realizado com auxílio das ferramentas discutidas em [Ferramentas Utilizadas](#ferramentas). As métricas são coletadas a partir da branch dev/master. A coleta é realizada após a finalização de cada funcionalidade e serão utilizadas para avaliar a necessidade de refatoração, conforme deliberado em cada métrica e possivelmente apontar vícios de programação, de forma que a equipe de gerência pode sugerir melhorias antes da codificação de novas funcionalidades e antes de disponibilizar o código na branch master.
 
 ### 4.1 Tipos de métricas
 
@@ -250,7 +250,7 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
         <ul>
             <li><b>Responsável</b>: Equipe de Gerência</li>
             <li><b>Periodicidade ou Evento</b>​: por sprint</li>
-            <li><b>Procedimentos​</b>: Será verificado utilizando uma ferramenta de cobertura de teste chamada coverage ou codeclimate que rodará dentro do software, ela gera um tracking dos arquivos que necessitam de teste. Esse tracking demonstra uma porcentagem para cada arquivo, que indica a cobertura de testes deste.</li>
+            <li><b>Procedimentos​</b>: Será verificado utilizando uma ferramenta de cobertura de teste chamada [codacy](https://www.codacy.com/app/VictorArnaud/TBL-Service/dashboard) que rodará dentro do software, ela gera um tracking dos arquivos que necessitam de teste. Esse tracking demonstra uma porcentagem para cada arquivo, que indica a cobertura de testes deste.</li>
             <li><b>Armazenamento</b>: ​ Resultados da sprint - Wiki</li>
         </ul>
     </td>
@@ -276,23 +276,23 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
         <ul>
             <li><b>Dimensão</b>: Segurança e Manutenibilidade na produção e evolução de software</li>
             <li><b>Característica</b>: Segurança</li>
-            <li><b>Subcaracterística</b>: Integridade - Verifique a integridade do sistema em relação ao código construído.</li>
+            <li><b>Sub-característica</b>: Integridade - Verifique a integridade do sistema em relação ao código construído.</li>
             <li><b>Característica</b>​: Manutenibilidade</li>
-            <li><b>Subcaracterística</b>: Testabilidade - Verifica se os testes do código construído estão cobrindo as linhas de código necessárias.</li>
+            <li><b>Sub-característica</b>: Testabilidade - Verifica se os testes do código construído estão cobrindo as linhas de código necessárias.</li>
         </ul>
     </td>
   </tr>
 </table>
 
-### 5.2 Indice GPA
+### 5.2 Índice de certificação de projeto
 
 <table>
   <tr>
-    <td colspan="2"><b>Questão 1.2 A qualidade do código está aceitavel?</b></td>
+    <td colspan="2"><b>Questão 1.2 A qualidade do código está aceitável?</b></td>
   </tr>
   <tr>
     <td><b>Objetivo da medição</b></td>
-    <td>Verificar o índice de qualidade GPA (Grade Point Average) do codeclimate</td>
+    <td>Verificar o índice de qualidade (Certificate Project)</td>
   </tr>
   <tr>
     <td><b>Entidade</b></td>
@@ -312,7 +312,7 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
         <ul>
             <li><b>Responsável</b>: Equipe de Gerência</li>
             <li><b>Periodicidade ou Evento</b>: por sprint</li>
-            <li><b>Procedimentos​</b>: Verificar o índice de qualidade GPA disponibilizado pela ferramenta codeclimate que indicar a qualidade de código total de um repositório.</li>
+            <li><b>Procedimentos​</b>: Verificar o índice de qualidade disponibilizado pela ferramenta codacy que indicar a qualidade de código total de um repositório.</li>
             <li><b>Armazenamento</b>: ​ Resultados da sprint - Wiki</li>
         </ul>
     </td>
@@ -322,15 +322,15 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
     <td>
         <ul>
             <li><b>Responsável</b>: Equipe de Gerência</li>
-            <li><b>Valor aceitável</b>: Acima de 3.0, refatorar sempre que possível o código até atingir o valor ótimo.</li>
-            <li><b>Valor ótimo</b>: 4.0, manter a qualidade do código estável..</li>
-            <li><b>Valor preocupante</b>: Abaixo de 3.0, priorizar a refatoração do código com urgência, e focar todos os esforços possíveis a fim de aumentar o GPA.</li>
+            <li><b>Valor aceitável</b>: B e C, refatorar sempre que possível o código até atingir o valor ótimo.</li>
+            <li><b>Valor ótimo</b>: A, manter a qualidade do código estável..</li>
+            <li><b>Valor preocupante</b>: D e F, priorizar a refatoração do código com urgência, e focar todos os esforços possíveis a fim de aumentar o GPA.</li>
         </ul>
     </td>
   </tr>
   <tr>
     <td><b>Indicadores</b></td>
-    <td>O resultado desta métrica será dado em um valor entre 0.0 e 4.0, onde 0.0 significa que o código pode ir para o lixo, 1.0 significa que o código está ruim, 2.0 significa nota que o código está na média, 3.0 o código está bom e 4.0 o código está com uma qualidade excelente.</td>
+    <td>O resultado desta métrica será dado em um índice entre F e A, onde F significa que o código pode ir para o lixo, D significa que o código está ruim, C significa nota que o código está na média, B o código está bom e A o código está com uma qualidade excelente.</td>
   </tr>
   <tr>
     <td><b>Qualidade de Produto de Software</b></td>
@@ -338,23 +338,82 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
         <ul>
             <li><b>Dimensão</b>: Qualidade interna de código</li>
             <li><b>Característica</b>​: Manutenibilidade</li>
-            <li><b>Subcaracterística</b>: Modificabilidade - Verificar a modificabilidade medindo a qualidade interna de código.</li>
+            <li><b>Sub-característica</b>: Modificabilidade - Verificar a modificabilidade medindo a qualidade interna de código.</li>
             <li><b>Característica</b>: Segurança</li>
-            <li><b>Subcaracterística</b>: Integridade - Verifique a integridade do sistema em relação a produção do software</li>
+            <li><b>Sub-característica</b>: Integridade - Verifique a integridade do sistema em relação a produção do software</li>
         </ul>
     </td>
   </tr>
 </table>
 
-### 5.3 Complexidade ciclomática
+### 5.3 Segurança
 
 <table>
   <tr>
-    <td colspan="2"><b>Questão 1.2 A qualidade do código está aceitavel?</b></td>
+    <td colspan="2"><b>Questão 1.2 A qualidade do código está aceitável?</b></td>
   </tr>
   <tr>
     <td><b>Objetivo da medição</b></td>
-    <td>Esta métrica avalia a quantidade de caminhos de execução independentes a partir de um código fonte.</td>
+    <td>Esta métrica avalia a segurança do nosso código evitando ataques perigosos de usuários maliciosos.</td>
+  </tr>
+  <tr>
+    <td><b>Entidade</b></td>
+    <td>Produto</td>
+  </tr>
+  <tr>
+    <td><b>Tipo</b></td>
+    <td>Métrica objetiva, direta e externa</td>
+  </tr>
+  <tr>
+    <td><b>Escala da Medição</b></td>
+    <td>Nominal</td>
+  </tr>
+  <tr>
+    <td><b>Coleta</b></td>
+    <td>
+        <ul>
+            <li><b>Responsável</b>: Equipe de Gerência</li>
+            <li><b>Periodicidade ou Evento</b>​: por sprint</li>
+            <li><b>Procedimentos​</b>: A segurança se da através de uma lista de técnicas de segurança disponibilizado pela ferramenta Codacy, entre essas técnicas temos: CSRF, Command Injection, Auth, Cryptography, Input validation, SQL Injection, entre outras.</li>
+            <li><b>Armazenamento</b>: ​ Resultados da sprint - Wiki</li>
+        </ul>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Análise</b></td>
+    <td>
+        <ul>
+            <li><b>Responsável</b>: Equipe de Gerência</li>
+            <li><b>Valor aceitável</b>: Verde, manter segurança estável.</li>
+            <li><b>Valor preocupante</b>: vermelho, verificar o que é possível fazer para melhorar a segurança no ponto em que estiver vermelho.</li>
+        </ul>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Indicadores</b></td>
+    <td>O resultado desta métrica será dado de acordo com duas cores básicas, se tiver vermelho quer dizer que a segurança do software está instável e se tiver verde a segurança está boa.</td>
+  </tr>
+  <tr>
+    <td><b>Qualidade de Produto de Software</b></td>
+    <td>
+        <ul>
+            <li><b>Dimensão</b>: Qualidade interna de código</li>
+            <li><b>Característica</b>​: Segurança</li>
+            <li><b>Sub-característica</b>: Integridade - Verifique a integridade do sistema em relação a produção do software</li>
+        </ul>
+    </td>
+  </tr>
+</table>
+
+### 5.4 Churn: Alterações de arquivo e complexidade ciclomática
+
+<table>
+  <tr>
+    <td colspan="2"><b>Questão 1.2 A qualidade do código está aceitável?</b></td>
+  </tr>
+  <tr>
+    <td><b>Objetivo da medição</b></td>
+    <td>Esta métrica diz respeito ao número de vezes que um arquivo foi alterado nos últimos 90 dias (Churn) e avalia a quantidade de caminhos de execução independentes a partir de um código fonte (Complexidade Ciclomática). Através delas a equipe de gerenciamento se encarrega de identificar pontos do projeto que estão demandando maior trabalho da equipe e tem uma grande complexidade utilizando como base os arquivos que mudam mais frequentemente avaliando quais são as suas qualidades relativas, em outras palavras, essas métricas fornece base técnica para avaliação empírica do direcionamento de esforços no projeto. Tal métrica é útil para avaliar fragilidades de especificações que podem estar gerando valores altos. Logo ela serve como base para a equipe decidir sobre refatorações em especificações, especialmente arquiteturais.</td>
   </tr>
   <tr>
     <td><b>Entidade</b></td>
@@ -374,7 +433,7 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
         <ul>
             <li><b>Responsável</b>: Equipe de Gerência</li>
             <li><b>Periodicidade ou Evento</b>​: por sprint</li>
-            <li><b>Procedimentos​</b>: A complexidade ciclomática será avaliada como métrica através da engine Rudon do Code Climate, ela é analisada por arquivo. O Flake8 fornece uma visualização prévia em tempo de desenvolvimento sobre vícios anti-patterns que possam impactar nesta métrica de forma que será necessário utilizar o Flake8 ao final de cada caso de uso, antes de fazer o merge. O Code Climate vem como complemento validador, é através dele que é avaliada a necessidade de refatoração</li>
+            <li><b>Procedimentos</b>: A ferramenta codacy gera um gráfico chamado Churn/Complexity onde terá vários pontos coloridos em diferentes posições do gráfico, o eixo X do gráfico é o CHURN e o eixo Y é a Complexidade dos arquivos, nesse gráfico que iremos coletar as informações.</li>
             <li><b>Armazenamento</b>: ​ Resultados da sprint - Wiki</li>
         </ul>
     </td>
@@ -384,15 +443,15 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
     <td>
         <ul>
             <li><b>Responsável</b>: Equipe de Gerência</li>
-            <li><b>Valor aceitável</b>: B, refatorar sempre que possível o código do arquivo até atingir o valor ótimo.</li>
-            <li><b>Valor ótimo</b>: A, manter a qualidade do código do arquivo estável..</li>
-            <li><b>Valor preocupante</b>: C, D e F, priorizar a refatoração do código do arquivo com urgência, e focar todos os esforços possíveis a fim de aumentá-lo para o valor ótimo.</li>
+            <li><b>Valor aceitável</b>: B e arquivos a esquerda e abaixo do gráfico, refatorar sempre que possível o código do arquivo até atingir o valor ótimo.</li>
+            <li><b>Valor ótimo</b>: A e arquivos a esquerda e abaixo do gráfico, manter a qualidade do código do arquivo estável.</li>
+            <li><b>Valor preocupante</b>: C, D e F e arquivos a direita e acima do gráfico, priorizar a refatoração do código do arquivo com urgência, e focar todos os esforços possíveis a fim de aumentá-lo para o valor ótimo.</li>
         </ul>
     </td>
   </tr>
   <tr>
     <td><b>Indicadores</b></td>
-    <td>O resultado desta métrica será dado em um valor entre F e A, onde F, D e C significa que a uma complexidade está muito grande, consequentemente gera complexidade computacional custosa podendo refletir em tempo de espera em consultas, B significa que o código do arquivo não está ruim, A significa que o código do arquivo está com uma complexidade baixa o que é excelente.</td>
+    <td>O resultado desta métrica será dado um gráfico com pontos coloridos separados em posições distintas, os arquivos que tiverem mais a esquerda e abaixo no gráfico terá uma cor normalmente verde a amarela e indicadores A e B, é um valor de ótimo para aceitável, o os pontos/arquivos que tiverem a direita e acima do gráfico terá cores laranja para vermelho com indices de C, D e F que são valores preocupantes que necessitam ser observados, consequentemente gera complexidade computacional custosa podendo refletir em tempo de espera em consultas. Pode ser útil para identificar churn alto, arquivos de baixa qualidade dentro de um repositório. O eixo X deste gráfico é o churn do arquivo, quanto mais a esquerda, é melhor. O eixo Y é a complexidade, quanto mais abaixo é melhor.</td>
   </tr>
   <tr>
     <td><b>Qualidade de Produto de Software</b></td>
@@ -400,71 +459,9 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
         <ul>
             <li><b>Dimensão</b>: Qualidade interna de código</li>
             <li><b>Característica</b>​: Manutenibilidade</li>
-            <li><b>Subcaracterística</b>: Modificabilidade - Verificar a modificabilidade medindo a qualidade interna de código.</li>
-            <li><b>Característica</b>​: Segurança</li>
-            <li><b>Subcaracterística</b>: Integridade - Verifique a integridade do sistema em relação a produção do software</li>
-        </ul>
-    </td>
-  </tr>
-</table>
-
-### 5.4 Churn: Alterações de arquivo
-
-<table>
-  <tr>
-    <td colspan="2"><b>Questão 1.2 A qualidade do código está aceitavel?</b></td>
-  </tr>
-  <tr>
-    <td><b>Objetivo da medição</b></td>
-    <td>Esta métrica diz respeito ao número de vezes que um arquivo foi alterado nos últimos 90 dias. Através dela a equipe de gerenciamento se encarrega de identificar pontos do projeto que estão demandando maior trabalho da equipe utilizando como base os arquivos que mudam mais frequentemente avaliando quais são as suas qualidades relativas, em outras palavras, esta métrica fornece base técnica para avaliação empírica do direcionamento de esforços no projeto. Tal métrica é útil para avaliar fragilidades de especificações que podem estar gerando valores altos para esta métrica. Logo ela serve como base para a equipe decidir sobre refatorações em especificações, especialmente arquiteturais.</td>
-  </tr>
-  <tr>
-    <td><b>Entidade</b></td>
-    <td>Produto</td>
-  </tr>
-  <tr>
-    <td><b>Tipo</b></td>
-    <td>Métrica objetiva, direta e interna</td>
-  </tr>
-  <tr>
-    <td><b>Escala da Medição</b></td>
-    <td>Nominal</td>
-  </tr>
-  <tr>
-    <td><b>Coleta</b></td>
-    <td>
-        <ul>
-            <li><b>Responsável</b>: Equipe de Gerência</li>
-            <li><b>Periodicidade ou Evento</b>​: por sprint</li>
-            <li><b>Procedimentos</b>: A ferramenta code climate gera um gráfico chamado Churn onde terá vários pontos coloridos em diferentes posições do gráfico, é nesse gráfico que iremos coletar as informações.</li>
-            <li><b>Armazenamento</b>: ​ Resultados da sprint - Wiki</li>
-        </ul>
-    </td>
-  </tr>
-  <tr>
-    <td><b>Análise</b></td>
-    <td>
-        <ul>
-            <li><b>Responsável</b>: Equipe de Gerência</li>
-            <li><b>Valor aceitavel</b>: Amarelo, Avaliar de acordo com disponibilidade de tempo.</li>
-            <li><b>Valor ótimo</b>: Verde, aceitar e manter.</li>
-            <li><b>Valor preocupante</b>: Vermelho, laranja, avaliar obrigatoriamente</li>
-        </ul>
-    </td>
-  </tr>
-  <tr>
-    <td><b>Indicadores</b></td>
-    <td>O resultado desta métrica será dado um gráfico com pontos coloridos separados em posições distintas, os arquivos que tiverem mais a esquerda e abaixo no gráfico terá uma cor normalmente verde a amarela, é um valor de ótimo para aceitável, o os pontos/arquivos que tiverem a direita e acima do gráfico téra cores laranja para vermelho que são valores preocupantes que necessitam ser observados. Pode ser útil para identificar churn alto, arquivos de baixa qualidade dentro de um repositório. O eixo x deste gráfico é o churn do arquivo, quanto mais a esquerda, é melhor. O eixo y é a qualidade, plotada pelo custo de remediação (quanto tempo levará para melhorar o arquivo), quanto mais abaixo é melhor.</td>
-  </tr>
-  <tr>
-    <td><b>Qualidade de Produto de Software</b></td>
-    <td>
-        <ul>
-            <li><b>Dimensão</b>: Qualidade interna de código</li>
-            <li><b>Característica</b>​: Manutenibilidade</li>
-            <li><b>Subcaracterística</b>: Modificabilidade - Verificar a modificabilidade medindo a qualidade interna de código.</li>
+            <li><b>Sub-característica</b>: Modificabilidade - Verificar a modificabilidade medindo a qualidade interna de código.</li>
             <li><b>Característica</b>: Segurança</li>
-            <li><b>Subcaracterística</b>: Integridade - Verifique a integridade do sistema em relação a produção do software</li>
+            <li><b>Sub-característica</b>: Integridade - Verifique a integridade do sistema em relação a produção do software</li>
         </ul>
     </td>
   </tr>
@@ -474,11 +471,11 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
 
 <table>
   <tr>
-    <td colspan="2"><b>Questão 1.2 A qualidade do código está aceitavel?</b></td>
+    <td colspan="2"><b>Questão 1.2 A qualidade do código está aceitável?</b></td>
   </tr>
   <tr>
     <td><b>Objetivo da medição</b></td>
-    <td>Verificar a quantidade de issues geradas pela ferramenta de análise estática</td>
+    <td>Verificar a quantidade de issues geradas pela ferramenta de análise estática e identificar sua categoria e nível de gravidade</td>
   </tr>
   <tr>
     <td><b>Entidade</b></td>
@@ -498,7 +495,7 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
         <ul>
             <li><b>Responsável</b>: Equipe de Gerência</li>
             <li><b>Periodicidade ou Evento</b>: por sprint</li>
-            <li><b>Procedimentos</b>: Verificar a quantidade de issues geradas pela ferramenta de análise estática Code Climate.</li>
+            <li><b>Procedimentos</b>: Verificar a quantidade de issues por categoria geradas pela ferramenta de análise estática Code Climate e o nível de gravidade de cada uma.</li>
             <li><b>Armazenamento</b>: ​ Resultados da sprint - Wiki</li>
         </ul>
     </td>
@@ -508,15 +505,15 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
     <td>
         <ul>
             <li><b>Responsável</b>: Equipe de Gerência</li>
-            <li><b>Valor aceitável</b>: Menor que 100 issues, Refatorar sempre que possível o código até atingir o valor aconselhado.</li>
+            <li><b>Valor aceitável</b>: Menos de 50 issues, Refatorar sempre que possível o código até atingir o valor ótimo.</li>
             <li><b>Valor ótimo</b>: Nenhuma issue, Manter a qualidade do código estável.</li>
-            <li><b>Valor preocupante</b>: Maior que 100 issues, Priorizar a refatoração do código com urgência utilizando de preferência folhas de estilo, e focar todos os esforços possíveis a fim de diminuir a quantidade de issues.</li>
+            <li><b>Valor preocupante</b>: Maior que 50 issues, Priorizar a refatoração do código com urgência utilizando de preferência folhas de estilo, e focar todos os esforços possíveis a fim de diminuir a quantidade de issues.</li>
         </ul>
     </td>
   </tr>
   <tr>
     <td><b>Indicadores</b></td>
-    <td>O resultado desta métrica será dado em um valor que é a quantidade de issues que a ferramenta de análise estática de código encontrou, a ferramenta utiliza folhas de estilos normalmente adotadas para padronizar as linguagens, por exemplo a pep8 que é uma folha de estilo para a linguagem python padronizando seu código.</td>
+    <td>O resultado desta métrica será dado em um valor que é a quantidade de issues que a ferramenta de análise estática de código encontrou, a ferramenta utiliza folhas de estilos normalmente adotadas para padronizar as linguagens, por exemplo a pep8 que é uma folha de estilo para a linguagem python padronizando seu código. Além disso cada issue é separado em categorias entre elas as mais importantes são Style, Error Prone, Unused code, security e code complexity e em níves de gravidade como Info, Warning e Error, que podem ajudar a escolher e priorizar quais issues são mais importantes para arrumar.</td>
   </tr>
   <tr>
     <td><b>Qualidade de Produto de Software</b></td>
@@ -524,9 +521,9 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
         <ul>
             <li><b>Dimensão</b>: Qualidade interna de código</li>
             <li><b>Característica</b>​: Manutenibilidade</li>
-            <li><b>Subcaracterística</b>: Modificabilidade - Verificar a modificabilidade medindo a qualidade interna de código.</li>
+            <li><b>Sub-característica</b>: Modificabilidade - Verificar a modificabilidade medindo a qualidade interna de código.</li>
             <li><b>Característica</b>​: Segurança</li>
-            <li><b>Subcaracterística</b>: Integridade - Verifique a integridade do sistema em relação a produção do software</li>
+            <li><b>Sub-característica</b>: Integridade - Verifique a integridade do sistema em relação a produção do software</li>
         </ul>
     </td>
   </tr>
@@ -570,8 +567,8 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
     <td>
         <ul>
             <li><b>Responsável</b>: Equipe de Gerência</li>
-            <li><b>Valor aceitavel</b>: :neutral_face:, Estudar a tecnologia sempre que houver tempo.</li>
-            <li><b>Valor ótimo</b>: :sunglasses: e :relieved:, Tem dominio sobre a tecnologia.</li>
+            <li><b>Valor aceitável</b>: :neutral_face:, Estudar a tecnologia sempre que houver tempo.</li>
+            <li><b>Valor ótimo</b>: :sunglasses: e :relieved:, Tem domínio sobre a tecnologia.</li>
             <li><b>Valor preocupante</b>: :confused: e :worried:, Criar dojos e estudar a tecnologia mais a fundo com a equipe.</li>
             <li><b>Desistência</b>: :trollface:, Encontrar outra tecnologia para substituí-la na função que ela ia desempenhar.</li>
         </ul>
@@ -602,7 +599,7 @@ Junto com o processo de GQM que foi o paradigma que norteou a equipe durante as 
     <td>M1.1.1 Cobertura de Testes</td>
   </tr>
   <tr>
-    <td rowspan="4">Q1.2 A qualidade do código está aceitavel?</td>
+    <td rowspan="4">Q1.2 A qualidade do código está aceitável?</td>
     <td>M1.2.1 Indice de qualidade GPA</td>
   </tr>
   <tr>
@@ -626,13 +623,13 @@ Junto com o processo de GQM que foi o paradigma que norteou a equipe durante as 
 
 ### 7.1 Qualidade de código
 
-O [PEP8 - Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/) estabelece padrões de codificação que devem ser utilizados na implementação do software. A partir do PEP8 foi desenvolvido a Folha de estilo que visa aplicar uniformidade na escrita de código buscando melhorar a qualidade do mesmo em termos de legibilidade e manutenibilidade. Nela constam parâmetros tais como espaçamentos, linhas em branco, nomes de funções, variáveis e afins, e pequenas técnicas simplistas que visam impactar em um código mais eficaz através da identificação de anti-patterns.
+O [PEP8 - Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/) estabelece padrões de codificação que devem ser utilizados na implementação do software. A partir do PEP8 foi desenvolvido a Folha de estilo que visa aplicar uniformidade na escrita de código buscando melhorar a qualidade do mesmo em termos de legibilidade e manutenibilidade. Nela constam parâmetros tais como espaçamentos, linhas em branco, nomes de funções, variáveis e afins, e pequenas técnicas simplistas que visam impactar em um código mais eficaz através da identificação de anti-patterns, a ferramenta Codacy utiliza do pylint para padronizar a folha de estilo no código.
 
 ### 7.2 Integração Contínua
 
 É uma prática de integração frequente das diversas partes de código de forma a evitar precocemente diversos problemas que possam surgir em uma integração de código tardia. O desenvolvimento do projeto contará com auxílio da ferramenta Travis CI para integração contínua de código.
 
-O Travis apresenta um dashboard com todas as builds feitas. As builds são feitas toda vez que há um novo commit no repositório do projeto na branch dev, o travis irá travar qualquer pull request que não passe na build, testes e que esteja com a qualidade de código ruim.
+O Travis apresenta um dashboard com todas as builds feitas. As builds são feitas toda vez que há um novo commit no repositório do projeto na branch dev, o Travis irá travar qualquer pull request que não passe na build, testes e que esteja com a qualidade de código ruim.
 
 ### 7.3 Usabilidade
 
@@ -645,15 +642,17 @@ Utilizar de algumas ferramentas de UX para que o software possa ter uma boa acei
 
 * [Travis CI](https://travis-ci.org/) - Integração contínua.
 
-* [Flake8](https://pypi.python.org/pypi/flake8/) - Adequação a folha de estilo; Análise estática; Prevenção de impacto em Complexidade Ciclomática.
+* [pylint](https://pypi.python.org/pypi/flake8/) - Adequação a folha de estilo; Análise estática; Prevenção de impacto em Complexidade Ciclomática.
 
-* [Coveralls](https://coveralls.io/) - Contabilidade de cobertura de testes.
-
-* [Code Climate](https://codeclimate.com/) - Avaliação das métricas de complexidade ciclomática e Churn.
+* [Codacy](https://codeclimate.com/) - Avaliação das métricas de qualidade de código e cobertura de testes.
 
 * [Bootstrap](http://getbootstrap.com/) - Framework para implementação de interface de usuário responsiva e melhoria da experiência de usuário como um todo.
 
 * [HTML/CSS](https://www.w3schools.com/) - Ferramenta para criação do protótipos de alta fidelidade que será usado no sistema também.
+
+* [Vagrant](https://www.vagrantup.com/docs/) - Ferramenta para gerar o ambiente de desenvolvimento do projeto e produção.
+
+* [Docker](https://docs.docker.com/) - Ferramenta para gerar o container de produção do projeto.
 
 <a name="controle" /></a>
 ## 5. Monitoramento e Controle da Qualidade
@@ -661,7 +660,5 @@ Utilizar de algumas ferramentas de UX para que o software possa ter uma boa acei
 * **Documentação**: A equipe de gerência de projeto deverão realizar uma leitura minuciosa dos planos de gerenciamento após tais serem elaborados, de forma a elucidar eventuais falhas ou melhorias aplicáveis.
 
 * **Métricas**: Ao final de cada iteração da fases de construção e transição realizar a coleta das métricas estabelecidas e avaliar se os padrões de qualidade estão sendo atendidos. Caso não estejam, a equipe deverá tentar alocar tempo para refatoração do código de acordo com os indicadores das métricas, essas métricas serão apresentadas a equipe de desenvolvimento sempre nas retrospectiva da sprint.
-
-* **Folha de estilo**: Ao final de cada caso de uso, um desenvolvedor deverá fazer uso da ferramenta Flake8 para checar eventuais incoerências com a folha de estilo identificadas durante o desenvolvimento. Dessa forma, a integração do novo código será aceita somente após a validação com o Flake8.
 
 * **Usabilidade**: Os desenvolvedores deverão se ater previamente a responsividade das telas, conforme requisito não funcional de usabilidade especificado. Ao final de cada iteração serão realizadas rotinas de verificação de responsividade das telas e facilidade de uso.
