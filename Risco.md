@@ -136,8 +136,10 @@ O impacto mede o quão prejudicial um risco é ao projeto como um todo, a seguir
 |Médio|6-14 |Melhorar o risco|
 |Alto |15-25|Explorar o risco|
 
-<a name="controle-negativo" /></a>
-## 5. Controle de riscos negativos
+<a name="controle" /></a>
+## 5. Controle de riscos
+
+### 5.1 Riscos negativos
 
 |Risco|Probabilidade|Impacto|Prioridade|Estratégia de controle|Responsável|
 |:---:|:------------|:------|:---------|:---------------------|:----------|
@@ -153,8 +155,7 @@ O impacto mede o quão prejudicial um risco é ao projeto como um todo, a seguir
 |RN10|3 - Moderado|5 - Muito alta|15 - Alto: Prevenção do risco|Adquirir dinheiro para consertar o equipamento o mais rápido possível|Victor Arnaud|
 |RN11|4 - Alta|5 - Muito alta|20 - Alto: Prevenção do risco|Melhorar a forma de comunicação da equipe, escolhendo outras formas de comunicação e melhorar o comprometimento da mesma|Victor Arnaud|
 
-<a name="controle-positivo"></a>
-## 6. Controle de riscos positivos
+### 5.2 Riscos positivos
 
 |Risco|Probabilidade|Impacto|Prioridade|Estratégia de controle|Responsável|
 |:---:|:------------|:------|:---------|:---------------------|:----------|
@@ -163,7 +164,7 @@ O impacto mede o quão prejudicial um risco é ao projeto como um todo, a seguir
 |RP03|3 - Moderada|4 - Alta|12 - Médio: Melhorar o risco|Ao finalizar o projeto divulgar para terceiros melhorarem o mesmo.|Victor Arnaud|
 
 <a name="swot"></a>
-## 7. Análise SWOT
+## 6. Análise SWOT
 
 A metodologia utilizada para identificação dos Riscos será a aplicação da técnica SWOT (Forças, Oportunidades, Fraquezas e Ameaças). Essa é uma ferramenta que auxilia na formação estratégica identificando possíveis riscos, oportunidades e os pontos fortes e fracos do projeto e da equipe.
 
