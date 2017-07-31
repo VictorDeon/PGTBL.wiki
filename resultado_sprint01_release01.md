@@ -199,7 +199,7 @@ Não houve ajuste no cronograma.
 |PC|Pontos Completados|Pontos completos em cada sprint, considerando somente as histórias agregadas ao cliente|96|
 |PA|Pontos Adicionados|São os pontos adicionados em cada sprint, podendo ser positivos ou negativos|0|
 |PR|Pontos Replanejados|São os pontos replanejados em cada sprint, podendo ser positivos ou negativos|0|
-|PRP|Pontos Planejados Da Release|É a soma dos Pontos Planejados Inicialmente para a Release + PA + PR|282|
+|PRP|Pontos Planejados Da Release|É a soma dos Pontos Planejados Inicialmente para a Release + PA + PR|250|
 |RPC|Pontos Completos Na Release|É a soma dos pontos completos na release, de acordo com as sprints(PC).|96|
 |APC|Porcentagem Completa Real|Pontos Completos Sprint(PC) / Pontos Planejados Totais(PRP)|34%|
 |PPC|Porcentagem Planejada Completa|Número da Sprinte atual / Número total de sprints|17%|
