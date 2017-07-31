@@ -99,7 +99,7 @@ Os passos para configuração do ambiente estão definidos abaixo.
 
 7. Dentro do ambiente você precisa instalar todos os pacotes do software, incluindo o django, esses pacotes se encontram no arquivo **requirements-dev.txt** e você pode instala-los com o comando ```pip3 install -r requeriments-dev.txt``` se der algum problema de permissão insira o sudo na frente.
 
-Com isso você já pode começar a desenvolver o sistema.
+Com isso você já pode começar a desenvolver o sistema, tem vários comandos/atalhos dentro do arquivo **Makefile** que pode facilitar sua vida no desenvolvimento.
 
 **Observações**:
 
