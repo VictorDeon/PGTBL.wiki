@@ -67,7 +67,7 @@ IMAGEM DO VELOCITY
 |Tempo para estudo da tecnologia e desenvolvimento|Não domínio sobre as tecnologias gerando bastante tempo de estudo para realizar o projeto|Estudar a tecnologia do frontend angular4|
 |Documentação quase completa|Não realização do frontend pela falta de conhecimento da tecnologia angular4|Aprofundar e melhorar progressivamente a qualidade do código apesar de que de acordo com as métricas ela está ótima|
 |Todos os possíveis casos de testes feitos|Documentação gerou constantes mudanças ao longo da sprint|Melhorar o diagrama de classe e gerar mais diagramas UML e ferramentas de UX.|
-|Protótipo de alta fidelidade da sprint feito e reutilizável|||
+|Protótipo de alta fidelidade da sprint feito e reutilizável|Distribuição de pontos exagerado gerando um alto custo do projeto|Melhorar a distribuição de pontos por issues|
 
 <a name="revisao" /></a>
 ## 6. Revisão da sprint
@@ -162,7 +162,7 @@ Evolução da cobertura de código do software ao longo do tempo.
 
 |Nome/Tecnologia|Python|Django|Django Rest Framework|Pytest|Angular4|NativeScript|Jasmine|Vagrant|docker|TravisCI|Heroku|AWS|Bootstrap|Gulp|LESS|
 |:--------------|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|
-|Victor Arnaud|:relieved|:neutral_face|:relieved|:neutral_face|:confused|:worried|:worried|:relieved|:neutral_face|:relieved|:neutral_face|:confused|:sunglasses|:worried|:worried|
+|Victor Arnaud|:relieved:|:neutral_face:|:relieved:|:neutral_face:|:confused:|:worried:|:worried:|:relieved:|:neutral_face:|:relieved:|:neutral_face:|:confused:|:sunglasses:|:worried:|:worried:|
 
 <a name="relatorios" /></a>
 ## 8. Relatórios
