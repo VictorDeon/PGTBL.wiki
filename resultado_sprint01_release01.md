@@ -46,6 +46,14 @@ Esse indicador auxilia a equipe à observar a constância dos pontos concluídos
 
 ![burndown](https://user-images.githubusercontent.com/14116020/28756846-eba8735c-754c-11e7-8929-76eba175261e.png)
 
+#### 4.1 Resultado
+
+Como podemos ver não houve constância nos pontos concluídos, apesar de ter queimado todos os pontos não é uma boa prática queimar tudo nos últimos dias da sprint, isso pode causar bugs e stress na equipe.
+
+#### 4.2 Pontos a melhorar
+
+Tentar queimar os pontos ao longo da sprint de maneira que a linha azul coincida com a linha cinza que é o ideal.
+
 <a name="velocity" /></a>
 ## 4. Velocity
 
@@ -77,16 +85,6 @@ FAZER FEEDBACK COM OS STAKEHOLDERS
 <a name="metricas" /></a>
 ## 7. Métricas coletadas
 
-### 7.1 Qualidade do projeto
-
-Qualidade geral do projeto e sua nota de certificação. Vai de A (ótimo) até F (péssimo)
-
-![certification](https://user-images.githubusercontent.com/14116020/28756928-f3edd7d0-754e-11e7-9b6b-f18e3f561d04.png)
-
-Qualidade de cada arquivo ao longo do tempo em cada commit. Vai de A (ótimo) até F (péssimo)
-
-![quality](https://user-images.githubusercontent.com/14116020/28757183-b10c93de-7553-11e7-8dc5-64fcd9224750.png)
-
 ### 7.1 Quantidade de issues por categoria
 
 Evolução do número de issues ao longo do tempo. Cada linha representa quantas issues Codacy detectou por categoria e como eles se envolveram em commits recentes, as categorias que se mantiverem 100% não aparece no gráfico, pois não há issues nessa categoria. Quanto mais baixo os valores melhores.
@@ -102,7 +100,7 @@ Evolução do número de issues ao longo do tempo. Cada linha representa quantas
 
 ![issues](https://user-images.githubusercontent.com/14116020/28756999-79e6ee34-7550-11e7-8a53-f5fc601be06d.png)
 
-### 7.2 Nível de gravidade em issues
+### 7.1.1 Nível de gravidade em issues
 
 Evolução da gravidade das issues ao longo do tempo. Cada seção representa a porcentagem de avisos(warning), informações(info) e erros(error) que Codacy detectou.
 
@@ -112,24 +110,15 @@ Evolução da gravidade das issues ao longo do tempo. Cada seção representa a 
 
 ![severity](https://user-images.githubusercontent.com/14116020/28757006-951edab8-7550-11e7-8e37-6f588c7c166d.png)
 
-### 7.3 CHURN e Complexidade Ciclomatica
+#### 7.1.2 Resultado
 
-Churn representa o número de vezes que cada arquivo foi alterado no git. Quando associamos esse valor à complexidade de um arquivo, podemos detectar **hotspots**(pontos que merecem atenção) nos projetos. Os arquivos que aparecem no canto superior direito (alta complexidade e alta churn) indicam um problema de manutenção e provavelmente precisam ser refatorados.
+Podemos observar que zeramos tanto a quantidade de issues quanto seu gráfico de nível de gravidade delas, isso é excelente já que indica que a qualidade do código está ótima.
 
-![complexy](https://user-images.githubusercontent.com/14116020/28757121-a9302294-7552-11e7-948f-69809fde96c1.png)
+#### 7.1.3 Pontos a melhorar
 
-![file1](https://user-images.githubusercontent.com/14116020/28757234-8af886c0-7554-11e7-8db0-3a453278151b.png)
-![file2](https://user-images.githubusercontent.com/14116020/28757235-8cf9d712-7554-11e7-98da-f7f25c38e08a.png)
+Manter a qualidade estável.
 
-### 7.4 Cobertura de Código
-
-Evolução da cobertura de código do software ao longo do tempo.
-
-![coverage1](https://user-images.githubusercontent.com/14116020/28757190-dc339076-7553-11e7-81b8-8a969d5439bb.png)
-
-![coverage2](https://user-images.githubusercontent.com/14116020/28757192-ddda7502-7553-11e7-8b66-0815b1446f38.png)
-
-### 7.5 Segurança
+### 7.2 Segurança
 
 * **Auth**: A autenticação está presente em quase todos os aplicativos da web hoje em dia.
 * **CSRF**: Cross-Site Request Forgery (CSRF) é um ataque que obriga um usuário final a executar ações indesejadas em um aplicativo web no qual eles estão atualmente autenticados.
@@ -151,6 +140,65 @@ Evolução da cobertura de código do software ao longo do tempo.
 
 ![security](https://user-images.githubusercontent.com/14116020/28757154-58267ee2-7553-11e7-83ab-61af84d128e2.png)
 
+#### 7.2.1 Resultados
+
+Como podemos observar a segurança do software está estável.
+
+#### 7.2.2 Pontos a melhorar
+
+Manter o resultado estável.
+
+### 7.3 CHURN e Complexidade Ciclomática
+
+Churn representa o número de vezes que cada arquivo foi alterado no git. Quando associamos esse valor à complexidade de um arquivo, podemos detectar **hotspots**(pontos que merecem atenção) nos projetos. Os arquivos que aparecem no canto superior direito (alta complexidade e alta churn) indicam um problema de manutenção e provavelmente precisam ser refatorados.
+
+![complexy](https://user-images.githubusercontent.com/14116020/28757121-a9302294-7552-11e7-948f-69809fde96c1.png)
+
+#### 7.3.1 Resultado
+
+Como podemos observar tem arquivos com complexidade ainda um pouco elevada, sào os que estão mais a direita e acima do gráfico que precisam ser monitorado com mais frequência.
+
+#### 7.3.2 Pontos a melhorar
+
+Observar e melhorar arquivos localizados mais a direita e acima do gráfico.
+
+### 7.4 Cobertura de Código
+
+Evolução da cobertura de código do software ao longo do tempo.
+
+![coverage1](https://user-images.githubusercontent.com/14116020/28757190-dc339076-7553-11e7-81b8-8a969d5439bb.png)
+
+![coverage2](https://user-images.githubusercontent.com/14116020/28757192-ddda7502-7553-11e7-8b66-0815b1446f38.png)
+
+#### 7.4.1 Resultados
+
+Estamos com a cobertura de código ótima, acima de 90%, porém ainda existe arquivos que precisam de testes.
+
+#### 7.4.2 Pontos a melhorar
+
+Manter a cobertura de código estável e aumenta-la a medida do possível.
+
+### 7.5 Qualidade do projeto
+
+Qualidade geral do projeto e sua nota de certificação. Vai de A (ótimo) até F (péssimo)
+
+![certification](https://user-images.githubusercontent.com/14116020/28756928-f3edd7d0-754e-11e7-9b6b-f18e3f561d04.png)
+
+Qualidade de cada arquivo ao longo do tempo em cada commit. Vai de A (ótimo) até F (péssimo)
+
+![quality](https://user-images.githubusercontent.com/14116020/28757183-b10c93de-7553-11e7-8dc5-64fcd9224750.png)
+
+![file1](https://user-images.githubusercontent.com/14116020/28757234-8af886c0-7554-11e7-8db0-3a453278151b.png)
+![file2](https://user-images.githubusercontent.com/14116020/28757235-8cf9d712-7554-11e7-98da-f7f25c38e08a.png)
+
+#### 7.5.1 Resultado
+
+Como foi observado nas imagens, todas as categorias de issues estão 100% OK, e a maioria dos arquivos estão com uma qualidade boa, com poucas ou sem issues, complexidade relativamente baixa, e cobertura de código aceitável, logo o projeto tem uma avaliação positiva tendo a certificação de projeto como A.
+
+#### 7.5.2 Pontos a melhorar
+
+Manter a qualidade estável e melhorar principalmente a complexidade de alguns arquivos e sua cobertura de cógigo.
+
 ### 7.6 Conhecimento
 
 * :sunglasses: - Tenho domínio sobre a tecnologia.
@@ -162,7 +210,24 @@ Evolução da cobertura de código do software ao longo do tempo.
 
 |Nome/Tecnologia|Python|Django|Django Rest Framework|Pytest|Angular4|NativeScript|Jasmine|Vagrant|docker|TravisCI|Heroku|AWS|Bootstrap|Gulp|LESS|
 |:--------------|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|
-|Victor Arnaud|:relieved:|:neutral_face:|:relieved:|:neutral_face:|:confused:|:worried:|:worried:|:relieved:|:neutral_face:|:relieved:|:neutral_face:|:confused:|:sunglasses:|:worried:|:worried:|
+|Victor Arnaud|:relieved:|:neutral_face:|:relieved:|:neutral_face:|:confused:|:worried:|:worried:|:relieved:|:neutral_face:|:relieved:|:neutral_face:|:worried:|:sunglasses:|:worried:|:worried:|
+
+#### 7.6.1 Resultados
+
+Melhoramos algumas habilidades ao longo da sprint, as tecnologias que o conhecimento melhorou foram:
+
+* Django Rest Framework
+* Vagrant
+* Travis CI
+* Bootstrap
+
+Conhecimento que se perdeu na sprint:
+
+N/A
+
+#### 7.6.2 Pontos a melhorar
+
+Estudar mais algumas tecnologias como o django, LESS, pytest e python para a próxima sprint.
 
 <a name="relatorios" /></a>
 ## 8. Relatórios
