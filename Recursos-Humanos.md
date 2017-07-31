@@ -47,6 +47,6 @@ A capacitação da equipe de desenvolvimento nas tecnologias utilizadas no proje
 |Angular4|[Victor Arnaud](https://github.com/VictorArnaud)|Documentação oficial e video aulas|
 |NativeScript|[Victor Arnaud](https://github.com/VictorArnaud)|Documentação oficial e video aulas|
 |Docker|[Victor Arnaud](https://github.com/VictorArnaud)|Documentação oficial e video aulas|
-|Heroku e AWS|[Victor Arnaud](https://github.com/VictorArnaud)|Documentação oficial e video aulas|
+|AWS|[Victor Arnaud](https://github.com/VictorArnaud)|Documentação oficial e video aulas|
 |PMBok|[Victor Arnaud](https://github.com/VictorArnaud)|Livros|
-|Testes automatizados|[Victor Arnaud](https://github.com/VictorArnaud)|Documentação oficial do django e angular2|
+|Testes automatizados|[Victor Arnaud](https://github.com/VictorArnaud)|Documentação oficial do django/pytest e angular2|
