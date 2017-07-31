@@ -32,6 +32,8 @@ O escopo do projeto será identificado e documentado seguindo o processo atravé
 1. Documentar especificações do escopo
 1. Validar as especificações do escopo com o cliente
 
+Podemos observar as etapas dentro do processo de **Elicitação** do projeto, alguns artefatos como Canvas de projeto, Léxicos, Cenários entre outros ajudaram a validar e documentar o escopo
+
 ### 2.2 Criação da EAP a partir da especificação do escopo do projeto
 
 Uma vez consolidado o entendimento do escopo do projeto, seguindo o processo apresentado atrás, uma EAP deve ser criada para auxiliar no entendimento comum do projeto entre a equipe desenvolvedora e o cliente. A EAP deve ser definida a partir do processo abaixo descrito.
@@ -41,10 +43,12 @@ Uma vez consolidado o entendimento do escopo do projeto, seguindo o processo apr
 1. Construir a EAP
 1. Validar a EAP com o cliente
 
+A EAP se encontra no [plano de gerenciamento de tempo](https://github.com/TeamBasedLearning/Service/wiki/Tempo)
+
 <a name="controle" /></a>
 ## 3. Controle e Monitoramento do Escopo
 
-Para garantir que o escopo atende as necessidades do projeto as seguintes medidas de monitoramento e e controle serão tomadas ao longo de sua realização.
+Para garantir que o escopo atende as necessidades do projeto as seguintes medidas de monitoramento e controle serão tomadas ao longo de sua realização. Estão documentadas em cada retrospectiva de sprints. 
 
 ### 3.1 Aprovação da EAP
 
