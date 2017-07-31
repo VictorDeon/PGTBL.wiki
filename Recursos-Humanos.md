@@ -30,8 +30,8 @@ O projeto é formado por um três integrantes, na qual um é responsável por du
 
 |Nome|Papel|Responsabilidade|
 |:----------:|:---:|:------------------------|
-|Victor Hugo Arnaud Deon|Gerente de projeto|Planejamento e gerenciamento dos recursos do projeto e controle de qualidade, custo, tempo e escopo do produto.|
-|Victor Hugo Arnaud Deon|Desenvolvedor|Planejar, documentar, desenhar, desenvolver e testar o produto de software do projeto.|
+|Victor Arnaud|Gerente de projeto|Planejamento e gerenciamento dos recursos do projeto e controle de qualidade, custo, tempo e escopo do produto.|
+|Victor Arnaud|Desenvolvedor|Planejar, documentar, desenhar, desenvolver e testar o produto de software do projeto.|
 |Elaine Venson|Stakeholder|Pessoa responsável pelo gerenciamento dos requisitos e por garantir o valor do trabalho realizado através de validações e acompanhamento do trabalho.|
 |Cristiane Soares Ramos|Stakeholder|Pessoa responsável pelo gerenciamento dos requisitos e por garantir o valor do trabalho realizado através de validações e acompanhamento do trabalho.|
 
