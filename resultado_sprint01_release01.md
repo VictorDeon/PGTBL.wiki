@@ -216,6 +216,6 @@ Evolução da cobertura de código do software ao longo do tempo.
 |Controle de Riscos|R$ 475,23|
 |Controle de Aquisição|R$ ??|
 |Controle de Custo|R$ 1.471,68|
-|Total|R$ 1.996,91|
+|Custo total|R$ 1.996,91|
 |Orçamento|R$ 3.832,50|
 |Valor final|R$ ??|
