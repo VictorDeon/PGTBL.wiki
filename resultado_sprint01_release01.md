@@ -67,6 +67,14 @@ Portanto, este valor indica a média de produtividade da equipe até a sprint in
 
 IMAGEM DO VELOCITY
 
+#### 4.1 Resultados
+
+...
+
+#### 4.2 Pontos a melhorar
+
+...
+
 <a name="retro" /></a>
 ## 5. Retrospectiva da sprint
 
