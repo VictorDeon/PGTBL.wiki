@@ -20,22 +20,22 @@ Para isso foi definido o uso das métricas descritas na seção seguinte. Além 
 
 |Sigla|Significado|Descrição/Fórmula|
 |:---:|:----------|:----------------|
-|PC|Pontos Completados|Pontos completos em cada sprint, considerando somente as histórias agregadas ao cliente|
-|PA|Pontos Adicionados|São os pontos adicionados em cada sprint, podendo ser positivos ou negativos|
-|PR|Pontos Replanejados|São os pontos replanejados em cada sprint, podendo ser positivos ou negativos|
-|PRP|Pontos Planejados Da Release|É a soma dos Pontos Planejados Inicialmente para a Release + PA + PR|
-|RPC|Pontos Completos Na Release|É a soma dos pontos completos na release, de acordo com as sprints(PC).|
-|APC|Porcentagem Completa Real|Pontos Completos Sprint(PC) / Pontos Planejados Totais(PRP)|
-|PPC|Porcentagem Planejada Completa|Número da Sprinte atual / Número total de sprints|
-|CP|Custo por ponto|Um ponto equivale a um dia de trabalho, logo equivale ao (Preço do profissional por hora) * (Horas de trabalho diárias) * (Quantidade de integrantes trabalhando nesse ponto)|
-|BAC|Custo Total Planejado|Pontos Planejados Totais(PRP) * Custo do ponto(CP)|
-|AC|Custo Real|Pontos Completos Reais (PCR) * Custo Do Ponto(CP)|
-|PV|Valor Planejado|Porcentagem planejada Completa (PPC) * Custo Total Planejado (BAC)|
-|EV|Valor Agregado|Porcentagem Completa Real (APC) * Custo Total Planejado (BAC)|
-|CV|Variação De Custo|Valor Agregado(EV) - Custo Real(AC)|
-|SV|Variação De Cronograma|Valor Agregado(EV) - Valor Planejado(PV)|
-|CPI|Índice de performance de custo|Valor Agregado(EV) / Custo Real(AC)|
-|SPI|Índice de performance planejado|Valor Agregado(EV) / Valor Planejado(PV)|
+|PC|Pontos Completados na Sprint|Pontos completos em cada sprint, considerando somente as histórias agregadas ao cliente|
+|PA|Pontos Adicionados a Sprint|São os pontos adicionados em cada sprint, podendo ser positivos ou negativos|
+|PR|Pontos Replanejados da Sprint|São os pontos replanejados em cada sprint, podendo ser positivos ou negativos|
+|PRP|Pontos Planejados na Release|É a soma dos Pontos Planejados Inicialmente para a Release + PA + PR|
+|RPC|Pontos Completos na Release atualmente|É a soma dos pontos completos na release, de acordo com as sprints(PC).|
+|PPC|Porcentagem Planejada Completa da Release|Número da Sprinte atual / Número total de sprints|
+|CP|Custo por ponto|Um ponto equivale a uma hora de trabalho, logo equivale ao (Preço do profissional por hora) * (Quantidade de integrantes trabalhando nesse ponto)|
+|APC|Porcentagem Real Completa da Release|PC / PRP|
+|BAC|Custo Total Planejado|PRP * CP|
+|AC|Custo Real da Sprint|RPC * CP)|
+|PV|Valor Planejado da Sprint|PPC * BAC|
+|EV|Valor Agregado da Sprint|APC * BAC|
+|CV|Variação De Custo|EV - AC|
+|SV|Variação De Planejamento|EV - PV|
+|CPI|Índice de Performance de Custo|EV / AC|
+|SPI|Índice de performance planejado|EV / PV|
 
 <a name="evm" /></a>
 ## EVM
