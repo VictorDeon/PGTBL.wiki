@@ -165,17 +165,17 @@ O impacto mede o quão prejudicial um risco é ao projeto como um todo, a seguir
 <a name="swot"></a>
 ## 7. Análise SWOT
 
-A metodologia utilizada para identificação dos Riscos será a aplicação da técnica SWOT (Forças, Oportunidades, Fraquezas e Ameaças). Essa metodologia examina o projeto buscando aumentar a abrangência dos riscos identificados, incluindo riscos gerados internamente.
+A metodologia utilizada para identificação dos Riscos será a aplicação da técnica SWOT (Forças, Oportunidades, Fraquezas e Ameaças). Essa é uma ferramenta que auxilia na formação estratégica identificando possíveis riscos, oportunidades e os pontos fortes e fracos do projeto e da equipe.
 
-Para sua aplicação deve-se separar os riscos em 4 quadrantes em que o primeiro representa as forças, o segundo oportunidades, o terceiro Fraquezas e o quarto as ameaças, a tabela abaixo exemplifica essa organização:
+Para sua aplicação deve-se ter 4 quadrantes em que o primeiro representa as forças, que são os pontos fortes do projeto e da equipe que o compõem, o segundo são as oportunidades no ambiente externo ao projeto, o terceiro Fraquezas que são os pontos fracos da equipe e do projeto e o quarto as ameaças ao projeto no ambiente externo:
 
-* **Força**: O que o projeto e a equipe tem de especial, o que a deixa forte. Ambiente interno a organização.
+* **Força**: O que o projeto e a equipe tem de especial, o que a deixa forte. Relacionado ao ambiente interno a organização.
 
-* **Oportunidade**: Oportunidades para melhorar a força do projeto ou da equipe. Ambiente externo a organização.
+* **Oportunidade**: Oportunidades para melhorar a força do projeto ou da equipe. Relacionado ao ambiente externo a organização.
 
-* **Fraquezas**: O que o projeto ou a equipe tem que as deixa vulneráveis a falhas. Ambiente interno a organização.
+* **Fraquezas**: O que o projeto ou a equipe tem que as deixa vulneráveis a falhas. Relacionado ao ambiente interno a organização.
 
-* **Ameaças**: Ameaças que podem fazer o projeto ou a equipe falhar. Ambiente externo a organização.
+* **Ameaças**: Ameaças que podem fazer o projeto ou a equipe falhar. Relacionado ao ambiente externo a organização.
 
 |Forças|Oportunidades|
 |------|-------------|
