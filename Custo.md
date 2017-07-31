@@ -118,7 +118,7 @@ Todas as ferramentas utilizadas no projeto são gratuitas. Abaixo consta a lista
 |Linux|Ambiente de desenvolvimento|R$ 0,00|
 |Trello|Gestão de tarefas|R$ 0,00|
 
-### 3. Definir orçamentos
+## 3. Definir orçamentos
 
 O orçamento do software encontra-se na tabela abaixo:
 
@@ -129,6 +129,6 @@ O orçamento do software encontra-se na tabela abaixo:
 |Ferramentas|R$ 0,00|
 |Total|R$ 22.723,344|
 
-### 4. Controlar Custos
+## 4. Controlar Custos
 
 Para controlar os custos será utilizado como base: o **AVM** que é uma adaptação da EVM tradicional, agregando valores de custo, cronograma e escopo, tudo isso relacionado com uma baseline planejada no inicio da release, os EVM estão localizados em cada release do projeto.
