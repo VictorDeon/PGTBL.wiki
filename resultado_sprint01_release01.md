@@ -167,18 +167,18 @@ Evolução da cobertura de código do software ao longo do tempo.
 <a name="relatorios" /></a>
 ## 8. Relatórios
 
-### 8.1 Tempo
+### 8.1 Controle de Tempo
 
 Não houve ajuste no cronograma.
 
-### 8.2 Escopo
+### 8.2 Controle de mudança
 
-|Mudanças no escopo|Impacto|
-|:-----------------|-------|
-|Mudança no sitemap|Baixo: Devido que eu não tinha começado a implementar o sistema ainda.|
-|Retirar wireframes|Baixo: Tava perdendo tempo, foi mais útil cria-los em papel e descarta-los assim que o protótipo de alta fidelidade for criado.|
+|Mudanças|Requerente|Responsável pela análise|Motivo|Ação tomada|Impacto|Tempo estimado|Custo Estimado|
+|:-------|----------|------------------------|------|-----------|-------|--------------|--------------|
+|Mudança no sitemap|Stakeholder|Equipe de gestão|Inserir a avaliação em pares dentro das sessões do TBL.|Modificar todo o sitemap para adaptar a avaliação dentro das sessões|Baixo: não havia começado a implementar o sistema ainda|3h|R$ 50,00|
+|Retirar wireframes|Victor Arnaud|Equipe de gestão|Estava dando muito trabalho e não agregava tanto valor.|Fazer wireframes no papel para servir de base para o protótipo de alta fidelidade|Baixo.|5 minutos|R$ 0|
 
-### 8.3 Riscos
+### 8.3 Controle de Riscos
 
 |Riscos ocorridos|Impacto|Estratégia de controle|Resultado|
 |:---------------|-------|----------------------|---------|
@@ -186,13 +186,13 @@ Não houve ajuste no cronograma.
 |Baixo domínio sobre a tecnologia|Muito alto|Treinamentos constantes sobre os diversos aspectos da tecnologia empregada|Cumprimento do escopo da sprint, porém custou um tempo significativo de estudo da tecnologia.|
 |Funcionalidades com maior dificuldade que o esperado|Alto|Estudo prévio sobre as tecnologias mais desafiadoras relativas ao projeto|A parte de configuração do software foi mais difícil do que o esperado, levando muito tempo e estudo.|
 
-### 8.4 Aquisição
+### 8.4 Controle de Aquisição
 
 |Item|Necessidade/Finalidade|Valor(R$)|Quantidade|Total(R$)|Fornecedor/Serviço|
 |:------------------:|:--------------------:|:-------:|:--------:|:-------:|:--------:|
 |Manutenção Notebook HP Pavilion dm4|Desenvolvimento|R$ ...|1|R$ ...|Feira dos importados|
 
-### 8.5 Custo
+### 8.5 Controle de Custo
 
 |Sigla|Significado|Descrição/Fórmula|Valor|Resultado|
 |:---:|:----------|:----------------|:----|:--------|
