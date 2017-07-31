@@ -201,14 +201,14 @@ Não houve ajuste no cronograma.
 |PR|Pontos Replanejados|São os pontos replanejados em cada sprint, podendo ser positivos ou negativos|0|
 |PRP|Pontos Planejados Da Release|É a soma dos Pontos Planejados Inicialmente para a Release + PA + PR|250|
 |RPC|Pontos Completos Na Release|É a soma dos pontos completos na release, de acordo com as sprints(PC).|96|
-|APC|Porcentagem Completa Real|Pontos Completos Sprint(PC) / Pontos Planejados Totais(PRP)|34%|
-|PPC|Porcentagem Planejada Completa|Número da Sprinte atual / Número total de sprints|17%|
+|APC|Porcentagem Completa Real|Pontos Completos Sprint(PC) / Pontos Planejados Totais(PRP)|38%|
+|PPC|Porcentagem Planejada Completa|Número da Sprinte atual / Número total de sprints|16%|
 |CP|Custo por ponto|Um ponto equivale a um dia de trabalho, logo equivale ao (Preço do profissional por hora) * (Horas de trabalho diárias) * (Quantidade de integrantes trabalhando nesse ponto)|R$ 61.32|
-|BAC|Custo Total Planejado|Pontos Planejados na release (PRP) * Custo do ponto(CP)|R$ 17.292,24|
+|BAC|Custo Total Planejado|Pontos Planejados na release (PRP) * Custo do ponto(CP)|R$ 15.330,00|
 |AC|Custo Real|Pontos Completos na Release (RPC) * Custo Do Ponto(CP)|R$ 5.886,72|
-|PV|Valor Planejado|Porcentagem planejada Completa (PPC) * Custo Total Planejado (BAC)|R$ 2.939,68|
-|EV|Valor Agregado|Porcentagem Completa Real (APC) * Custo Total Planejado (BAC)|R$ 5.879,36|
-|CV|Variação De Custo|Valor Agregado(EV) - Custo Real(AC)|-7.36|
-|SV|Variação De Cronograma|Valor Agregado(EV) - Valor Planejado(PV)|2939.68|
-|CPI|Índice de performance de custo|Valor Agregado(EV) / Custo Real(AC)|0.999|
-|SPI|Índice de performance planejado|Valor Agregado(EV) / Valor Planejado(PV)|2|
+|PV|Valor Planejado|Porcentagem planejada Completa (PPC) * Custo Total Planejado (BAC)|R$ 2.555,00|
+|EV|Valor Agregado|Porcentagem Completa Real (APC) * Custo Total Planejado (BAC)|R$ 5.886,72|
+|CV|Variação De Custo|Valor Agregado(EV) - Custo Real(AC)|0.00|
+|SV|Variação De Cronograma|Valor Agregado(EV) - Valor Planejado(PV)|3331.72|
+|CPI|Índice de performance de custo|Valor Agregado(EV) / Custo Real(AC)|1|
+|SPI|Índice de performance planejado|Valor Agregado(EV) / Valor Planejado(PV)|2.30|
