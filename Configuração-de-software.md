@@ -7,6 +7,7 @@
 |04/07/2017|0.1.0|Iniciando documento|[Victor Arnaud](https://github.com/VictorArnaud)|
 |04/07/2017|1.0.0|Finalizando a primeira versão do documento|[Victor Arnaud](https://github.com/VictorArnaud)|
 |05/07/2017|1.1.0|Adicionando o estilo dos commits na política de branchs|[Victor Arnaud](https://github.com/VictorArnaud)|
+|31/07/2017|1.2.0|Configuração do ambiente de desenvolvimento|[Victor Arnaud](https://github.com/VictorArnaud)|
 
 ## Sumário
 
@@ -14,7 +15,7 @@
 1. <a href="#pratica">Práticas de Gerência de Configuração Adotadas.</a>
 1. <a href="#ferramentas">Ferramentas Utilizadas.</a>
 1. <a href="#branchs">Política de branches.</a>
-1. <a href="#branchs">Configuração do ambiente de desenvolvimento.</a>
+1. <a href="#dev">Configuração do ambiente de desenvolvimento.</a>
 
 <a name="objetivos"></a>
 ## 1. Objetivos
