@@ -59,21 +59,21 @@ Tentar queimar os pontos ao longo da sprint de maneira que a linha azul coincida
 
 O velocity indica a quantidade de pontos que a equipe consegue concluir em uma sprint.
 
-O gráfico possui uma coluna azul que indica a quantidade de pontos planejados para aquela sprint e a coluna vermelha que indica a quantidade de pontos concluídos naquela sprint.
+O gráfico possui uma coluna verde que indica a quantidade de pontos planejados para aquela sprint e a coluna cinza que indica a quantidade de pontos concluídos naquela sprint.
 
 O valor do velocity (em verde) é calculado a partir da divisão entre o número de pontos concluídos até aquela sprint e o número de semanas de desenvolvimento até aquela sprint.
 
 Portanto, este valor indica a média de produtividade da equipe até a sprint indicada.
 
-IMAGEM DO VELOCITY
+![velocity](https://user-images.githubusercontent.com/14116020/28810839-3e55da02-7662-11e7-8a49-7a9bb970b790.png)
 
 #### 4.1 Resultados
 
-...
+Como é a primeira sprint não há muito o que comparar, mas como pode ver todos os pontos foram queimados.
 
 #### 4.2 Pontos a melhorar
 
-...
+Manter a performace.
 
 <a name="retro" /></a>
 ## 5. Retrospectiva da sprint
