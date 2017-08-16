@@ -259,7 +259,7 @@ Estudar mais algumas tecnologias como o django, LESS, pytest e python para a pr�
 
 |Item|Necessidade/Finalidade|Valor(R$)|Quantidade|Total(R$)|Fornecedor/Serviço|
 |:------------------:|:--------------------:|:-------:|:--------:|:-------:|:--------:|
-|Manutenção Notebook HP Pavilion dm4|Desenvolvimento|R$ ...|1|R$ ...|Feira dos importados|
+|Manutenção Notebook HP Pavilion dm4|Desenvolvimento|R$ 70,00|1|R$ 70,00|Feira dos importados|
 
 ### 8.4 Controle de Custo
 
