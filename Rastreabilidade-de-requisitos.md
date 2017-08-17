@@ -43,7 +43,7 @@ Na atividade para validar as histórias levantadas, utilizamos da técnica proto
 
 **3.1.1 Prototipação**
 
-[[Wireframe]]
+[[Protótipo]]
 
 <a name="time" /></a>
 ## 4. Nível de Time
