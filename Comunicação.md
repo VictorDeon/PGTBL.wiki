@@ -66,5 +66,8 @@ Como especificado, o meio de comunicação da equipe se da por meio do whatsapp 
 <a name="atas"></a>
 ## 7. Atas de reunião
 
+As reuniões irão sempre ser marcadas a cada 15 dias na sexta feira, de 13h as 14h.
+
 * [[10/07/2017]]
-* [[07/08/2017]]
+* [[17/08/2017]]
+* [[01/09/2017]]
