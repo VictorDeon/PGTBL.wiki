@@ -59,5 +59,3 @@ O 360 view consegue dar uma visão de quais idéias vão agregar mais valor ao s
 ## 2° Brainstorm
 
 A definir
-
-## [Prototipo de alta fidelidade](Protótipos)
