@@ -88,7 +88,10 @@ Manter a performace.
 <a name="revisao" /></a>
 ## 6. Revisão da sprint
 
-FAZER FEEDBACK COM OS STAKEHOLDERS
+Alguns pontos importantes a adicionar ou melhorar:
+
+* Especificar a quantidade de grupos e de alunos por grupo.
+* Modificar as partes de avaliações iRAT, gRAT e em pares, para que atenda as necessidades dos stakeholders.
 
 <a name="metricas" /></a>
 ## 7. Métricas coletadas
