@@ -600,16 +600,16 @@ Junto com o processo de GQM que foi o paradigma que norteou a equipe durante as 
   </tr>
   <tr>
     <td rowspan="4">Q1.2 A qualidade do código está aceitável?</td>
-    <td>M1.2.1 Indice de qualidade GPA</td>
+    <td>M1.2.1 índice de qualidade (Certification)</td>
   </tr>
   <tr>
-    <td>M1.2.2 Complexidade Ciclomática dos arquivos</td>
+    <td>M1.2.2 Segurança</td>
   </tr>
   <tr>
     <td>M1.2.3 Quantidade de issues geradas pela ferramenta de análise estática</td>
   </tr>
   <tr>    
-    <td>M1.2.4 Churn: Alterações de arquivo</td>
+    <td>M1.2.4 Churn: Alterações de arquivo e Complexidade ciclomática</td>
   </tr>
   <tr>
     <td>O2: O conhecimento da equipe.</td>
