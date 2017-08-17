@@ -9,7 +9,7 @@ Trata-se de uma estratégia reconhecida para compreender as interações entre a
 |**Objetivo**|Descrever como funciona o registro do professor e do aluno no software|
 |**Atores**|Professor e Aluno|
 |**Recursos**|Software|
-|**Episódios**|O professor e o aluno entra na url do software, cadastra sua conta, com seus dados pessoais como nome, email, identificador único, no caso do aluno é a matrícula e universidade, com isso o sistema irá devolver a conta para que o professor ou o aluno passa logar no sistema, podendo atualizar seus dados pessoais ou mudar a senha.|
+|**Episódios**|O professor ou o aluno entra na url do software, cadastra sua conta, com seus dados pessoais como nome, email (identificador único), senha e se ele é aluno ou professor, com isso o sistema irá devolver a conta para que o professor ou o aluno passa logar no sistema, podendo atualizar seus dados pessoais ou mudar a senha.|
  
 ### Cenário 02
  
@@ -20,7 +20,7 @@ Trata-se de uma estratégia reconhecida para compreender as interações entre a
 |**Objetivo**|Descrever como funciona a criação da disciplina pelo professor no software e suas turmas|
 |**Atores**|Professor|
 |**Recursos**|Software|
-|**Episódios**|O professor autenticado no sistema irá criar a disciplina com suas respectivas turmas que irá ministrar aula e disponibilizar para que os alunos se cadastre para usufruir do TBL|
+|**Episódios**|O professor autenticado no sistema irá criar a disciplina com suas respectivas turmas que irá ministrar aula e disponibilizar para que os alunos se cadastre para usufruir do TBL, cada turma terá um  número máximo de alunos e pode ser fechada mesmo se esse número de alunos não seja completada.|
  
 ### Cenário 03
  
@@ -31,7 +31,7 @@ Trata-se de uma estratégia reconhecida para compreender as interações entre a
 |**Objetivo**|Descrever como funciona desde a pesquisa até a inserção do aluno na turma de um disciplina|
 |**Atores**|Aluno|
 |**Recursos**|Software|
-|**Episódios**|O professor ao criar a disciplina irá criar as turmas desta disciplina com o limite máximo de alunos, o aluno terá um campo de pesquisa na qual ele irá pesquisar uma disciplina, podendo filtrar por professor ou universidade, clicar nela e irá mostrar as informações da disciplina e todas as turmas desta disciplina, com isso ele poderá ter acesso a turma através de uma senha que será disponibilizado pelo professor que criou a turma|
+|**Episódios**|O aluno irá pesquisar as disciplinas que foram criadas pelos professores, a pesquisa pode ser filtrada por professor, disciplina ou turma, ao clicar na disciplina irá mostrar as informações da disciplina e a sua respectiva turma, com isso ele poderá ter acesso a turma através de uma senha que será disponibilizado pelo professor que criou a turma|
  
 ### Cenário 04
  
@@ -76,7 +76,7 @@ Trata-se de uma estratégia reconhecida para compreender as interações entre a
 |**Objetivo**|Descrever como funciona a etapa de criação e disponibilização da lista de exercícios na etapa de preparação|
 |**Atores**|Professor e aluno|
 |**Recursos**|Software|
-|**Episódios**|Quando o professor disponibilizar o material para os alunos estudarem ele fará uma lista com uma quantidade grande de exercícios com sua respectiva resposta categorizada em níveis de dificuldade, essa lista pode ser armazenada e utilizada em outros semestres, aconselhado 100 ou mais, para que o aluno possa usar para praticar o que ele estudou, as questões criadas na lista será de múltipla escolha e ao ser respondida dará o feedback ao aluno da resposta correta e o porque dela, para que o aluno possa saber o porque da resposta, essa lista de questões criadas servirá de base para criar as avaliações, no caso será por sorteio das questões, as questões criada deve ser categorizada em níveis de dificuldade, na qual o aluno vai subindo de nível até chegar no último na medida que responde a lista de exercícios, o professor poderá definir na criação da avaliação quantas questões fáceis, médias e difíceis irá ter na prova, a lista pode ser editada quando quiser pelo professor.|
+|**Episódios**|Quando o professor disponibilizar o material para os alunos estudarem ele fará uma lista com uma quantidade grande de exercícios com sua respectiva resposta categorizada em níveis de dificuldade, essa lista pode ser armazenada e utilizada em outros semestres, aconselhado 100 ou mais, para que o aluno possa usar para praticar o que ele estudou, as questões criadas na lista será de múltipla escolha e quando a lista for respondida dará o feedback ao aluno da resposta correta, essa lista de questões criadas servirá de base para criar as avaliações, no caso será por sorteio das questões, as questões criada deve ser categorizada em níveis de dificuldade, na qual o aluno vai subindo de nível até chegar no último na medida que responde a lista de exercícios, o professor poderá definir na criação da avaliação quantas questões fáceis, médias e difíceis irá ter na prova, a lista pode ser editada quando quiser pelo professor.|
  
 ### Cenário 08
  
