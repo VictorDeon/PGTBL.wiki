@@ -290,8 +290,10 @@ Estudar mais algumas tecnologias como o django, LESS, pytest e python para a pr�
 |--------|-----|
 |Controle de mudança|R$ 50,00|
 |Controle de Riscos|R$ 475,23|
-|Controle de Aquisição|R$ ??|
+|Controle de Aquisição|R$ 70,00|
 |Controle de Custo|R$ 1.471,68|
-|Custo total|R$ 1.996,91|
+|Custo total|R$ 2.066,91|
 |Orçamento|R$ 3.832,50|
-|Valor final|R$ ??|
+|Valor final|R$ 1.765,59|
+
+Como podemos ver essa sprint teve um lucro de R$ 1.765,59 reais
