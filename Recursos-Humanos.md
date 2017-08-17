@@ -23,7 +23,7 @@ O plano de gerenciamento de recursos humanos visa estabelecer quais os recursos 
 <a name="recursos" /></a>
 ## 2. Origem dos recursos
 
-O projeto é formado por um três integrantes, na qual um é responsável por duas grandes tarefas: gerência de projeto e desenvolvimento e os outros são stakeholders. O membro de gerência e desenvolvimento do projeto é um graduando do curso de Engenharia de Software da Faculdade do Gama, na Universidade de Brasília.
+O projeto é formado por um quatro integrantes, na qual um é responsável por duas grandes tarefas: gerência de projeto e desenvolvimento e os outros são stakeholders. O membro de gerência e desenvolvimento do projeto é um graduando do curso de Engenharia de Software da Faculdade do Gama, na Universidade de Brasília.
 
 <a name="equipe" /></a>
 ## 3. Equipe e Responsabilidades
@@ -34,6 +34,7 @@ O projeto é formado por um três integrantes, na qual um é responsável por du
 |Victor Arnaud|Desenvolvedor|Planejar, documentar, desenhar, desenvolver e testar o produto de software do projeto.|
 |Elaine Venson|Stakeholder|Pessoa responsável pelo gerenciamento dos requisitos e por garantir o valor do trabalho realizado através de validações e acompanhamento do trabalho.|
 |Cristiane Soares Ramos|Stakeholder|Pessoa responsável pelo gerenciamento dos requisitos e por garantir o valor do trabalho realizado através de validações e acompanhamento do trabalho.|
+|Ricardo Ajax|Stakeholder|Pessoa responsável pelo gerenciamento dos requisitos e por garantir o valor do trabalho realizado através de validações e acompanhamento do trabalho.|
 
 <a name="treinamento" /></a>
 ## 4. Treinamentos
