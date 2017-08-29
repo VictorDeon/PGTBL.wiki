@@ -77,6 +77,7 @@ A partir das informações obtidas, esse modelo conceitual será utilizado para 
 |title|string|obrigatório|Título da disciplina|
 |password|string|obrigatório|Senha de acesso a turma|
 |student_limit|integer|obrigatório|Número máximo de alunos na turma|
+|is_closed|boolean|obrigatório|Verifica se a turma está fechada, padrão é False|
 |discipline|[Discipline](#discipline)|obrigatório|Disciplina na qual a turma pertence|
 |groups|List<[Group](#group)>|obrigatório|Grupos que irá participar do TBL|
 |students|List<[Student](#student)>|opcional|Lista de alunos da turma|
