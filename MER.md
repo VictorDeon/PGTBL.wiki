@@ -58,7 +58,7 @@ A partir das informações obtidas, esse modelo conceitual será utilizado para 
 |classes|List<[ClassRoom](#classroom)>|opcional|Turmas da disciplina|
 |hall_of_fame|[HallOfFame](#halloffame)|opcional|Hall da fama da disciplina|
 
-<a name="classroom">**ClasseRoom**</a>
+<a name="classroom">**ClassRoom**</a>
 
 |Atributo|Tipo|Característica|Descrição|
 |--------|----|--------------|---------|
@@ -75,7 +75,7 @@ A partir das informações obtidas, esse modelo conceitual será utilizado para 
 |Atributo|Tipo|Característica|Descrição|
 |--------|----|--------------|---------|
 |name|string|obrigatório|Nome do grupo|
-|group_class|[Group](#group)|obrigatório|Disciplina na qual o grupo pertence|
+|group_class|[ClassRoom](#classroom)|obrigatório|Disciplina na qual o grupo pertence|
 |students|List<[Student](#student)>|obrigatório|Lista de estudantes que faz parte do grupo|
 |rank_position|integer|opcional|Posição no rank|
 
