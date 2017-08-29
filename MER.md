@@ -34,18 +34,29 @@ A partir das informações obtidas, esse modelo conceitual será utilizado para 
 |last_login|date|automático|Ultimo momento que o usuário logou|
 |created_at|date|automático|Data de criação da conta|
 |updated_at|date|automático|Data de modificação da informações da conta|
+|notifications|[Notification](#notification)|automático|Notificações que o usuário irá receber em seu perfil.|
 
 <a name="teacher">**Teacher -> User**</a>:
 
 |Atributo|Tipo|Característica|Descrição|
 |--------|----|--------------|---------|
-|disciplines|List<[Discipline](#discipline)>|opcional|Disciplinas que o professor ministra|
+|disciplines|List<[Discipline](#discipline)>|opcional|Disciplinas que o professor ministra.|
 
 <a name="student">**Student -> User**</a>:
  
 |Atributo|Tipo|Característica|Descrição|
 |--------|----|--------------|---------|
-|classes|List<[ClassRoom](#classroom)>|opcional|Turmas da disciplina que o aluno participa|
+|classes|List<[ClassRoom](#classroom)>|opcional|Turmas da disciplina que o aluno participa.|
+|register_number|int|obrigatorio|Mátricula de identificação do aluno.|
+
+<a name="notification">**Notification**</a>:
+ 
+|Atributo|Tipo|Característica|Descrição|
+|--------|----|--------------|---------|
+|title|string|obrigatorio|Título da notificação.|
+|body|text|obrigatorio|Corpo da notificação.|
+|date|date|obrigatorio|Data da notificação.|
+|link|link|opcional|Link da notificação.|
 
 <a name="discipline">**Discipline**</a>:
 
@@ -57,6 +68,7 @@ A partir das informações obtidas, esse modelo conceitual será utilizado para 
 |teacher|[User](#user)<[Teacher](#teacher)>|obrigatório|Professor que ministra a disciplina|
 |classes|List<[ClassRoom](#classroom)>|opcional|Turmas da disciplina|
 |hall_of_fame|[HallOfFame](#halloffame)|opcional|Hall da fama da disciplina|
+|materials|List<[Material](#material)>|opcional|Livros, apostilas e outros materias de referência para a disciplina.|
 
 <a name="classroom">**ClassRoom**</a>
 
@@ -64,10 +76,12 @@ A partir das informações obtidas, esse modelo conceitual será utilizado para 
 |--------|----|--------------|---------|
 |title|string|obrigatório|Título da disciplina|
 |password|string|obrigatório|Senha de acesso a turma|
-|number_of_student|integer|obrigatório|Número máximo de alunos na turma|
+|student_limit|integer|obrigatório|Número máximo de alunos na turma|
 |discipline|[Discipline](#discipline)|obrigatório|Disciplina na qual a turma pertence|
 |groups|List<[Group](#group)>|obrigatório|Grupos que irá participar do TBL|
 |students|List<[Student](#student)>|opcional|Lista de alunos da turma|
+|tbls|List<[TBLSession](#tblsession)>|opcional|Lista de alunos da turma|
+|grades|List<[Grade](#grade)>|opcional|Notas dos alunos da turma.|
 |rank|[Rank](#rank)|obrigatório|Rank de grupos da turma|
 
 <a name="group">**Group**</a>:
@@ -78,13 +92,21 @@ A partir das informações obtidas, esse modelo conceitual será utilizado para 
 |group_class|[ClassRoom](#classroom)|obrigatório|Disciplina na qual o grupo pertence|
 |students|List<[Student](#student)>|obrigatório|Lista de estudantes que faz parte do grupo|
 |rank_position|integer|opcional|Posição no rank|
+|student_limit|integer|obrigatorio|Quantidade de alunos máxima do grupo.|
+|visible|boolean|obrigatorio|Visibilidade dos grupos, valor padrão é Falso|
 
-<a name="rank">**Rank**</a>:
+<a name="grade">**Grade**</a>:
 
 |Atributo|Tipo|Característica|Descrição|
 |--------|----|--------------|---------|
-|groups|List<[Group](#group)>|obrigatório|Grupos que irão participar do rank|
-|classroom|[ClassRoom](#classroom)|opcional|Turmas da disciplina|
+|student|[Student](#student)>|obrigatório|Aluno dono da nota.|
+|student_group|[Group](#group)|obrigatorio|Grupo a qual o estudante pertence.|
+|classroom|[ClassRoom](#classroom)|obrigatório|Nota do aluno pertencente a turma.|
+|iRAT|float|automático|Nota da avaliação individual do aluno|
+|gRAT|float|automático|Nota da avaliação em grupo do aluno|
+|APP|float|automático|Nota da avaliação prática|
+|pair_test|float|automático|Nota da avaliação em pares|
+|final_grade|float|automático|Menção final do aluno.|
 
 <a name="halloffame">**HALLOFFAME**</a>:
 
@@ -92,11 +114,13 @@ A partir das informações obtidas, esse modelo conceitual será utilizado para 
 |--------|----|--------------|---------|
 |groups|List<[Group](#group)>|obrigatório|Grupos 1° colocados dos semestres anteriores|
 |discipline|[Discipline](#discipline)|obrigatório|Disciplina na qual o hall of fame pertence|
+|date|date|obrigatorio|Data na qual foi realizado a disciplina.|
 
 <a name="tblsession">**TBLSession**</a>
 
 |Atributo|Tipo|Característica|Descrição|
 |--------|----|--------------|---------|
+|class|[ClassRoom](#classroom)|obrigatorio|Turma na qual o TBL pertence.|
 |materials|List<[Material](#material)>|obrigatório|Matérias da sessão de TBL.|
 |exercise|[Exercise](#exercise)|obrigatório|Lista de exercício da sessão de TBL.|
 |dashboard|[Dashboard](#dashboard)|obrigatório|Relatória da sessão de TBL.|
@@ -104,6 +128,7 @@ A partir das informações obtidas, esse modelo conceitual será utilizado para 
 |gRAT|[GroupTest](#group_test)|obrigatório|Teste em grupo gRAT da sessão de TBL.|
 |pratical_test|[PraticalTest](#pratical_test)|obrigatório|Teste prático da sessão de TBL.|
 |peer_review|[PeerReview](#peer_review)|opcional|Avaliação em pares da sessão de TBL.|
+|appellation|[Appellation](#appellation)|opcional|Apelações da sessão de TBL.|
 
 ## Relacionamentos entre classes
 
@@ -112,30 +137,40 @@ A partir das informações obtidas, esse modelo conceitual será utilizado para 
   - Um professor ministra várias disciplinas, porém uma disciplina pode pertencer a um único professor.
   - **Carnalidade**: 1xn
 
+* DISCIPLINE tem HALLOFFAME:
+
+  - Uma disciplina apresenta um hall da fama, e um hall da fama pertence a uma única disciplina
+  - **Cardinalidade**: 1x1
+
 * DISCIPLINE tem CLASSROOM:
 
   - Uma disciplina tem várias turmas, porém uma turma só pertence a uma única disciplina.
   - **Cardinalidade**: 1xn
 
-* DISCIPLINE tem HALLOFFAME:
+* CLASSROOM tem STUDENT:
 
-  - Uma disciplina apresenta um hall da fama, e um hall da fama pertence a uma única disciplina
-  - **Cardinalidade**: 1x1
+  - Uma turma tem vários estudantes, e um estudante pode pertencer a várias turmas de disciplinas diferentes.
+  - **Cardinalidade**: nxm
+
+* CLASSROOM tem GRADE:
+
+  - Um turma tem várias notas de alunos, e essa planilha pertencem apenas a uma turma.
+  - **Cardinalidade**: 1xn
+
+* CLASSROOM tem TBLSESSION:
+
+  - Uma turma tem várias sessões de TBL, porém uma sessão de TBL pertence a uma única turma.
+  - **Cardinalidade**: 1xn
 
 * CLASSROOM tem GROUP:
 
   - Uma turma tem vários grupos de alunos, porém um grupo pertencem apenas a uma turma
   - **Cardinalidade**: 1xn
 
-* CLASSROOM tem STUDENT:
+* CLASSROOM tem RANK:
 
-  - Uma turma tem vários estudantes, e um estudante pertencer a várias turmas de disciplinas diferentes.
-  - **Cardinalidade**: nxm
-
-* CLASSROOM tem TBLSESSION:
-
-  - Uma turma tem várias sessões de TBL, porém uma sessão de TBL pertence a uma única turma.
-  - **Cardinalidade**: 1xn
+  - Uma turma de um rank de grupos, e um rank de grupos pertence a apenas uma turma.
+  - **Cardinalidade**: 1x1
 
 * GROUP pertence HANK:
 
