@@ -127,8 +127,8 @@ O orçamento do software encontra-se na tabela abaixo:
 
 |Tipo de recurso|Custo|
 |:-------------:|:----|
-|Recursos humanos|R$ R$ 15.636,6|
-|Equipamentos e serviços|R$ 7.086,744|
+|Recursos humanos|R$ 15.636,60|
+|Equipamentos e serviços|R$ 7.086,74|
 |Ferramentas|R$ 0,00|
 |Total|R$ 22.723,344|
 
