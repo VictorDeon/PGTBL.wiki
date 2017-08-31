@@ -20,16 +20,18 @@ O foco principal da sprint 02 foi dar continuidade no projeto com a diferenciaç
 
 ### 2.1 Histórias de usuário fechadas
 
-IMAGEM
+![img](https://user-images.githubusercontent.com/14116020/29949207-874d980a-8e89-11e7-86e3-88bd208fb57f.png)
 
 ### 2.2 Dívidas técnicas
 
-...
+![img](https://user-images.githubusercontent.com/14116020/29949245-c1c99060-8e89-11e7-82e0-bc115f0f5ef2.png)
+
+A divida técnica foi alocada para a sprint 04.
 
 ### 2.3 Pontuação
 
 * **Pontuação total**: 47
-* **Pontos Concluídos**: ...
+* **Pontos Concluídos**: 42
 
 <a name="burndown" /></a>
 ## 3. Burndown Chart
@@ -44,15 +46,15 @@ A linha azul representa o progresso real da equipe, ou seja, a quantidade de pon
 
 Esse indicador auxilia a equipe à observar a constância dos pontos concluídos e portanto melhorar nas próximas sprints fazendo com que o sistema receba um incremento com uma alta frequência.
 
-IMAGEM
+![img](https://user-images.githubusercontent.com/14116020/29949273-f6d57e90-8e89-11e7-8daa-06d658c0902a.png)
 
 #### 4.1 Resultado
 
-...
+De acordo com o gráfico acima teve um espaço de tempo ocioso sem trabalhar devido ao inicio do semestre, a carga de máterias prejudicou um pouco o andamento do projeto, porém em alguns dias de trabalho foi finalizado 90% da sprint.
 
 #### 4.2 Pontos a melhorar
 
-...
+Codificar com mais frequências e organizar o tempo para ajustar com a faculdade.
 
 <a name="velocity" /></a>
 ## 4. Velocity
@@ -65,21 +67,23 @@ O valor do velocity (em verde) é calculado a partir da divisão entre o número
 
 Portanto, este valor indica a média de produtividade da equipe até a sprint indicada.
 
-IMAGEM
+![img](https://user-images.githubusercontent.com/14116020/29949421-fbdc90da-8e8a-11e7-9224-e1864e209e7d.png)
 
 #### 4.1 Resultados
 
-...
+Como a primeira sprint teve praticamente o dobro de story points a média das sprints ficou desproporcional.
 
 #### 4.2 Pontos a melhorar
 
-...
+N/A
 
 <a name="retro" /></a>
 ## 5. Retrospectiva da sprint
 
 |Pontos Positivos|Pontos Negativos|Pontos de melhoria|
 |:---------------|:---------------|:-----------------|
+|Dominio maior sobre a tecnologia django rest|Dificuldade de estruturar as rotas|Organizar os estudos para não prejudica-lo|
+|Auxilio da documentação|Materia acumulada da faculdade||
 
 <a name="revisao" /></a>
 ## 6. Revisão da sprint
@@ -102,7 +106,7 @@ Evolução do número de issues ao longo do tempo. Cada linha representa quantas
 * **Documentation**: - Verificações básicas da documentação
 * **Performance**: - Problemas que podem ter um impacto no desempenho em seu código
 
-IMAGEM
+![img](https://user-images.githubusercontent.com/14116020/29949733-110593b0-8e8d-11e7-95c8-c361bce53102.png)
 
 #### 7.1.1 Nível de gravidade em issues
 
@@ -110,17 +114,17 @@ Evolução da gravidade das issues ao longo do tempo. Cada seção representa a 
 
 * **Info** - O tipo de problema mais baixo aparecerá como azul; Documentação e algum estilo de código são mostrados desta maneira;
 * **Warning** - Você deve ter cuidado com estes, eles são baseados em padrões de código e convenções;
-* **Error** - Tire seu tempo para corrigir isso, embora o código possa ser executado, esses problemas mostram um código que é muito suscetível a problemas. Esses erros são propensos a erros e / ou podem ter problemas sérios em relação à segurança e compatibilidade.
+* **Error** - Tire seu tempo para corrigir isso, embora o código possa ser executado, esses problemas mostram um código que é muito suscetível a problemas. Esses erros são propensos a erros e/ou podem ter problemas sérios em relação à segurança e compatibilidade.
 
-IMAGEM
+![img](https://user-images.githubusercontent.com/14116020/29949765-4e8a9ab4-8e8d-11e7-8f72-389f7e58f7f6.png)
 
 #### 7.1.2 Resultado
 
-...
+Houve um crescimento elevado de erros do tipo warning, ao final tivemos 60% dos erros do tipo info e 40% do tipo warning, não houve uma refatoração para correção desses erros ainda.
 
 #### 7.1.3 Pontos a melhorar
 
-...
+Refatorar os erros principalmente do tipo warning.
 
 ### 7.2 Segurança
 
@@ -142,61 +146,65 @@ IMAGEM
 * **SSL**: Simplesmente usar SSL não é suficiente para garantir que os dados que você está enviando são seguros. Os ataques do homem no meio são bem conhecidos e amplamente utilizados.
 * **XSS**: O XSS permite que os invasores injetem scripts do lado do cliente em páginas da Web vistas por outros usuários.
 
-IMAGEM
+![security](https://user-images.githubusercontent.com/14116020/28757154-58267ee2-7553-11e7-83ab-61af84d128e2.png)
 
 #### 7.2.1 Resultados
 
-...
+Como podemos observar a segurança do software está estável.
 
 #### 7.2.2 Pontos a melhorar
 
-...
+Manter o resultado estável.
 
 ### 7.3 CHURN e Complexidade Ciclomática
 
 Churn representa o número de vezes que cada arquivo foi alterado no git. Quando associamos esse valor à complexidade de um arquivo, podemos detectar **hotspots**(pontos que merecem atenção) nos projetos. Os arquivos que aparecem no canto superior direito (alta complexidade e alta churn) indicam um problema de manutenção e provavelmente precisam ser refatorados.
 
-IMAGEM
+![img](https://user-images.githubusercontent.com/14116020/29949831-d6035f26-8e8d-11e7-80ad-eb1984501752.png)
 
 #### 7.3.1 Resultado
 
-...
+Os arquivos que precisam de maior atenção de acordo com o gráfico acima são os serializers e permissions do app accounts.
 
 #### 7.3.2 Pontos a melhorar
 
-...
+Refatorar os códigos com complexidade alta.
 
 ### 7.4 Cobertura de Código
 
 Evolução da cobertura de código do software ao longo do tempo.
 
-IMAGEM
+![img](https://user-images.githubusercontent.com/14116020/29949964-eb19d394-8e8e-11e7-9b48-10b91e113515.png)
 
 #### 7.4.1 Resultados
 
-...
+A cobertura de código está bastante satisfatória, cobrindo práticamente todos os pontos críticos da aplicação, principalmente se tratando de permissões de usuários.
 
 #### 7.4.2 Pontos a melhorar
 
-...
+Manter o padrão.
 
 ### 7.5 Qualidade do projeto
 
 Qualidade geral do projeto e sua nota de certificação. Vai de A (ótimo) até F (péssimo)
 
-IMAGEM
+![img](https://user-images.githubusercontent.com/14116020/29949922-97f3ee02-8e8e-11e7-974e-b6636e04d6ac.png)
 
 Qualidade de cada arquivo ao longo do tempo em cada commit. Vai de A (ótimo) até F (péssimo)
 
-IMAGEM
+![img](https://user-images.githubusercontent.com/14116020/29949831-d6035f26-8e8d-11e7-80ad-eb1984501752.png)
 
 #### 7.5.1 Resultado
 
-...
+A qualidade do projeto está com certificação A, o que é ótimo, porém o número e a percentagem de issues de qualidade aumentaram.
+
+Como podemos perceber alguns arquivos aumentarám sua classificação outros diminuiram, tendo arquivos em nível de qualidade 80% A, 5% B, 5% C, 5% D e 5% F.
 
 #### 7.5.2 Pontos a melhorar
 
-...
+Refatorar os arquivos com indicação C a F com urgência.
+
+Retirar todas as issues de qualidade que foi mapeada.
 
 ### 7.6 Conhecimento
 
