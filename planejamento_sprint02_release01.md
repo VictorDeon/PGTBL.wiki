@@ -18,7 +18,6 @@ O objetivo dessa sprint é:
 * CRUD de disciplinas
 * CRUD de turmas
 * Fechar a turma ao completa-la e sem ter sido completada.
-* Continuar fazendo o protótipo de alta fidelidade
 
 <a name="tamanho" /></a>
 ## Tamanho da sprint
