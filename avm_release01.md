@@ -39,7 +39,7 @@ Para isso foi definido o uso das métricas descritas na seção seguinte. Além 
 <a name="evm" /></a>
 ## EVM
 
-|Sprint|PC|PSP|SPC|EPC|APC|CP|BAC|AC|EV|PV|CV|SV|CPI|SPI|EAC|
-|:----:|--|---|---|---|---|--|---|--|--|--|--|--|---|---|---|
+|Sprint|PC|PSP|SPC|EPC|APC|CP|BAC|AC|EV|PV|CV|SV|CPI|SPI|Lucro|
+|:----:|--|---|---|---|---|--|---|--|--|--|--|--|---|---|-----|
 |Sprint01|96|250|96|16%|38%|R$ 15.33|R$ 3.832,50|R$ 1.471,68|R$ 1.471,68|R$ 638.75|0,00|832,93|1|2.30|R$ 3.832,50|
 |Sprint02|39|287|156|33%|54%|R$ 15.33|R$ 4.399,71|R$ 2.391,48|R$ 2.391,48|R$ 1.466,57|0,00|924,91|1|1.63|R$ 2.008,23|
