@@ -26,12 +26,12 @@ O foco principal da sprint 02 foi dar continuidade no projeto com a diferenciaç
 
 ![img](https://user-images.githubusercontent.com/14116020/29949245-c1c99060-8e89-11e7-82e0-bc115f0f5ef2.png)
 
-A divida técnica foi alocada para a sprint 04.
+A divida técnica de 8 pontos foi alocada para a sprint 04.
 
 ### 2.3 Pontuação
 
 * **Pontuação total**: 47
-* **Pontos Concluídos**: 42
+* **Pontos Concluídos**: 39
 
 <a name="burndown" /></a>
 ## 3. Burndown Chart
