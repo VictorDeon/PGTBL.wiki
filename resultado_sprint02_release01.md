@@ -174,7 +174,7 @@ Refatorar os códigos com complexidade alta.
 
 Evolução da cobertura de código do software ao longo do tempo.
 
-![img](https://user-images.githubusercontent.com/14116020/29949964-eb19d394-8e8e-11e7-9b48-10b91e113515.png)
+![img](https://user-images.githubusercontent.com/14116020/29950001-456ff922-8e8f-11e7-9861-a758b05298af.png)
 
 #### 7.4.1 Resultados
 
@@ -217,68 +217,76 @@ Retirar todas as issues de qualidade que foi mapeada.
 
 |Nome/Tecnologia|Python|Django|Django Rest Framework|Pytest|Angular4|NativeScript|Jasmine|Vagrant|docker|TravisCI|Heroku|AWS|Bootstrap|Gulp|LESS|
 |:--------------|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|
-|Victor Arnaud|:relieved:|:neutral_face:|:relieved:|:neutral_face:|:confused:|:worried:|:worried:|:relieved:|:neutral_face:|:relieved:|:neutral_face:|:worried:|:sunglasses:|:worried:|:worried:|
+|Victor Arnaud|:sunglasses:|:relieved:|:relieved:|:relieved:|:confused:|:worried:|:worried:|:relieved:|:neutral_face:|:relieved:|:neutral_face:|:worried:|:sunglasses:|:worried:|:worried:|
 
 #### 7.6.1 Resultados
 
 Melhoramos algumas habilidades ao longo da sprint, as tecnologias que o conhecimento melhorou foram:
 
-...
+* Python
+* Django
+* Django Rest Framework
+* Pytest
 
 Conhecimento que se perdeu na sprint:
 
-...
+N/A
 
 #### 7.6.2 Pontos a melhorar
 
-...
+* Angula4
+* Jasmine
 
 <a name="relatorios" /></a>
 ## 8. Relatórios
 
 ### 8.1 Controle de mudança
 
-|Mudanças|Requerente|Responsável pela análise|Motivo|Ação tomada|Impacto|Tempo estimado|Custo Estimado|
-|:-------|----------|------------------------|------|-----------|-------|--------------|--------------|
+N/A
 
 ### 8.2 Controle de Riscos
 
 |Riscos ocorridos|Impacto|Estratégia de controle|Resultado|Tempo da estratégia|Custo|
 |:---------------|-------|----------------------|---------|------------------|-----|
+|RN06 - Houve tempo ocioso sem codificar|Médio: Mitigação do risco|Tirar dias inteiros para finalizar a sprint|90% da sprint concluida|Soma dos horarios cobre as 20h semanais|R$ 0,00|
+|RP03 - Equipe de VeV ira ajudar com o projeto|Médio: Melhorar o risco|Guiar a equipe para criar plano de gerenciamento de VeV e plano de teste, enquanto faço a implementação|Inicio na 3° Sprint|N/A|R$ 0,00|
 
 ### 8.3 Controle de Aquisição
 
-|Item|Necessidade/Finalidade|Valor(R$)|Quantidade|Total(R$)|Fornecedor/Serviço|
-|:------------------:|:--------------------:|:-------:|:--------:|:-------:|:--------:|
+N/A
 
 ### 8.4 Controle de Custo
 
 |Sigla|Significado|Descrição/Fórmula|Valor|Resultado|
 |:---:|:----------|:----------------|:----|:--------|
-|PC (Points Completed)|Pontos Completados na Sprint|Pontos completos em cada sprint, considerando somente as histórias agregadas ao cliente|||
-|PSP (Planned Store Points)|Pontos Planejados na Release|É a soma dos Pontos Planejados Inicialmente para a Release|||
-|SPC (Story Points Completed)|Pontos Completados na Release atualmente|É a soma dos pontos completos na release, de acordo com as sprints.|||
-|EPC (Expected Percent Complete)|Porcentagem de sprints planejada e completada da release|Número de sprints completadas / Total de sprints|||
-|APC (Actual Percent Complete)|Porcentagem de issues planejadas e completada da release|SPC / PSP|||
+|PC (Points Completed)|Pontos Completados na Sprint|Pontos completos em cada sprint, considerando somente as histórias agregadas ao cliente|42|90% dos pontos foram queimados|
+|PSP (Planned Store Points)|Pontos Planejados na Release|É a soma dos Pontos Planejados Inicialmente para a Release|287||
+|SPC (Story Points Completed)|Pontos Completados na Release atualmente|É a soma dos pontos completos na release, de acordo com as sprints.|156||
+|EPC (Expected Percent Complete)|Porcentagem de sprints planejada e completada da release|Número de sprints completadas / Total de sprints|33%||
+|APC (Actual Percent Complete)|Porcentagem de issues planejadas e completada da release|SPC / PSP|14%||
 |CP (Cost Point)|Custo por ponto|Um ponto equivale a uma hora de trabalho, logo equivale ao (Preço do profissional por hora) * (Quantidade de integrantes trabalhando nesse ponto)|R$ 15.33||
-|BAC (Budget At Complete)|Custo Total Planejado da Release ou Orçamento da release.|PSP * CP|R$ ??||
-|AC (Actual Cost)|Custo Atual da Release|SPC * CP|R$ ??||
-|EV (Earned Value)|O valor ganho realizado com base no orçamento, EV tem que ser maior ou igual ao valor do custo atual AC|APC * BAC|R$ ??||
-|PV (Planned Value)|O valor planejado para ser realizado com base no orçamento. O EV tem que ser maior ou igual ao PV|EPC * BAC|R$ ??||
-|CV (Cost Variance)|Variação De Custo, É a diferença entre o valor ganho e o custo do projeto atualmente|EV - AC, se tiver positivo você está ganhando acima dos custos do projeto.|||
-|SV (Schedule Variance)|Variação De Planejamento, é a diferença entre o trabalho que você já fez e o trabalho que você planejou fazer, se der positivo quer dizer que você fez tudo que planejou e um pouco mais.|EV - PV|||
-|CPI (Cost Performance Index)|Índice de Performance de Custo, CPI > 1 abaixo do orçamento, CPI = 1 está no orçamento e CPI < 1 está acima do orçamento |EV / AC|||
-|SPI (Schedule Performance Index)|Índice de performance de planejado, SPI > 1 o projeto está a frente do previsto, SPI = 1 o projeto está de acordo com o cronograma, SPI < 1 o projeto está atrás do previsto pelo cronograma.|EV / PV|||
-|EAC (Estimate At Complete)|Estimativa final de custo da release|AC + 1/CPI * (BAC - EV)|R$ ??||
+|BAC (Budget At Complete)|Custo Total Planejado da Release ou Orçamento da release.|PSP * CP|R$ 4.399,71||
+|AC (Actual Cost)|Custo Atual da Release|SPC * CP|R$ 2.391,48||
+|EV (Earned Value)|O valor ganho realizado com base no orçamento, EV tem que ser maior ou igual ao valor do custo atual AC|APC * BAC|R$ 643,86|Ruim: O custo está maior que o valor ganho no projeto|
+|PV (Planned Value)|O valor planejado para ser realizado com base no orçamento. O EV tem que ser maior ou igual ao PV|EPC * BAC|R$ 1.466,57|Ruim: O valor planejado está maior que o valor ganho no projeto|
+|CV (Cost Variance)|Variação De Custo, É a diferença entre o valor ganho e o custo do projeto atualmente|EV - AC, se tiver positivo você está ganhando acima dos custos do projeto.|-1.747,62|Os custos estão acima do valor ganho no projeto|
+|SV (Schedule Variance)|Variação De Planejamento, é a diferença entre o trabalho que você já fez e o trabalho que você planejou fazer, se der positivo quer dizer que você fez tudo que planejou e um pouco mais.|EV - PV|-822,71|Você está atrasado de acordo com o planejamento|
+|CPI (Cost Performance Index)|Índice de Performance de Custo, CPI > 1 abaixo do orçamento, CPI = 1 está no orçamento e CPI < 1 está acima do orçamento |EV / AC|0.27|Ruim: Custo acima do orçamento|
+|SPI (Schedule Performance Index)|Índice de performance de planejado, SPI > 1 o projeto está a frente do previsto, SPI = 1 o projeto está de acordo com o cronograma, SPI < 1 o projeto está atrás do previsto pelo cronograma.|EV / PV|0.44|Ruim: O projeto está um pouco atrasado|
+|EAC (Estimate At Complete)|Estimativa final de custo da release|AC + 1/CPI * (BAC - EV)|R$ 16.341,78|A estimativa de custo do projeto está acima do orçamento|
 
 ### 8.5 Custo da sprint
 
 |Processo|Custo|
 |--------|-----|
-|Controle de mudança|R$ ??|
-|Controle de Riscos|R$ ??|
-|Controle de Aquisição|R$ ??|
-|Controle de Custo|R$ ??|
-|Custo total|R$ ??|
-|Orçamento|R$ ??|
-|Valor final|R$ ??|
+|Controle de mudança|R$ 0,00|
+|Controle de Riscos|R$ 0,00|
+|Controle de Aquisição|R$ 0,00|
+|Controle de Custo|R$ 2.391,48|
+|Custo total|R$ 2.391,48|
+|Orçamento|R$ 4.399,71|
+|Valor final|R$ 2.008,23|
+
+### 8.6 Conclusão
+
+Apesar da sprint não ter sido boa, o orçamento da sprint ta maior do que o custo total da sprint, logo houve um lucro de R$ 2.008,23.
