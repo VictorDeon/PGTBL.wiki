@@ -21,6 +21,7 @@
 
 * [[Planos de gerenciamento]]
 * [[Visão do produto]]
+* [[Caso de teste]]
 
 ## [[UX]]
 
