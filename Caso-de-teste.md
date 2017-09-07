@@ -1,17 +1,8 @@
 # Casos de teste
 
-| | |
-|-|-|
-|**ID**|TC01|
-|**Nome**|Login|
-|**Ator**|Professor, Aluno ou Monitor|
-|**Pré-Condições**|N/A|
-|**Procedimentos**||
-|**Pís-condições**||
-
 <table>
   <tr>
-    <td colspan="2"><b>TCO1: Login</b></td>
+    <td colspan="2"><b>TC01: Login</b></td>
   </tr>
   <tr>
     <td>Ator</td>
