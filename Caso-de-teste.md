@@ -13,7 +13,7 @@
     <td>N/A</td>
   </tr>
   <tr>
-    <td>Procedimentos (Entradas e Saídas)</td>
+    <td>Procedimentos <br />(Entradas e Saídas)</td>
     <td>
       <ul>
         <li>1. Usuário entra no campo de login.</li>
