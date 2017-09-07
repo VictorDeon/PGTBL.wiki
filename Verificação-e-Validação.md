@@ -17,7 +17,7 @@
 <a name="introducao" /></a>
 ## 1. Introdução
 
-Este documento relaciona os casos de uso a serem testados, os estágios de testes, tipos de testes, alvos de testes, a estratégia adotada para a execução dos testes, os recursos humanos necessários, bem como os produtos que serão gerados.
+Este documento relaciona os casos de teste a serem testados, os estágios de testes, tipos de testes, os recursos humanos necessários, bem como os produtos que serão gerados.
 
 <a name="estagio" /></a>
 ## 2. Estágios de teste
