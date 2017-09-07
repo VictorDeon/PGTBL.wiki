@@ -55,6 +55,6 @@ Segue abaixo os tipos de testes a serem aplicados ao projeto.
 * Os testes automatizados serão feitos utilizando uma ferramenta chamada pytest, que irá automatizar a execução dos mesmos.
 
 <a name="produtos" /></a>
-## 6. Produtos gerados
+## 5. Produtos gerados
 
 * **Documento de casos de teste**: são os roteiros de execução dos testes, usado para a criação dos testes no ambiente de teste automatizado.
