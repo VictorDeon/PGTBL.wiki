@@ -9,22 +9,21 @@
     <td>Professor, Aluno ou monitor</td>
   </tr>
   <tr>
-    <td>Pré-Condições</td>
-    <td>N/A</td>
-  </tr>
-  <tr>
-    <td>Procedimentos <br />(Entradas e Saídas)</td>
+    <td>Entrada</td>
     <td>
       <ul>
-        <li>1. Usuário entra no campo de login.</li>
-        <li>2. Informa o usuário.</li>
-        <li>3. Informa a senha.</li>
-        <li>4. Loga no sistema.</li>
+        <li>Usuário</li>
+        <li>Senha</li>
       </ul>
     </td>
   </tr>
   <tr>
-    <td>Pós-Condição</td>
-    <td>Loga no sistema.</td>
+    <td>Saída</td>
+    <td>
+      <ul>
+        <li>Usuário logado</li>
+        <li>Status 200 OK</li>
+      </ul>
+    </td>
   </tr>
 </table>
