@@ -5,6 +5,7 @@
 |Data|Versão|Descrição|Responsavel|
 |:--:|:----:|:--------|:----------|
 |07/09/2017|0.1.0|Iniciando documento|[Victor Arnaud](https://github.com/VictorArnaud)|
+|21/09/2017|0.1.0|inserindo ambiente|[Victor Arnaud](https://github.com/VictorArnaud)|
 
 ## Sumário
 
