@@ -9,9 +9,10 @@
 ## Sumário
 
 1. <a href="#introducao">Introdução.</a>
-1. <a href="#estagio">Estágios de teste.</a>
+1. <a href="#niveis">Níveis de teste.</a>
 1. <a href="#tipos">Tipos de teste.</a>
 1. <a href="#recursos">Recursos necessários.</a>
+1. <a href="#ambiente">Ambiente de testes.</a>
 1. <a href="#produtos">Produtos gerados.</a>
 
 <a name="introducao" /></a>
@@ -19,8 +20,8 @@
 
 Este documento relaciona os casos de teste a serem testados, os estágios de testes, tipos de testes, os recursos humanos necessários, bem como os produtos que serão gerados.
 
-<a name="estagio" /></a>
-## 2. Estágios de teste
+<a name="niveis" /></a>
+## 2. Níveis de teste
 
 Definem o momento do ciclo de vida do software em que são realizados testes.
 
@@ -54,7 +55,19 @@ Segue abaixo os tipos de testes a serem aplicados ao projeto.
 
 * Os testes automatizados serão feitos utilizando uma ferramenta chamada pytest, que irá automatizar a execução dos mesmos.
 
+<a name="recursos" /></a>
+## 5. Ambiente de teste
+
+#### 5.1 Ambiente
+
+* Os testes serão automatizados, logo apenas o documento de caso de teste é feitos manualmente.
+
+#### 5.2 Massa de dados
+
+* Os testes automatizados serão feitos utilizando uma ferramenta chamada pytest, que irá automatizar a execução dos mesmos.
+
 <a name="produtos" /></a>
-## 5. Produtos gerados
+## 6. Produtos gerados
+Defina como será obtida a massa de dados a serem usados nos testes
 
 * **Documento de casos de teste**: são os roteiros de execução dos testes, usado para a criação dos testes no ambiente de teste automatizado.
