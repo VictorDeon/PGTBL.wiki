@@ -25,7 +25,7 @@
 
 ## [[UX]]
 
-* [Kanban](https://github.com/TeamBasedLearning/Backend/projects/1)
+* [Kanban](https://github.com/TeamBasedLearning/TBL/projects/1)
 * [[Sitemap]]
 * [[Protótipo]]
 * [[Storyboards]]
@@ -36,8 +36,4 @@
 * [Folha de estilo - PEP8](https://www.python.org/dev/peps/pep-0008/)
 * [[Product Backlog]]
 * [[Release01]]
-* [[Release02]]
-* [[Release03]]
-* [[Release04]]
-* [[Release05]]
 * [[Relatório de fechamento do projeto]]
