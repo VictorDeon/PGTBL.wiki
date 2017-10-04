@@ -10,7 +10,7 @@ Link: https://www.zenhub.com/
 
 ## 3. Organização
  
-Essa extensão permite uma melhor organização das _issues_ em diferentes quadros, dependendo de sua relevância e do estado corrente do projeto. Os seguintes quadros estão disponíveis na ferramenta ([Clique aqui para visualizar o quadro](https://github.com/TeamBasedLearning/Service/wiki/Product-Backlog/_edit#boards?repos=95727668)):
+Essa extensão permite uma melhor organização das _issues_ em diferentes quadros, dependendo de sua relevância e do estado corrente do projeto. Os seguintes quadros estão disponíveis na ferramenta ([Clique aqui para visualizar o quadro](https://github.com/TeamBasedLearning/TBL/wiki/Product-Backlog/_edit#boards?repos=105090464)):
 
 * **Epic**: Épicos do software.
 
@@ -36,33 +36,28 @@ Essa extensão permite uma melhor organização das _issues_ em diferentes quadr
 
 ### 4.1 Release 01
 
-As histórias de usuários se encontram na [release do produto](https://github.com/TeamBasedLearning/Service/milestones#reports?report=release&release=5962d26e6f262c4dd687f467)
+As histórias de usuários se encontram na [release do produto](https://github.com/TeamBasedLearning/TBL/wiki/Product-Backlog/_edit#reports?report=release&release=59d445c5792dd3677cfc961e)
 
 ### 4.1.1 Sprint01
 
-![sprint01](https://user-images.githubusercontent.com/14116020/28004151-f739c728-6518-11e7-9aec-c96194e7d2c4.png)
-![sprint01](https://user-images.githubusercontent.com/14116020/28004157-fec1d1e8-6518-11e7-90a7-c3af9e360a47.png)
+![sprint01](https://user-images.githubusercontent.com/14116020/31158136-faa5b3e8-a895-11e7-9dd4-ce0154e5bcb9.png)
 
 ### 4.1.2 Sprint02
 
-![sprint02](https://user-images.githubusercontent.com/14116020/28004208-7a5b309c-6519-11e7-9f0a-7873349f9a0b.png)
-![sprint02](https://user-images.githubusercontent.com/14116020/28004210-7c2c3448-6519-11e7-8c2c-1ed0d316d15f.png)
+IMAGEM
 
 ### 4.1.3 Sprint03
 
-![sprint03](https://user-images.githubusercontent.com/14116020/28004241-b302766c-6519-11e7-9444-865a22ebcbe2.png)
+IMAGEM
 
 ### 4.1.4 Sprint04
 
-![sprint04](https://user-images.githubusercontent.com/14116020/28004269-dd475e7e-6519-11e7-9d35-97e91ade5506.png)
+IMAGEM
 
 ### 4.1.5 Sprint05
 
-![sprint05](https://user-images.githubusercontent.com/14116020/28004295-068e2ab0-651a-11e7-9a70-da1650ca1f30.png)
+IMAGEM
 
 ### 4.1.6 Sprint06
 
-A sprint 06 é destinado a dividas técnicas das sprints anteriores e a finalização do projeto para a release
-
-## 4.2 Release 02
-
+IMAGEM
