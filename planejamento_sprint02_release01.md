@@ -22,24 +22,24 @@ O objetivo dessa sprint é:
 <a name="tamanho" /></a>
 ## Tamanho da sprint
 
-* **Data de início**: 1/08
-* **Data de término**: 31/08
-* **Duração**: 31 dias
+* **Data de início**: 1/11
+* **Data de término**: 30/11
+* **Duração**: 30 dias
 
 <a name="backlog" /></a>
 ## Sprint Backlog
 
 A milestone correspondente a esta sprint se encontra [aqui](../milestone/2).
 
-![sprint02](https://user-images.githubusercontent.com/14116020/28798980-ea06ad04-761c-11e7-9d80-14dbd85101eb.png)
+IMAGEM
 
 <a name="pontuacao" /></a>
 ## Pontuação da sprint
 
 * **Pontos de dívida técnica**: 0 pontos
 * **Pontos adicionados**: 0 pontos
-* **Pontos planejados**: 47 pontos
-* **Pontuação total**: 47 pontos
+* **Pontos planejados**: ?? pontos
+* **Pontuação total**: ?? pontos
 
 <a name="conhecimento" /></a>
 ## Quadro de conhecimento
@@ -51,6 +51,6 @@ A milestone correspondente a esta sprint se encontra [aqui](../milestone/2).
 * :worried: - Não conheço a tecnologia ainda.
 * :trollface: - Desisti da tecnologia.
 
-|Nome/Tecnologia|Python|Django|Django Rest Framework|Pytest|Angular4|NativeScript|Jasmine|Vagrant|docker|TravisCI|Heroku|AWS|Bootstrap|Gulp|LESS|
-|:--------------|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|
-|Victor Arnaud|:relieved:|:neutral_face:|:relieved:|:neutral_face:|:confused:|:worried:|:worried:|:relieved:|:neutral_face:|:relieved:|:neutral_face:|:worried:|:sunglasses:|:worried:|:worried:|
+|Nome/Tecnologia|Python|Django|Pytest|Vagrant|docker|TravisCI|Bootstrap|Gulp|LESS|
+|:--------------|------|------|------|-------|------|--------|---------|----|----|
+|Victor Arnaud|:relieved:|:neutral_face:|:neutral_face:|:relieved:|:relieved:|:confused:|:sunglasses:|:worried:|:worried:|
