@@ -61,33 +61,33 @@
       <ul>
         <li>Sprint01</li>
         <ul>
-          <li>[[Planejamento sprint01]]</li>
-          <li>[[Resultado sprint01]]</li>
+          <li>[[Planejamento R1S1]]</li>
+          <li>[[Resultado R1S1]]</li>
         </ul>
         <li>Sprint02</li>
         <ul>
-          <li>[[Planejamento da sprint 02]]</li>
-          <li>[[Resultado da sprint 02]]</li>
+          <li>[[Planejamento R1S2]]</li>
+          <li>[[Resultado R1S2]]</li>
         </ul>
         <li>Sprint03</li>
         <ul>
-          <li>[[Planejamento da sprint 03]]</li>
-          <li>[[Resultado da sprint 03]]</li>
+          <li>[[Planejamento R1S3]]</li>
+          <li>[[Resultado R1S3]]</li>
         </ul>
         <li>Sprint04</li>
         <ul>
-          <li>[[Planejamento da sprint 04]]</li>
-          <li>[[Resultado da sprint 04]]</li>
+          <li>[[Planejamento R1S4]]</li>
+          <li>[[Resultado R1S4]]</li>
         </ul>
         <li>Sprint05</li>
         <ul>
-          <li>[[Planejamento da sprint 05]]</li>
-          <li>[[Resultado da sprint 05]]</li>
+          <li>[[Planejamento R1S5]]</li>
+          <li>[[Resultado R1S5]]</li>
         </ul>
         <li>Sprint06</li>
         <ul>
-          <li>[[Planejamento da sprint 06]]</li>
-          <li>[[Resultado da sprint 06]]</li>
+          <li>[[Planejamento R1S6]]</li>
+          <li>[[Resultado R1S6]]</li>
         </ul>
       </ul>
     </details>
