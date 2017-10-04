@@ -63,21 +63,19 @@ Dado que um dos objetivos dos stakeholders é a implantação do TBL (Team Based
 
 ### [EP01: Autenticação e autorização](../issues/20)
 
-![1](https://user-images.githubusercontent.com/14116020/28046054-452dbec8-65b7-11e7-9fe8-d66117ebca53.png)
-![2](https://user-images.githubusercontent.com/14116020/28046055-46b68a04-65b7-11e7-828a-435af1fd6a6f.png)
-![3](https://user-images.githubusercontent.com/14116020/28046056-47fa06c0-65b7-11e7-944e-d439bc035254.png)
+![EP01](https://user-images.githubusercontent.com/14116020/31159001-2e654fd0-a89c-11e7-92c8-bef5a8a524e8.png)
 
 ### [EP02: Administração de Disciplinas e turmas](../issues/4)
 
-![1](https://user-images.githubusercontent.com/14116020/28046165-24a2d32c-65b8-11e7-96a7-402db33da0e5.png)
+Em construção...
 
 ### [EP03: Administração de alunos e grupos](../issues/30)
 
-![1](https://user-images.githubusercontent.com/14116020/28046187-4fbedd94-65b8-11e7-88df-f81bc847cd83.png)
+Em construção...
 
 ### [EP04: Administração de sessões do TBL](../issues/31)
 
-![1](https://user-images.githubusercontent.com/14116020/28046218-8083bdfa-65b8-11e7-8db5-4f294f94958c.png)
+Em construção...
 
 ### [EP05: Preparação](../issues/6)
 
