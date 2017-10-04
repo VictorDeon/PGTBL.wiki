@@ -61,8 +61,8 @@
       <ul>
         <li>Sprint01</li>
         <ul>
-          <li>[[Planejamento da sprint 01]]</li>
-          <li>[[Resultado da sprint 01]]</li>
+          <li>[[Planejamento sprint01]]</li>
+          <li>[[Resultado sprint01]]</li>
         </ul>
         <li>Sprint02</li>
         <ul>
