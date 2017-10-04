@@ -24,8 +24,8 @@ O objetivo dessa sprint é:
 <a name="tamanho" /></a>
 ## Tamanho da sprint
 
-* **Data de início**: 1/07
-* **Data de término**: 31/07
+* **Data de início**: 1/10
+* **Data de término**: 31/10
 * **Duração**: 31 dias
 
 <a name="backlog" /></a>
@@ -33,16 +33,15 @@ O objetivo dessa sprint é:
 
 A milestone correspondente a esta sprint se encontra [aqui](../milestone/1).
 
-![sprint01](https://user-images.githubusercontent.com/14116020/28003636-6f496c72-6515-11e7-9a81-083f8b376a87.png)
-![sprint01](https://user-images.githubusercontent.com/14116020/28003641-7d25ce62-6515-11e7-9cba-4f18fe94a94a.png)
+![sprint01](https://user-images.githubusercontent.com/14116020/31158136-faa5b3e8-a895-11e7-9dd4-ce0154e5bcb9.png)
 
 <a name="pontuacao" /></a>
 ## Pontuação da sprint
 
 * **Pontos de dívida técnica**: 0 pontos
 * **Pontos adicionados**: 0 pontos
-* **Pontos planejados**: 96 pontos
-* **Pontuação total**: 96 pontos
+* **Pontos planejados**: 99 pontos
+* **Pontuação total**: 99 pontos
 
 <a name="conhecimento" /></a>
 ## Quadro de conhecimento
@@ -54,6 +53,6 @@ A milestone correspondente a esta sprint se encontra [aqui](../milestone/1).
 * :worried: - Não conheço a tecnologia ainda.
 * :trollface: - Desisti da tecnologia.
 
-|Nome/Tecnologia|Python|Django|Django Rest Framework|Pytest|Angular4|NativeScript|Jasmine|Vagrant|docker|TravisCI|Heroku|AWS|Bootstrap|Gulp|LESS|
-|:--------------|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|
-|Victor Arnaud|:relieved:|:neutral_face:|:confused:|:confused:|:confused:|:worried:|:worried:|:neutral_face:|:neutral_face:|:neutral_face:|:neutral_face:|:worried:|:relieved:|:worried:|:worried:|
+|Nome/Tecnologia|Python|Django|Pytest|Vagrant|docker|TravisCI|Bootstrap|Gulp|LESS|
+|:--------------|------|------|------|-------|------|--------|---------|----|----|
+|Victor Arnaud|:relieved:|:neutral_face:|:neutral_face:|:relieved:|:relieved:|:confused:|:sunglasses:|:worried:|:worried:|
