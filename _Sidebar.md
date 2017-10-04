@@ -19,9 +19,28 @@
 
 #### Análise:
 
-* [[Planos de gerenciamento]]
-* [[Visão do produto]]
-* [[Caso de teste]]
+<ul>
+  <li>
+    <details>
+      <summary><a>Planos de gerenciamento</a></summary>
+      <ul>
+        <li>[[Recursos Humanos]]</li>
+        <li>[[Comunicação]]</li>
+        <li>[[Projeto]]</li>
+        <li>[[Escopo]]</li>
+        <li>[[Risco]]</li>
+        <li>[[Tempo]]</li>
+        <li>[[Medição e Análise]]</li>
+        <li>[[Configuração de software]]</li>
+        <li>[[Verificação e Validação]]</li>
+        <li>[[Arquisição]]</li>
+        <li>[[Custo]]</li>
+      </ul>
+    </details>
+  </li>
+  <li>[[Visão do produto]]<\li>
+  <li>[[Caso de teste]]<\li>
+</ul>
 
 ## [[UX]]
 
