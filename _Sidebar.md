@@ -51,15 +51,9 @@
 
 ## [[Processo de desenvolvimento]]
 
-* [[Arquitetura]]
-* [Folha de estilo - PEP8](https://www.python.org/dev/peps/pep-0008/)
-* [[Product Backlog]]
-* [[Release01]]
-* [[Relatório de fechamento do projeto]]
-
 <ul>
   <li>[[Arquitetura]]<\li>
-  <li>[Folha de estilo - PEP8](https://www.python.org/dev/peps/pep-0008/)<\li>
+  <li><a href="https://www.python.org/dev/peps/pep-0008/">Folha de estilo - PEP8</a><\li>
   <li>[[Product Backlog]]</li>
   <li>
     <details>
