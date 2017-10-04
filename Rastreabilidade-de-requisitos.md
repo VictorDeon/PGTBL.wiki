@@ -61,54 +61,54 @@ Dado que um dos objetivos dos stakeholders é a implantação do TBL (Team Based
 
 **Tema de investimento**: Plataforma educacional para aplicação do TBL
 
-### [EP01: Autenticação e autorização](../issues/20)
+### [EP01: Home Page](../issues/1)
+
+Em construção...
+
+### [EP02: Autenticação e autorização](../issues/2)
 
 ![EP01](https://user-images.githubusercontent.com/14116020/31159001-2e654fd0-a89c-11e7-92c8-bef5a8a524e8.png)
 
-### [EP02: Administração de Disciplinas e turmas](../issues/4)
+### [EP03: Administração de Disciplinas e turmas](../issues/3)
 
 Em construção...
 
-### [EP03: Administração de alunos e grupos](../issues/30)
+### [EP04: Administração de alunos e grupos](../issues/4)
 
 Em construção...
 
-### [EP04: Administração de sessões do TBL](../issues/31)
+### [EP05: Administração de sessões do TBL](../issues/5)
 
 Em construção...
 
-### [EP05: Preparação](../issues/6)
+### [EP06: Preparação](../issues/6)
 
 Em construção...
 
-### [EP06: Garantia de preparo individual ou iRAT](../issues/7)
+### [EP07: Garantia de preparo individual ou iRAT](../issues/7)
 
 Em construção...
 
-### [EP07: Garantia de preparo em grupo ou gRAT](../issues/11)
+### [EP08: Garantia de preparo em grupo ou gRAT](../issues/8)
 
 Em construção...
 
-### [EP08: Apelação](../issues/9)
+### [EP09: Apelação](../issues/9)
 
 Em construção...
 
-### [EP09: Aplicação de conceitos](../issues/10)
+### [EP10: Aplicação de conceitos](../issues/10)
 
 Em construção...
 
-### [EP10: Avaliação em pares](../issues/12)
+### [EP11: Avaliação em pares](../issues/11)
 
 Em construção...
 
-### [EP11: Relatorio](../issues/13)
+### [EP12: Relatorio](../issues/12)
 
 Em construção...
 
-### [EP12: Gameficação](../issues/14)
+### [EP13: Gameficação](../issues/13)
 
 Em construção...
-
-### [EP13: Home page](../issues/67)
-
-![1](https://user-images.githubusercontent.com/14116020/28046311-2bb2575e-65b9-11e7-9304-893ba245fb83.png)
