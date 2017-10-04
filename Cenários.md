@@ -166,4 +166,3 @@ Trata-se de uma estratégia reconhecida para compreender as interações entre a
 |**Atores**|Professor|
 |**Recursos**|Software|
 |**Episódios**|No final do semestre o professor irá retirar os alunos da turma para deixar vago novos alunos no próximo semestre, os alunos poderá entrar novamente na turma no próximo semestre se for o caso.|
-

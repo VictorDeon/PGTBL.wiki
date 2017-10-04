@@ -72,8 +72,6 @@ Os documentos abaixos são de leitura obrigatória para quem irá contribuir com
   - [[Diagrama de classe]]: Tem toda estrutura de classes do projeto em forma de diagrama.
   - [[Configuração de software]]: Verificar como funciona a politica de _branchs_ e _issues_ além da instalação do ambiente de desenvolvimento. 
   - [Folha de estilo - PEP8](https://www.python.org/dev/peps/pep-0008/): Folha de estilo do python (Backend).
-  - [Folha de estilo - Angular2](https://angular.io/guide/styleguide): Folha de estilo do Angular2 (Frontend).
-  - [Folha de estilo - Javascript](https://github.com/airbnb/javascript): Folha de estilo do javascript (Frontend).
   - [Boas práticas de programação](tecprog): Algumas técnicas de programação importantes para deixar o código limpo.
   - [[SOLID]]: Boas práticas dentro da orientação a objeto
   - [Testes](testes): Como funciona e roda o pytest e como realizar o TDD.
