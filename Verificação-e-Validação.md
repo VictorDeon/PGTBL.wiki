@@ -10,7 +10,7 @@
 ## Sumário
 
 1. <a href="#introducao">Introdução.</a>
-1. <a href-"#verificacao">Verificação.</a>
+1. <a href="#verificacao">Verificação.</a>
 1. <a href="#validacao">Validação.</a>
 1. <a href="#estaticas">Técnicas Estáticas.</a>
 1. <a href="#dinamicas">Técnicas Dinâmicas.</a>
