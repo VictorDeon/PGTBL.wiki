@@ -4,15 +4,16 @@
 
 |Data|Versão|Descrição|Responsavel|
 |:--:|:----:|:--------|:----------|
-|07/09/2017|0.1.0|Iniciando documento|[Victor Arnaud](https://github.com/VictorArnaud)|
-|21/09/2017|0.1.0|inserindo ambiente|[Victor Arnaud](https://github.com/VictorArnaud)|
+|10/10/2017|0.1.0|Iniciando documento|[Victor Arnaud](https://github.com/VictorArnaud)|
+|13/10/2017|0.1.0|inserindo ambiente|[Victor Arnaud](https://github.com/VictorArnaud)|
 
 ## Sumário
 
 1. <a href="#introducao">Introdução.</a>
 1. <a href-"#verificacao">Verificação.</a>
 1. <a href="#validacao">Validação.</a>
-1. <a href="">
+1. <a href="#estaticas">Técnicas Estáticas.</a>
+1. <a href="#dinamicas">Técnicas Dinâmicas.</a>
 
 <a name="introducao"></a>
 ## 1. Introdução
@@ -21,6 +22,7 @@ Falar sobre o que é o plano de VeV e seus objetivos.
 
 Definir ambos os conceitos Verificação e Validação.
 
+<a name="verificacao"></a>
 ## 2. Verificação
 
 Referencial teorico sobre verificação.
@@ -33,6 +35,7 @@ Verificação no contexto do MPS.Br
 
 Processo de verificação
 
+<a name="validacao"></a>
 ## 3. Validação
 
 Referencial teorico sobre validação
@@ -45,10 +48,12 @@ Validação no contexto do MPS.Br
 
 Processo de verificação
 
+<a name="estaticas"></a>
 ## 4. Técnicas estáticas
 
-Contexto sobre as técnicas estáticas que serão aplicadas (Pair Review)
+Contexto sobre as técnicas estáticas que serão aplicadas (Pair Review) e como serão aplicadas
 
+<a name="dinamicas"></a>
 ## 5. Técnicas dinâmicas (plano de teste)
 
 ### 5.1 Introdução
