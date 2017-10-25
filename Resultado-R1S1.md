@@ -110,7 +110,7 @@ Evolução do número de issues ao longo do tempo. Cada linha representa quantas
 * **Documentation**: - Verificações básicas da documentação
 * **Performance**: - Problemas que podem ter um impacto no desempenho em seu código
 
-![issues](https://user-images.githubusercontent.com/14116020/28756999-79e6ee34-7550-11e7-8a53-f5fc601be06d.png)
+![img](https://user-images.githubusercontent.com/14116020/31981425-fc53f040-b931-11e7-87eb-55c573a9f88a.png)
 
 #### 7.1.1 Nível de gravidade em issues
 
@@ -120,11 +120,11 @@ Evolução da gravidade das issues ao longo do tempo. Cada seção representa a 
 * **Warning** - Você deve ter cuidado com estes, eles são baseados em padrões de código e convenções;
 * **Error** - Tire seu tempo para corrigir isso, embora o código possa ser executado, esses problemas mostram um código que é muito suscetível a problemas. Esses erros são propensos a erros e / ou podem ter problemas sérios em relação à segurança e compatibilidade.
 
-![severity](https://user-images.githubusercontent.com/14116020/28757006-951edab8-7550-11e7-8e37-6f588c7c166d.png)
+![img](https://user-images.githubusercontent.com/14116020/31981448-1929d9dc-b932-11e7-9c72-06f62365c8f9.png)
 
 #### 7.1.2 Resultado
 
-Podemos observar que zeramos tanto a quantidade de issues quanto seu gráfico de nível de gravidade delas, isso é excelente já que indica que a qualidade do código está ótima.
+Tivemos uma variação muito grande de qualidade de código no decorrer da sprint, porém no final se estabilizou.
 
 #### 7.1.3 Pontos a melhorar
 
@@ -150,21 +150,21 @@ Manter a qualidade estável.
 * **SSL**: Simplesmente usar SSL não é suficiente para garantir que os dados que você está enviando são seguros. Os ataques do homem no meio são bem conhecidos e amplamente utilizados.
 * **XSS**: O XSS permite que os invasores injetem scripts do lado do cliente em páginas da Web vistas por outros usuários.
 
-![security](https://user-images.githubusercontent.com/14116020/28757154-58267ee2-7553-11e7-83ab-61af84d128e2.png)
+![img](https://user-images.githubusercontent.com/14116020/31981481-54e72204-b932-11e7-99cc-0117513c446d.png)
 
 #### 7.2.1 Resultados
 
-Como podemos observar a segurança do software está estável.
+Como podemos observar a segurança do software está estável, só temos um pequeno erro de criptografia.
 
 #### 7.2.2 Pontos a melhorar
 
-Manter o resultado estável.
+Manter o resultado estável e ajustar o erro encontrado.
 
 ### 7.3 CHURN e Complexidade Ciclomática
 
 Churn representa o número de vezes que cada arquivo foi alterado no git. Quando associamos esse valor à complexidade de um arquivo, podemos detectar **hotspots**(pontos que merecem atenção) nos projetos. Os arquivos que aparecem no canto superior direito (alta complexidade e alta churn) indicam um problema de manutenção e provavelmente precisam ser refatorados.
 
-![complexy](https://user-images.githubusercontent.com/14116020/28757121-a9302294-7552-11e7-948f-69809fde96c1.png)
+![img](https://user-images.githubusercontent.com/14116020/31981501-8088ed52-b932-11e7-8ae0-2428d82fecc6.png)
 
 #### 7.3.1 Resultado
 
@@ -178,7 +178,7 @@ Observar e melhorar arquivos localizados mais a direita e acima do gráfico.
 
 Evolução da cobertura de código do software ao longo do tempo.
 
-![coverage1](https://user-images.githubusercontent.com/14116020/28757190-dc339076-7553-11e7-81b8-8a969d5439bb.png)
+![img](https://user-images.githubusercontent.com/14116020/31981517-9ae27024-b932-11e7-85a1-18fe5a88f1ed.png)
 
 ![coverage2](https://user-images.githubusercontent.com/14116020/28757192-ddda7502-7553-11e7-8b66-0815b1446f38.png)
 
@@ -194,18 +194,15 @@ Manter a cobertura de código estável e aumenta-la a medida do possível.
 
 Qualidade geral do projeto e sua nota de certificação. Vai de A (ótimo) até F (péssimo)
 
-![certification](https://user-images.githubusercontent.com/14116020/28756928-f3edd7d0-754e-11e7-9b6b-f18e3f561d04.png)
+![certification](https://user-images.githubusercontent.com/14116020/31981540-ce1b981c-b932-11e7-9835-202031751732.png)
 
 Qualidade de cada arquivo ao longo do tempo em cada commit. Vai de A (ótimo) até F (péssimo)
 
-![quality](https://user-images.githubusercontent.com/14116020/28757183-b10c93de-7553-11e7-8dc5-64fcd9224750.png)
-
-![file1](https://user-images.githubusercontent.com/14116020/28757234-8af886c0-7554-11e7-8db0-3a453278151b.png)
-![file2](https://user-images.githubusercontent.com/14116020/28757235-8cf9d712-7554-11e7-98da-f7f25c38e08a.png)
+![quality](https://user-images.githubusercontent.com/14116020/31981559-eea0cda0-b932-11e7-898d-502a3b0bfbd7.png)
 
 #### 7.5.1 Resultado
 
-Como foi observado nas imagens, todas as categorias de issues estão 100% OK, e a maioria dos arquivos estão com uma qualidade boa, com poucas ou sem issues, complexidade relativamente baixa, e cobertura de código aceitável, logo o projeto tem uma avaliação positiva tendo a certificação de projeto como A.
+Como foi observado nas imagens, praticamente todas as categorias de issues estão 100% OK, e a maioria dos arquivos estão com uma qualidade boa, com poucas ou sem issues, complexidade relativamente baixa, e cobertura de código aceitável, logo o projeto tem uma avaliação positiva tendo a certificação de projeto como A.
 
 #### 7.5.2 Pontos a melhorar
 
