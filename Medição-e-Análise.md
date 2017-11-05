@@ -443,15 +443,15 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
     <td>
         <ul>
             <li><b>Responsável</b>: Equipe de Gerência</li>
-            <li><b>Valor aceitável</b>: B e arquivos a esquerda e abaixo do gráfico, refatorar sempre que possível o código do arquivo até atingir o valor ótimo.</li>
-            <li><b>Valor ótimo</b>: A e arquivos a esquerda e abaixo do gráfico, manter a qualidade do código do arquivo estável.</li>
-            <li><b>Valor preocupante</b>: C, D e F e arquivos a direita e acima do gráfico, priorizar a refatoração do código do arquivo com urgência, e focar todos os esforços possíveis a fim de aumentá-lo para o valor ótimo.</li>
+            <li><b>Valor aceitável</b>: Complexidade entre 5 a 20 e arquivos com qualidade B a esquerda e abaixo do gráfico, refatorar sempre que possível o código do arquivo até atingir o valor ótimo.</li>
+            <li><b>Valor ótimo</b>: Complexidade abaixo de 5 e arquivos com qualidade A a esquerda e abaixo do gráfico, manter a qualidade do código do arquivo estável.</li>
+            <li><b>Valor preocupante</b>: Complexidade acima de 20 e arquivos com qualidade C, D e F a direita e acima do gráfico, priorizar a refatoração do código do arquivo com urgência, e focar todos os esforços possíveis a fim de aumentá-lo para o valor ótimo.</li>
         </ul>
     </td>
   </tr>
   <tr>
     <td><b>Indicadores</b></td>
-    <td>O resultado desta métrica será dado um gráfico com pontos coloridos separados em posições distintas, os arquivos que tiverem mais a esquerda e abaixo no gráfico terá uma cor normalmente verde a amarela e indicadores A e B, é um valor de ótimo para aceitável, o os pontos/arquivos que tiverem a direita e acima do gráfico terá cores laranja para vermelho com indices de C, D e F que são valores preocupantes que necessitam ser observados, consequentemente gera complexidade computacional custosa podendo refletir em tempo de espera em consultas. Pode ser útil para identificar churn alto, arquivos de baixa qualidade dentro de um repositório. O eixo X deste gráfico é o churn do arquivo, quanto mais a esquerda, é melhor. O eixo Y é a complexidade, quanto mais abaixo é melhor.</td>
+    <td>O resultado desta métrica será dado um gráfico com pontos coloridos separados em posições distintas, os arquivos que tiverem mais a esquerda e abaixo no gráfico terá uma cor normalmente verde a amarela e indicadores A e B e estarão com complexidade entre 0 e 20, é um valor de ótimo para aceitável, o os pontos/arquivos que tiverem a direita e acima do gráfico terá cores laranja para vermelho com indices de C, D e F que são valores preocupantes que necessitam ser observados, terão complexidades acima de 20, consequentemente gera complexidade computacional custosa podendo refletir em tempo de espera em consultas. Pode ser útil para identificar churn alto, arquivos de baixa qualidade dentro de um repositório. O eixo X deste gráfico é o churn do arquivo, quanto mais a esquerda, é melhor. O eixo Y é a complexidade, quanto mais abaixo é melhor.</td>
   </tr>
   <tr>
     <td><b>Qualidade de Produto de Software</b></td>
