@@ -21,7 +21,6 @@
 
 <ul>
   <li>[[Visão do produto]]<\li>
-  <li>[[Caso de teste]]<\li>
   <li>
     <details>
       <summary>Planos de gerenciamento</summary>
