@@ -44,11 +44,11 @@ As histórias de usuários se encontram na [release do produto](https://github.c
 
 ### 4.1.2 Sprint02
 
-IMAGEM
+![sprint02](https://user-images.githubusercontent.com/14116020/33811406-2d1dfc74-ddfa-11e7-8164-93eec316a158.png)
 
 ### 4.1.3 Sprint03
 
-IMAGEM
+![sprint03](https://user-images.githubusercontent.com/14116020/33812370-13cd38e8-de04-11e7-857c-3dbea56c35af.png)
 
 ### 4.1.4 Sprint04
 
