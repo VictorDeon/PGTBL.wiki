@@ -223,8 +223,11 @@ Sempre tenha como prioridade manter os comentários atualizados com as mudanças
 
 * **Dependency Inversion Principle**: Uma classe deve depender de classes abstratas/interface e não de suas classes concretas que ta a implementação, é basicamente igual ao Liskov substitution, porém voltado a dependencia uma frabrica de carros deve depender da classe abstrata Carro e não das concretas Gol ou Palio.
 
+<a name="refatoracao"></a>
+## 5. Refatoração
+
 <a name="testes"></a>
-## 4. Testes
+## 6. Testes
 
 **Teste**: processo de detectar o erro inicial
 
