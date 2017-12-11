@@ -80,9 +80,9 @@ Como havia poucos pontos a queimar comparado a primeira, manter a constância e 
 
 |Pontos Positivos|Pontos Negativos|Pontos de melhoria|
 |:---------------|:---------------|:-----------------|
-|Não houve necessidade de muito modificação na documentação|Falta de tempo para desenvolver devido a faculdade||
-|Utilização do protótipo para criação das interfaces||Aprofundar e melhorar progressivamente a qualidade do código apesar de que de acordo com as métricas ela está ótima|
-|||Melhorar o diagrama de classe e gerar mais diagramas UML e ferramentas de UX.|
+|Não houve necessidade de muito modificação na documentação|Falta de tempo para desenvolver devido a faculdade|Aprofundar e melhorar progressivamente a qualidade do código apesar de que de acordo com as métricas ela está ótima|
+|Utilização do protótipo para criação das interfaces||Melhorar o diagrama de classe e gerar mais diagramas UML e ferramentas de UX.|
+|Facilidade da utilização do Django em contrapartida da utilização do Angular|||
 
 <a name="revisao" /></a>
 ## 6. Revisão da sprint
