@@ -22,7 +22,7 @@ O objetivo dessa sprint é:
 
 * **Data de início**: 1/11
 * **Data de término**: 30/11
-* **Duração**: 31 dias
+* **Duração**: 30 dias
 
 <a name="backlog" /></a>
 ## Sprint Backlog
