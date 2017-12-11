@@ -240,3 +240,5 @@ Em construção
     - **pytest --tb=line**: Somente uma linha por falha
     - **pytest -x --pdb**: Executa o debugger na primeira falha
     - **pytest.set_trace()**: No código de teste invoca o debbuger com o breakpoint nesse ponto onde foi inserido o código
+
+* Para rodar todos os teste use: **pytest** ou **make test**
