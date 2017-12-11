@@ -107,7 +107,15 @@ Evolução do número de issues ao longo do tempo. Cada linha representa quantas
 * **Documentation**: - Verificações básicas da documentação
 * **Performance**: - Problemas que podem ter um impacto no desempenho em seu código
 
-![img](https://user-images.githubusercontent.com/14116020/31981425-fc53f040-b931-11e7-87eb-55c573a9f88a.png)
+![img](https://user-images.githubusercontent.com/14116020/33811981-00235a06-de00-11e7-8bb4-678f52e7b5d5.png)
+
+#### 7.1.2 Resultado
+
+Melhorou bastante comparado a sprint passada.
+
+#### 7.1.3 Pontos a melhorar
+
+Manter a qualidade estável.
 
 #### 7.1.1 Nível de gravidade em issues
 
@@ -117,11 +125,11 @@ Evolução da gravidade das issues ao longo do tempo. Cada seção representa a 
 * **Warning** - Você deve ter cuidado com estes, eles são baseados em padrões de código e convenções;
 * **Error** - Tire seu tempo para corrigir isso, embora o código possa ser executado, esses problemas mostram um código que é muito suscetível a problemas. Esses erros são propensos a erros e / ou podem ter problemas sérios em relação à segurança e compatibilidade.
 
-![img](https://user-images.githubusercontent.com/14116020/31981448-1929d9dc-b932-11e7-9c72-06f62365c8f9.png)
+![img](https://user-images.githubusercontent.com/14116020/33811988-1652c87a-de00-11e7-8a8c-b0bc3ce1ce4e.png)
 
 #### 7.1.2 Resultado
 
-Tivemos uma variação muito grande de qualidade de código no decorrer da sprint, porém no final se estabilizou.
+Manteve a estabilidade.
 
 #### 7.1.3 Pontos a melhorar
 
@@ -147,11 +155,11 @@ Manter a qualidade estável.
 * **SSL**: Simplesmente usar SSL não é suficiente para garantir que os dados que você está enviando são seguros. Os ataques do homem no meio são bem conhecidos e amplamente utilizados.
 * **XSS**: O XSS permite que os invasores injetem scripts do lado do cliente em páginas da Web vistas por outros usuários.
 
-![img](https://user-images.githubusercontent.com/14116020/31981481-54e72204-b932-11e7-99cc-0117513c446d.png)
+![img](https://user-images.githubusercontent.com/14116020/33812005-575119b2-de00-11e7-8d68-b02e7a015cd6.png)
 
 #### 7.2.1 Resultados
 
-Como podemos observar a segurança do software está estável, só temos um pequeno erro de criptografia.
+Como podemos observar a segurança do software está estável, só temos um pequeno erro de XSS devido a uma função chamada safe.
 
 #### 7.2.2 Pontos a melhorar
 
@@ -161,15 +169,15 @@ Manter o resultado estável e ajustar o erro encontrado.
 
 Churn representa o número de vezes que cada arquivo foi alterado no git. Quando associamos esse valor à complexidade de um arquivo, podemos detectar **hotspots**(pontos que merecem atenção) nos projetos. Os arquivos que aparecem no canto superior direito (alta complexidade e alta churn) indicam um problema de manutenção e provavelmente precisam ser refatorados.
 
-![img](https://user-images.githubusercontent.com/14116020/31981501-8088ed52-b932-11e7-8ae0-2428d82fecc6.png)
+![img](https://user-images.githubusercontent.com/14116020/33812015-87c55072-de00-11e7-9b91-fc76e100bfbe.png)
 
 #### 7.3.1 Resultado
 
-Como podemos observar tem arquivos com complexidade ainda um pouco elevada, sào os que estão mais a direita e acima do gráfico que precisam ser monitorado com mais frequência.
+Como podemos observar tem arquivos com complexidade ainda um pouco elevada, sào os que estão mais a direita e acima do gráfico que precisam ser monitorado com mais frequência (no caso é o arquivo de view das disciplinas).
 
 #### 7.3.2 Pontos a melhorar
 
-Observar e melhorar arquivos localizados mais a direita e acima do gráfico.
+Observar e melhorar arquivos localizados mais a direita e acima do gráfico, refatorar o código.
 
 ### 7.4 Cobertura de Código
 
@@ -191,11 +199,11 @@ Manter a cobertura de código estável e aumenta-la a medida do possível.
 
 Qualidade geral do projeto e sua nota de certificação. Vai de A (ótimo) até F (péssimo)
 
-![certification](https://user-images.githubusercontent.com/14116020/31981540-ce1b981c-b932-11e7-9835-202031751732.png)
+![img](https://user-images.githubusercontent.com/14116020/33812041-d9f3b65e-de00-11e7-857c-b53163b57abf.png)
 
 Qualidade de cada arquivo ao longo do tempo em cada commit. Vai de A (ótimo) até F (péssimo)
 
-![quality](https://user-images.githubusercontent.com/14116020/31981559-eea0cda0-b932-11e7-898d-502a3b0bfbd7.png)
+![img](https://user-images.githubusercontent.com/14116020/33812022-aeb8e1a8-de00-11e7-9db0-c484882e717e.png)
 
 #### 7.5.1 Resultado
 
@@ -216,13 +224,11 @@ Manter a qualidade estável e melhorar principalmente a complexidade de alguns a
 
 |Nome/Tecnologia|Python|Django|Pytest|Vagrant|docker|TravisCI|Bootstrap|Gulp|LESS|
 |:--------------|------|------|------|-------|------|--------|---------|----|----|
-|Victor Arnaud|:relieved:|:neutral_face:|:neutral_face:|:relieved:|:relieved:|:confused:|:sunglasses:|:worried:|:worried:|
+|Victor Arnaud|:relieved:|:neutral_face:|:relieved:|:relieved:|:relieved:|:neutral_face:|:sunglasses:|:worried:|:worried:|
 
 #### 7.6.1 Resultados
 
-Melhoramos algumas habilidades ao longo da sprint, as tecnologias que o conhecimento melhorou foram:
-
-N/A
+Melhoramos algumas habilidades ao longo da sprint, as tecnologias que o conhecimento melhorou foram: Django
 
 Conhecimento que se perdeu na sprint:
 
@@ -235,32 +241,25 @@ Estudar mais algumas tecnologias como o django, LESS, pytest e python para a pr�
 <a name="relatorios" /></a>
 ## 8. Relatórios
 
-### 8.1 Controle de mudança
-
-|Mudanças|Requerente|Responsável pela análise|Motivo|Ação tomada|Impacto|Tempo estimado|Custo Estimado|
-|:-------|----------|------------------------|------|-----------|-------|--------------|--------------|
-|Mudança no sitemap|Stakeholder|Equipe de gestão|Inserir a avaliação em pares dentro das sessões do TBL.|Modificar todo o sitemap para adaptar a avaliação dentro das sessões|Baixo: não havia começado a implementar o sistema ainda|3h|R$ 50,00|
-|Retirar wireframes|Victor Arnaud|Equipe de gestão|Estava dando muito trabalho e não agregava tanto valor.|Fazer wireframes no papel para servir de base para o protótipo de alta fidelidade|Baixo.|5 minutos|R$ 0|
-
-### 8.2 Controle de Riscos
+### 8.1 Controle de Riscos
 
 |Riscos ocorridos|Impacto|Estratégia de controle|Resultado|Tempo da estratégia|Custo|
 |:---------------|-------|----------------------|---------|------------------|-----|
-|Mudança no escopo|Alto:Prevenção|Planejar novamente o projeto|Foi tranquilo, devido que a implementação não tinha começado ainda|1h|R$ 15,33|
-|Baixo domínio sobre a tecnologia|Alto:Prevenção|Treinamentos constantes sobre os diversos aspectos da tecnologia empregada|Cumprimento do escopo da sprint, porém custou um tempo significativo de estudo da tecnologia.|20h|R$ 306,60|
-|Funcionalidades com maior dificuldade que o esperado|Alto:Prevenção|Estudo prévio sobre as tecnologias mais desafiadoras relativas ao projeto|A parte de configuração do software foi mais difícil do que o esperado, levando muito tempo e estudo.|10h|R$ 153,30|
+|Não conseguir mexer no código devido as provas|Alto:Prevenção|Trabalhar no tempo livre|Conseguir finalizar as histórias em alguns dias|N/A|N/A|
 
-### 8.3 Controle de Aquisição
+### 8.2 Controle de Verificação e Validação
 
-N/A
+|Documento|Melhoria|
+|---------|--------|
+|||
 
 ### 8.4 Controle de Custo
 
 |Sigla|Significado|Descrição/Fórmula|Valor|Resultado|
 |:---:|:----------|:----------------|:----|:--------|
-|PC (Points Completed)|Pontos Completados na Sprint|Pontos completos em cada sprint, considerando somente as histórias agregadas ao cliente|99|100% dos pontos foram queimados.|
+|PC (Points Completed)|Pontos Completados na Sprint|Pontos completos em cada sprint, considerando somente as histórias agregadas ao cliente|58|100% dos pontos foram queimados.|
 |PSP (Planned Store Points)|Pontos Planejados na Release|É a soma dos Pontos Planejados Inicialmente para a Release|||
-|SPC (Story Points Completed)|Pontos Completados na Release atualmente|É a soma dos pontos completos na release, de acordo com as sprints.|99||
+|SPC (Story Points Completed)|Pontos Completados na Release atualmente|É a soma dos pontos completos na release, de acordo com as sprints.|154||
 |EPC (Expected Percent Complete)|Porcentagem de sprints planejada e completada da release|Número de sprints completadas / Total de sprints|||
 |APC (Actual Percent Complete)|Porcentagem de issues planejadas e completada da release|SPC / PSP|||
 |CP (Cost Point)|Custo por ponto|Um ponto equivale a uma hora de trabalho, logo equivale ao (Preço do profissional por hora) * (Quantidade de integrantes trabalhando nesse ponto)|R$ 15.33||
@@ -278,8 +277,8 @@ N/A
 
 |Processo|Custo|
 |--------|-----|
-|Controle de mudança|R$ 50,00|
-|Controle de Riscos|R$ 475,23|
+|Controle de mudança|R$ 0,00|
+|Controle de Riscos|R$ 0,00|
 |Controle de Aquisição|R$ 0,00|
 |Controle de Custo|R$ |
 |Custo total|R$ |
