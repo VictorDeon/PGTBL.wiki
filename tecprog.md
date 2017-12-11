@@ -226,7 +226,9 @@ Sempre tenha como prioridade manter os comentários atualizados com as mudanças
 <a name="refatoracao"></a>
 ## 5. Refatoração
 
-<a name="testes"></a>
+Em construção
+
+<a name="teste"></a>
 ## 6. Testes
 
 **Teste**: processo de detectar o erro inicial
