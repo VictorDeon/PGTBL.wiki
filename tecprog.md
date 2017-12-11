@@ -242,3 +242,7 @@ Em construção
     - **pytest.set_trace()**: No código de teste invoca o debbuger com o breakpoint nesse ponto onde foi inserido o código
 
 * Para rodar todos os teste use: **pytest** ou **make test**
+
+* Para roda o coverage em html: **pytest --cov-report html --cov=.**
+
+* Para roda o coverage em xml: **pytest --cov-report xml --cov=.**
