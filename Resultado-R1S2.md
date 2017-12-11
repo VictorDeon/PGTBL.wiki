@@ -65,7 +65,7 @@ O valor do velocity (em verde) é calculado a partir da divisão entre o número
 
 Portanto, este valor indica a média de produtividade da equipe até a sprint indicada.
 
-![velocity02](https://user-images.githubusercontent.com/14116020/33811452-d41f9adc-ddfa-11e7-860d-115c64dc2dbe.png)
+![img](https://user-images.githubusercontent.com/14116020/33812064-13a09200-de01-11e7-9662-bd9292e1c3da.png)
 
 #### 4.1 Resultados
 
