@@ -183,9 +183,11 @@ Observar e melhorar arquivos localizados mais a direita e acima do gráfico, ref
 
 Evolução da cobertura de código do software ao longo do tempo.
 
-![img](https://user-images.githubusercontent.com/14116020/31981517-9ae27024-b932-11e7-85a1-18fe5a88f1ed.png)
-
-![coverage2](https://user-images.githubusercontent.com/14116020/28757192-ddda7502-7553-11e7-8b66-0815b1446f38.png)
+![cov1](https://user-images.githubusercontent.com/14116020/33812667-1367b46c-de06-11e7-870e-10a8ac905abb.png)
+![cov2](https://user-images.githubusercontent.com/14116020/33812668-13876ae6-de06-11e7-9ae2-aa124eed813c.png)
+![cov3](https://user-images.githubusercontent.com/14116020/33812669-13a5e598-de06-11e7-8de7-07239a9239df.png)
+![cov4](https://user-images.githubusercontent.com/14116020/33812670-13c56d82-de06-11e7-8bb2-77ed229c2895.png)
+![cov5](https://user-images.githubusercontent.com/14116020/33812671-14046de8-de06-11e7-836d-3116fe5dc024.png)
 
 #### 7.4.1 Resultados
 
@@ -224,15 +226,17 @@ Manter a qualidade estável e melhorar principalmente a complexidade de alguns a
 
 |Nome/Tecnologia|Python|Django|Pytest|Vagrant|docker|TravisCI|Bootstrap|Gulp|LESS|
 |:--------------|------|------|------|-------|------|--------|---------|----|----|
-|Victor Arnaud|:relieved:|:neutral_face:|:relieved:|:relieved:|:relieved:|:neutral_face:|:sunglasses:|:worried:|:worried:|
+|Victor Arnaud|:relieved:|:relieved:|:relieved:|:relieved:|:relieved:|:neutral_face:|:sunglasses:|:worried:|:worried:|
 
 #### 7.6.1 Resultados
 
-Melhoramos algumas habilidades ao longo da sprint, as tecnologias que o conhecimento melhorou foram: Django
+Melhoramos algumas habilidades ao longo da sprint, as tecnologias que o conhecimento melhorou foram:
+
+* Django
 
 Conhecimento que se perdeu na sprint:
 
-N/A
+* N/A
 
 #### 7.6.2 Pontos a melhorar
 
@@ -251,9 +255,13 @@ Estudar mais algumas tecnologias como o django, LESS, pytest e python para a pr�
 
 |Documento|Melhoria|
 |---------|--------|
-|||
+|Home|Melhorar a home page com o conteúdo do artigo|
+|Processos de engenharia de requisitos e desenvolvimento|Melhorar o processo|
+|Rastreabilidade de requisitos|Criar a rastreabilidade da sprint02 e sprint03|
+|MER|Completar as tabelas com as modificações realizadas|
+|Código|Refatorar os testes e os códigos com alta complexidade de acordo com o codacy|
 
-### 8.4 Controle de Custo
+### 8.3 Controle de Custo
 
 |Sigla|Significado|Descrição/Fórmula|Valor|Resultado|
 |:---:|:----------|:----------------|:----|:--------|
@@ -273,7 +281,7 @@ Estudar mais algumas tecnologias como o django, LESS, pytest e python para a pr�
 |SPI (Schedule Performance Index)|Índice de performance de planejado, SPI > 1 o projeto está a frente do previsto, SPI = 1 o projeto está de acordo com o cronograma, SPI < 1 o projeto está atrás do previsto pelo cronograma.|EV / PV|||
 |EAC (Estimate At Complete)|Estimativa final de custo da release|AC + 1/CPI * (BAC - EV)|R$ ||
 
-### 8.5 Custo da sprint
+### 8.4 Custo da sprint
 
 |Processo|Custo|
 |--------|-----|
