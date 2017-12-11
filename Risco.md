@@ -65,6 +65,7 @@ Os riscos devem ser divididos em 2 grupos de acordo com seu tipo, positivo (RP) 
 |RN09|a arquitetura não estiver sólida para a construção do sistema|falta de priorização e comprometimento|a possibilidade de a aplicação não conseguir ser construída e entregue|Gerenciamento de projetos|
 |RN10|houver perda de equipamentos|da falta de segurança ou falha nos equipamentos|aumento do custo do projeto.|Organizacional|
 |RN11|houver problemas na comunicação da equipe|da equipe ser numerosa ou por falta de comprometimento dos membros|dificuldade no gerenciamento.|Gerenciamento de projetos|
+|RN12|faltar de tempo para realizar o projeto|excesso de coisas importante para fazer|perda de produtividade e talvez não entregue o produto a tempo|Técnico|
 
 ### 3.2 Riscos Positivos (RP)
 
@@ -155,6 +156,7 @@ O impacto mede o quão prejudicial um risco é ao projeto como um todo, a seguir
 |RN09|3 - Moderado|5 - Muito alta|15 - Alto: Prevenção do risco|Implementar as funcionalidades críticas primeiro para validar a arquitetura utilizada|Victor Arnaud|
 |RN10|3 - Moderado|5 - Muito alta|15 - Alto: Prevenção do risco|Adquirir dinheiro para consertar o equipamento o mais rápido possível|Victor Arnaud|
 |RN11|4 - Alta|5 - Muito alta|20 - Alto: Prevenção do risco|Melhorar a forma de comunicação da equipe, escolhendo outras formas de comunicação e melhorar o comprometimento da mesma|Victor Arnaud|
+|RN12|5 - Muito alta|5 - Muito alta|25 - Alto: Prevenção do risco|Trabalhar nos tempos livres para colocar o projeto em dia novamente|Victor Arnaud|
 
 ### 5.2 Riscos positivos
 
