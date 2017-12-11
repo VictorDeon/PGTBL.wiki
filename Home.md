@@ -73,7 +73,3 @@ Os documentos abaixos são de leitura obrigatória para quem irá contribuir com
   - [[Configuração de software]]: Verificar como funciona a politica de _branchs_ e _issues_ além da instalação do ambiente de desenvolvimento. 
   - [Folha de estilo - PEP8](https://www.python.org/dev/peps/pep-0008/): Folha de estilo do python (Backend).
   - [Boas práticas de programação](tecprog): Algumas técnicas de programação importantes para deixar o código limpo.
-  - [[SOLID]]: Boas práticas dentro da orientação a objeto
-  - [Testes](testes): Como funciona e roda o pytest e como realizar o TDD.
-  - [Debbuging](debbuging): Como arrumar código python
-  - [Exemplo](cleancode_example): Exemplo aplicando praticamente todas as técnicas especificadas.
