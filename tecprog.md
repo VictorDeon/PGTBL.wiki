@@ -3,6 +3,7 @@
 1. [Técnicas de programação](#tecprog)
 2. [Comentários e Docstrings](#comentarios)
 3. [Clean Code](#cleancode)
+4. [Teste](#teste)
 
 <a name="tecprog"></a>
 ## 1. Técnicas de programação
@@ -202,3 +203,16 @@ Sempre tenha como prioridade manter os comentários atualizados com as mudanças
     ```
 
 * **Objeto centralizador**: Criar uma classe que encapsula uma operação com alta dependencia entre classes, será um intermediario que fará a relação entre duas classes para diminuir o acoplamento de ambas, essa classe deve centralizar a comunicação dos objetos
+
+<a name="testes"></a>
+## 3. Testes
+
+**Teste**: processo de detectar o erro inicial
+
+* Para rodar os testes execute: ```python3 -m pytest```
+
+    - **pytest --maxfail=2**: Para a execução no segundo método que falhar
+    - **pytest app/tests/test_algo.py**: Roda um arquivo de teste
+    - **pytest --tb=line**: Somente uma linha por falha
+    - **pytest -x --pdb**: Executa o debugger na primeira falha
+    - **pytest.set_trace()**: No código de teste invoca o debbuger com o breakpoint nesse ponto onde foi inserido o código
