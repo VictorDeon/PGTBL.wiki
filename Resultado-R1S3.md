@@ -181,7 +181,12 @@ A maioria dos arquivos com complexidade maior é devido a padronização das vie
 
 Evolução da cobertura de código do software ao longo do tempo.
 
-
+![img1](https://user-images.githubusercontent.com/14116020/34471098-76bc9c2c-ef26-11e7-9343-72d9e3ea7d7f.png)
+![img2](https://user-images.githubusercontent.com/14116020/34471099-76dc5116-ef26-11e7-97c9-fec66b2f7b59.png)
+![img3](https://user-images.githubusercontent.com/14116020/34471100-76fcf01a-ef26-11e7-9be1-3ca20357e266.png)
+![img4](https://user-images.githubusercontent.com/14116020/34471101-771e48b4-ef26-11e7-9b29-f257767b1df0.png)
+![img5](https://user-images.githubusercontent.com/14116020/34471102-773e042e-ef26-11e7-835b-dc274619d43d.png)
+![img6](https://user-images.githubusercontent.com/14116020/34471103-775e07b0-ef26-11e7-8656-3a9e1b1bb3b4.png)
 
 #### 7.4.1 Resultados
 
@@ -241,9 +246,7 @@ Manter o conhecimento estável.
 
 ### 8.1 Controle de Riscos
 
-|Riscos ocorridos|Impacto|Estratégia de controle|Resultado|Tempo da estratégia|Custo|
-|:---------------|-------|----------------------|---------|------------------|-----|
-|Não conseguir mexer no código devido as provas|Alto:Prevenção|Trabalhar no tempo livre|Conseguir finalizar as histórias em alguns dias|N/A|N/A|
+N/A
 
 ### 8.2 Controle de Verificação e Validação
 
@@ -253,15 +256,14 @@ Manter o conhecimento estável.
 |Processos de engenharia de requisitos e desenvolvimento|Melhorar o processo|
 |Rastreabilidade de requisitos|Criar a rastreabilidade da sprint02 e sprint03|
 |MER|Completar as tabelas com as modificações realizadas|
-|Código|Refatorar os testes e os códigos com alta complexidade de acordo com o codacy|
 
 ### 8.3 Controle de Custo
 
 |Sigla|Significado|Descrição/Fórmula|Valor|Resultado|
 |:---:|:----------|:----------------|:----|:--------|
-|PC (Points Completed)|Pontos Completados na Sprint|Pontos completos em cada sprint, considerando somente as histórias agregadas ao cliente|58|100% dos pontos foram queimados.|
+|PC (Points Completed)|Pontos Completados na Sprint|Pontos completos em cada sprint, considerando somente as histórias agregadas ao cliente|93|100% dos pontos foram queimados.|
 |PSP (Planned Store Points)|Pontos Planejados na Release|É a soma dos Pontos Planejados Inicialmente para a Release|||
-|SPC (Story Points Completed)|Pontos Completados na Release atualmente|É a soma dos pontos completos na release, de acordo com as sprints.|154||
+|SPC (Story Points Completed)|Pontos Completados na Release atualmente|É a soma dos pontos completos na release, de acordo com as sprints.|242||
 |EPC (Expected Percent Complete)|Porcentagem de sprints planejada e completada da release|Número de sprints completadas / Total de sprints|||
 |APC (Actual Percent Complete)|Porcentagem de issues planejadas e completada da release|SPC / PSP|||
 |CP (Cost Point)|Custo por ponto|Um ponto equivale a uma hora de trabalho, logo equivale ao (Preço do profissional por hora) * (Quantidade de integrantes trabalhando nesse ponto)|R$ 15.33||
