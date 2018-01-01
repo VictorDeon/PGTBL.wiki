@@ -36,8 +36,8 @@ A milestone correspondente a esta sprint se encontra [aqui](../milestone/3).
 
 * **Pontos de dívida técnica**: 0 pontos
 * **Pontos adicionados**: 0 pontos
-* **Pontos planejados**: 106 pontos
-* **Pontuação total**: 106 pontos
+* **Pontos planejados**: 93 pontos
+* **Pontuação total**: 93 pontos
 
 <a name="conhecimento" /></a>
 ## Quadro de conhecimento
