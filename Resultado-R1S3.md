@@ -104,7 +104,7 @@ Evolução do número de issues ao longo do tempo. Cada linha representa quantas
 * **Documentation**: - Verificações básicas da documentação
 * **Performance**: - Problemas que podem ter um impacto no desempenho em seu código
 
-![img](https://user-images.githubusercontent.com/14116020/33811981-00235a06-de00-11e7-8bb4-678f52e7b5d5.png)
+![img2](https://user-images.githubusercontent.com/14116020/34470924-2224ae64-ef23-11e7-834d-168e4151d43f.png)
 
 #### 7.1.2 Resultado
 
@@ -112,7 +112,7 @@ Melhorou bastante comparado a sprint passada.
 
 #### 7.1.3 Pontos a melhorar
 
-Manter a qualidade estável.
+Manter a qualidade estável e resolver as duas issues novas.
 
 #### 7.1.1 Nível de gravidade em issues
 
@@ -122,7 +122,7 @@ Evolução da gravidade das issues ao longo do tempo. Cada seção representa a 
 * **Warning** - Você deve ter cuidado com estes, eles são baseados em padrões de código e convenções;
 * **Error** - Tire seu tempo para corrigir isso, embora o código possa ser executado, esses problemas mostram um código que é muito suscetível a problemas. Esses erros são propensos a erros e / ou podem ter problemas sérios em relação à segurança e compatibilidade.
 
-![img](https://user-images.githubusercontent.com/14116020/33811988-1652c87a-de00-11e7-8a8c-b0bc3ce1ce4e.png)
+![img3](https://user-images.githubusercontent.com/14116020/34470925-22453a1c-ef23-11e7-836a-db458255d877.png)
 
 #### 7.1.2 Resultado
 
@@ -160,13 +160,14 @@ Como podemos observar a segurança do software está estável, só temos um pequ
 
 #### 7.2.2 Pontos a melhorar
 
-Manter o resultado estável e ajustar o erro encontrado.
+Manter o resultado estável o safe como é em código não ocasiona muita insegurança já que o usuário
+não terá acesso ao mesmo.
 
 ### 7.3 CHURN e Complexidade Ciclomática
 
 Churn representa o número de vezes que cada arquivo foi alterado no git. Quando associamos esse valor à complexidade de um arquivo, podemos detectar **hotspots**(pontos que merecem atenção) nos projetos. Os arquivos que aparecem no canto superior direito (alta complexidade e alta churn) indicam um problema de manutenção e provavelmente precisam ser refatorados.
 
-![img](https://user-images.githubusercontent.com/14116020/33812015-87c55072-de00-11e7-9b91-fc76e100bfbe.png)
+![img5](https://user-images.githubusercontent.com/14116020/34470926-226a82e0-ef23-11e7-9771-2ba46f07c751.png)
 
 #### 7.3.1 Resultado
 
@@ -174,17 +175,13 @@ Como podemos observar tem arquivos com complexidade ainda um pouco elevada, sào
 
 #### 7.3.2 Pontos a melhorar
 
-Observar e melhorar arquivos localizados mais a direita e acima do gráfico, refatorar o código.
+A maioria dos arquivos com complexidade maior é devido a padronização das views do django (Class Based View) que repete o mesmo nome de funções e a implementação difere em poucas coisas. 
 
 ### 7.4 Cobertura de Código
 
 Evolução da cobertura de código do software ao longo do tempo.
 
-![cov1](https://user-images.githubusercontent.com/14116020/33812667-1367b46c-de06-11e7-870e-10a8ac905abb.png)
-![cov2](https://user-images.githubusercontent.com/14116020/33812668-13876ae6-de06-11e7-9ae2-aa124eed813c.png)
-![cov3](https://user-images.githubusercontent.com/14116020/33812669-13a5e598-de06-11e7-8de7-07239a9239df.png)
-![cov4](https://user-images.githubusercontent.com/14116020/33812670-13c56d82-de06-11e7-8bb2-77ed229c2895.png)
-![cov5](https://user-images.githubusercontent.com/14116020/33812671-14046de8-de06-11e7-836d-3116fe5dc024.png)
+
 
 #### 7.4.1 Resultados
 
@@ -198,11 +195,11 @@ Manter a cobertura de código estável e aumenta-la a medida do possível.
 
 Qualidade geral do projeto e sua nota de certificação. Vai de A (ótimo) até F (péssimo)
 
-![img](https://user-images.githubusercontent.com/14116020/33812041-d9f3b65e-de00-11e7-857c-b53163b57abf.png)
+![img1](https://user-images.githubusercontent.com/14116020/34470923-2203479c-ef23-11e7-9b92-d327077ba1a7.png)
 
 Qualidade de cada arquivo ao longo do tempo em cada commit. Vai de A (ótimo) até F (péssimo)
 
-![img](https://user-images.githubusercontent.com/14116020/33812022-aeb8e1a8-de00-11e7-9db0-c484882e717e.png)
+![img6](https://user-images.githubusercontent.com/14116020/34470927-228acd8e-ef23-11e7-8970-56d1ac11e5c3.png)
 
 #### 7.5.1 Resultado
 
@@ -229,7 +226,7 @@ Manter a qualidade estável e melhorar principalmente a complexidade de alguns a
 
 Melhoramos algumas habilidades ao longo da sprint, as tecnologias que o conhecimento melhorou foram:
 
-* Django
+* N/A
 
 Conhecimento que se perdeu na sprint:
 
@@ -237,7 +234,7 @@ Conhecimento que se perdeu na sprint:
 
 #### 7.6.2 Pontos a melhorar
 
-Estudar mais algumas tecnologias como o django, LESS, pytest e python para a próxima sprint.
+Manter o conhecimento estável.
 
 <a name="relatorios" /></a>
 ## 8. Relatórios
