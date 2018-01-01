@@ -1,4 +1,4 @@
-# Resultado da sprint 01
+# Resultado da sprint 02
 
 ## Sumário
 
