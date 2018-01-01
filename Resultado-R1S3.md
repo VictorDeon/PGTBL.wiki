@@ -190,7 +190,8 @@ Evolução da cobertura de código do software ao longo do tempo.
 
 #### 7.4.1 Resultados
 
-Estamos com a cobertura de código ótima, acima de 90%, porém ainda existe arquivos que precisam de testes.
+A cobertura diminui porque essa sprint não foi focado em realizar os testes para adiantar o trabalho, porém,
+estamos com a cobertura de código ótima, acima de 90%.
 
 #### 7.4.2 Pontos a melhorar
 
