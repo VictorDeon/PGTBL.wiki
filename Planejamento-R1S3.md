@@ -13,7 +13,8 @@
 
 O objetivo dessa sprint é:
 
-* Gerenciamento de grupos
+* Gerenciamento de alunos da disciplina
+* Gerenciamento de grupos da disciplina
 * Gerenciamento de arquivos da disciplina e do TBL
 * Gerenciamento de sessões do TBL
 
