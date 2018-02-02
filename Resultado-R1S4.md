@@ -1,4 +1,4 @@
-# Resultado da sprint 03
+# Resultado da sprint 04
 
 ## Sumário
 
@@ -13,14 +13,14 @@
 <a name="relato" /></a>
 ## 1. Relato da Sprint
 
-O foco principal da sprint 03 foi criar o gerênciamento de arquivos, grupos e sessões de TBL.
+O foco principal da sprint 04 foi criar a lista de exercicios e o gerenciamento de suas questões
 
 <a name="fechamento" /></a>
 ## 2. Fechamento da Sprint e Revisão
 
 ### 2.1 Histórias de usuário fechadas
 
-![sprint03](https://user-images.githubusercontent.com/14116020/34470808-194d90dc-ef21-11e7-8202-2f3fae88cb25.png)
+![sprint04](https://user-images.githubusercontent.com/14116020/35710844-e3ad258a-07a0-11e8-8371-ff70eeee84e3.png)
 
 ### 2.2 Dívidas técnicas
 
@@ -28,8 +28,8 @@ Não há dívidas técnicas
 
 ### 2.3 Pontuação
 
-* **Pontuação total**: 93
-* **Pontos Concluídos**: 93
+* **Pontuação total**: 49
+* **Pontos Concluídos**: 49
 
 <a name="burndown" /></a>
 ## 3. Burndown Chart
