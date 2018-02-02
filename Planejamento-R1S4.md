@@ -13,31 +13,30 @@
 
 O objetivo dessa sprint é:
 
-* Gerenciamento de grupos
-* Gerenciamento de arquivos da disciplina e do TBL
-* Gerenciamento de sessões do TBL
+* Lista de Exercicios
+* Gerenciamento de questões para a lista de exercicios e avaliações iRAT e gRAT
 
 <a name="tamanho" /></a>
 ## Tamanho da sprint
 
-* **Data de início**: 1/12
-* **Data de término**: 31/12
+* **Data de início**: 01/01/2018
+* **Data de término**: 31/01/2018
 * **Duração**: 31 dias
 
 <a name="backlog" /></a>
 ## Sprint Backlog
 
-A milestone correspondente a esta sprint se encontra [aqui](../milestone/3).
+A milestone correspondente a esta sprint se encontra [aqui](../milestone/4).
 
-![sprint03](https://user-images.githubusercontent.com/14116020/33812370-13cd38e8-de04-11e7-857c-3dbea56c35af.png)
+![sprint04](https://user-images.githubusercontent.com/14116020/35710781-792003ae-07a0-11e8-80b0-70d99c325041.png)
 
 <a name="pontuacao" /></a>
 ## Pontuação da sprint
 
 * **Pontos de dívida técnica**: 0 pontos
 * **Pontos adicionados**: 0 pontos
-* **Pontos planejados**: 93 pontos
-* **Pontuação total**: 93 pontos
+* **Pontos planejados**: 49 pontos
+* **Pontuação total**: 49 pontos
 
 <a name="conhecimento" /></a>
 ## Quadro de conhecimento
