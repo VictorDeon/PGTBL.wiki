@@ -90,6 +90,16 @@
         </ul>
       </ul>
     </details>
+<details>
+      <summary>Release 02</summary>
+      <ul>
+        <li>Sprint01</li>
+        <ul>
+          <li>[[Planejamento R2S1]]</li>
+          <li>[[Resultado R2S1]]</li>
+        </ul>
+      </ul>
+    </details>
   </li>
   <li>[[Relatório de fechamento do projeto]]</li>
 </ul>
