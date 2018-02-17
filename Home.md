@@ -20,7 +20,7 @@ Aprendizagem baseada em equipe ou TBL é uma estratégia de ensino aprendizagem 
 
 ### 3.1 Atividades:
  
-![TBL](https://user-images.githubusercontent.com/14116020/27944196-a384ea22-62bb-11e7-8a7e-0d880bf700c2.png)
+![tbl](https://user-images.githubusercontent.com/14116020/36345612-6802041a-1415-11e8-8fc2-21cc84d39553.png)
 
 #### 3.1.1 Preparação:
  
