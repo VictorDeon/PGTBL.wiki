@@ -233,16 +233,8 @@ Em construção
 
 **Teste**: processo de detectar o erro inicial
 
-* Para rodar os testes execute: ```python3 -m pytest```
+* Para rodar os testes execute: ```make test```
 
-    - **pytest --maxfail=2**: Para a execução no segundo método que falhar
-    - **pytest app/tests/test_algo.py**: Roda um arquivo de teste
-    - **pytest --tb=line**: Somente uma linha por falha
-    - **pytest -x --pdb**: Executa o debugger na primeira falha
-    - **pytest.set_trace()**: No código de teste invoca o debbuger com o breakpoint nesse ponto onde foi inserido o código
+* Para roda o coverage: ```make report```
 
-* Para rodar todos os teste use: **pytest** ou **make test**
-
-* Para roda o coverage em html: **pytest --cov-report html --cov=.**
-
-* Para roda o coverage em xml: **pytest --cov-report xml --cov=.**
+* Para roda o coverage em html: ```make html```
