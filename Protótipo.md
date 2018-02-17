@@ -10,7 +10,7 @@ Protótipos, com ele podemos mostrar como será o fluxo de navegação.
 
 Criação do protótipo reutilizável de alta fidelidade utilizando HTML/CSS, JAVACRIPT e o framework BOOTSTRAP.
 
-O protótipo se encontra no repositório: https://github.com/TeamBasedLearning/Prototype
+O protótipo se encontra no repositório: https://github.com/VictorArnaud/TBL-Prototype
 
 Os wireframes foram criados no papel e não será documentado já que seu uso só serve de base para criação do protótipo.
 
