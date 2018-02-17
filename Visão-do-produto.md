@@ -48,7 +48,7 @@ A maioria das definições relacionadas ao software se encontra na página: [[L�
  
 ### 2.1 Oportunidade de negócio
  
-Inicialmente o software vai ser voltado para fins educacionais, sendo implantado em universidades e colégios públicos, pois o TBL cria uma barreira que deve ser quebrada, que é sair do comodismo da avaliação e ensino tradicional, ou seja, provas e slides, na qual o aluno tende a estudar na véspera da prova e consegue passar na matéria sem aprender o conteúdo, e substituir pelo modelo de ensino baseado em equipes ou Team Based Learning.
+Inicialmente o software vai ser voltado para fins educacionais, sendo implantado em universidades e colégios públicos, pois o TBL cria uma barreira que deve ser quebrada, que é sair do comodismo da avaliação e ensino tradicional, ou seja, provas e slides, na qual o aluno tende a estudar na véspera da prova e consegue passar na matéria sem aprender o conteúdo, e substituir pelo modelo de ensino baseado em equipes ou Team Based Learning que irá fazer o aluno estudar de maneira constante durante todo o semestre.
  
 ### 2.2 Descrição do problema
  
@@ -117,7 +117,7 @@ Inicialmente o software vai ser voltado para fins educacionais, sendo implantado
 |:---|:-------|:----------------|:------------|
 |Scrum master|Gerenciam o projeto e a equipe|Elaboram os planos de projeto, Monitoram o andamento do projeto, Revisam o projeto, Auxiliam a equipe de desenvolvimento a seguir a metodologia|Victor Arnaud|
 |Time|Desenvolvem o sistema|Documentação e código|Victor Arnaud|
-|Product owner|Requisitou o sistema|Fornece e valida os requisitos do sistema, avalia o andamento do produto a cada release e tem um acompanhamento constante do projeto.|Elaine Venson, Cristiane Soares Ramos|
+|Product owner|Requisitou o sistema|Fornece e valida os requisitos do sistema, avalia o andamento do produto a cada release e tem um acompanhamento constante do projeto.|Elaine Venson, Cristiane Soares Ramos, Ricardo Ajax|
  
 ### 3.2 Resumo dos Usuários
  
@@ -191,6 +191,10 @@ Inicialmente o software vai ser voltado para fins educacionais, sendo implantado
  
 Não foi encontrada nenhum site que automatiza as tarefas do Team Based Learning, apenas artigos, livros e sites ensinando como aplicar o TBL dentro das universidades e escolas usando apenas papel e caneta.
 
+* **Moodle**: Mesmo que siga a mesma ideia do software proposto o moodle normalmente serve só para disponibilizar informações e arquivos relevantes para os alunos.
+
+* [Blackboard IESB](https://iesb.blackboard.com/): Também segue a mesma ideia, mas não aplica conceitos do Team Based Learning
+
 <a name="produto"></a>
 ## 4. Visão Geral do Produto
  
@@ -204,8 +208,8 @@ Nesta seção, os recursos do sistema serão descritos usando uma abordagem de a
 
 |Recurso|Descrição|
 |:-----:|:--------|
-|Administrar Disciplinas e alunos|O professor pode adicionar, remover, criar e editar disciplinas e turmas e disponibilizar a senha de acesso a elas para os alunos entrarem. além de poder remover estudantes da turma ou da disciplina e adicioná-lo em outras turmas e disciplinas de sua autoria e gerenciar suas notas.|
-|Criar conta|O professor e os alunos pode criar sua contas no sistema, apenas passando seus dados pessoais como nome, email, senha, e usuário, porém o aluno terá como usuário sua matrícula na escola ou universidade|
+|Administrar Disciplinas e alunos|O professor pode adicionar, remover, criar e editar disciplinas e turmas e disponibilizar a senha de acesso a elas para os alunos entrarem, além de poder remover ou adicionar estudantes na turma e gerenciar suas notas.|
+|Criar conta|O professor e os alunos pode criar sua contas no sistema, apenas passando seus dados pessoais como nome, email, senha, e usuário|
 |Gerenciar dados pessoais|O usuário poderá editar sua senha e dados pessoais do usuário conforme necessário.|
 |Funcionalidades do TBL|Funcionalidades relacionadas às fases de preparação, garantia de preparo ou RAT, iRAT, gRAT e apelações, Aplicação de conceitos e avaliação em pares|
 |Relatório|O professor terá um dashboard com relatórios do desempenho dos alunos em cada questão da avaliação, tendo um feedback para o que ele deve focar mais nas aulas.|
@@ -221,8 +225,6 @@ A proposta do serviço ofertado que é abrangida nesse documento, envolve a util
 * O usuário deve dispor de um provedor de internet;
 * O usuário deve dispor de um navegador;
  
-Futuramente o software também estará disponível em IOS e Android, logo o usuário deve dispor também de um telefone Android ou IOS.
- 
 ### 5.2 Restrições de confiabilidade
  
 O sistema deve ter cobertura de testes - mínimo de 50%;
@@ -230,7 +232,7 @@ O sistema deve ter cobertura de testes - mínimo de 50%;
 <a name="qualidade"></a>
 ## [6. Requisitos de Qualidade](https://github.com/TeamBasedLearning/Backend/wiki/Framework-NFR)
 
-* **Sistema**: O sistema deve seguir a arquitetura cliente servidor definida no documento de [[Arquitetura]] e as ferramentas de desenvolvimento será o Python (versão 3.5) e o framework Django Rest Framework (versão 1.11) para a criação da API do backend e Angular4 para a criação do frontend, e NativeScript para a criação mobile multiplataforma.
+* **Sistema**: O sistema deve seguir a arquitetura MVC definida no documento de [[Arquitetura]] e as ferramentas de desenvolvimento será o Python (versão 3.5) e o framework Django (versão 1.11).
 
 * **Suportabilidade**: O sistema poderá ser acessado em computadores pessoais - notebook, desktop – utilizando-se de um serviço de internet. Sendo uma aplicação Web compatível com os principais sistemas operacionais (Linux, Mac, Windows), acessada através do navegador Google Chrome e/ou Firefox de um dispositivo móvel ou fixo.
  
