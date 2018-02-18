@@ -80,7 +80,7 @@ A partir das informações obtidas, esse modelo conceitual será utilizado para 
 |Atributo|Tipo|Característica|Descrição|
 |--------|----|--------------|---------|
 |discipline|[Discipline](#discipline)|obrigatório|Disciplina que a nota pertence|
-|student|[User](#user)>|obrigatório|Aluno dono da nota.|
+|student|[User](#user)|obrigatório|Aluno dono da nota.|
 |created_at|date|automático|Data de criação da nota|
 |updated_at|date|automático|Data de modificação da nota|
 
@@ -125,7 +125,7 @@ A partir das informações obtidas, esse modelo conceitual será utilizado para 
 |Atributo|Tipo|Característica|Descrição|
 |--------|----|--------------|---------|
 |session|[Session](#session)|obrigatório|Sessão TBL que a nota pertence|
-|student|[User](#user)>|obrigatório|Aluno dono da nota.|
+|student|[User](#user)|obrigatório|Aluno dono da nota.|
 |group|[Group](#group)|obrigatorio|Grupo a qual o estudante pertence.|
 |iRAT|float|automático, padrão 0|Nota da avaliação individual do aluno|
 |gRAT|float|automático, padrão 0|Nota da avaliação em grupo do aluno|
@@ -197,57 +197,102 @@ A partir das informações obtidas, esse modelo conceitual será utilizado para 
 
 ## Relacionamentos entre classes
 
-* TEACHER ministra DISCIPLINE:
+* NEWS tem TAGS:
 
-  - Um professor ministra várias disciplinas, porém uma disciplina pode pertencer a um único professor.
-  - **Carnalidade**: 1xn
+  - Uma noticia pode ter várias tags, e uma tag pode estar em várias noticias
+  - **Cardinalidade**: NxM
 
-* DISCIPLINE tem HALLOFFAME:
+* DISCIPLINE tem USER (Professor):
 
-  - Uma disciplina apresenta um hall da fama, e um hall da fama pertence a uma única disciplina
-  - **Cardinalidade**: 1x1
+  - Uma disciplina tem um professor, e um professor pode ter várias disciplinas.
+  - **Cardinalidade**: Nx1
 
-* DISCIPLINE tem CLASSROOM:
+* DISCIPLINE tem USER (Estudante):
 
-  - Uma disciplina tem várias turmas, porém uma turma só pertence a uma única disciplina.
-  - **Cardinalidade**: 1xn
+  - Uma disciplina pode ter vários estudantes, e um estudante pode estar em várias disciplinas.
+  - **Cardinalidade**: NxM
 
-* CLASSROOM tem STUDENT:
+* DISCIPLINE tem USER (Monitor):
 
-  - Uma turma tem vários estudantes, e um estudante pode pertencer a várias turmas de disciplinas diferentes.
-  - **Cardinalidade**: nxm
+  - Uma disciplina pode ter vários monitores, e um monitor pode estar em várias disciplinas.
+  - **Cardinalidade**: NxM
 
-* CLASSROOM tem GRADE:
+* GROUP tem USER (Estudante):
 
-  - Um turma tem várias notas de alunos, e essa planilha pertencem apenas a uma turma.
-  - **Cardinalidade**: 1xn
+  - Um grupo pode ter vários estudantes, e um estudante pode estar em vários grupos.
+  - **Cardinalidade**: NxM
 
-* CLASSROOM tem TBLSESSION:
+* GROUP pertence DISCIPLINE:
 
-  - Uma turma tem várias sessões de TBL, porém uma sessão de TBL pertence a uma única turma.
-  - **Cardinalidade**: 1xn
+  - Um grupo pertencer a uma disciplina, porém uma disciplina poder ter vários grupos.
+  - **Cardinalidade**: Nx1
 
-* CLASSROOM tem GROUP:
+* DISCIPLINEFILE pertence DISCIPLINE:
 
-  - Uma turma tem vários grupos de alunos, porém um grupo pertencem apenas a uma turma
-  - **Cardinalidade**: 1xn
+  - Um arquivo pertencer a uma disciplina, porém uma disciplina poder ter vários arquivos.
+  - **Cardinalidade**: Nx1
 
-* CLASSROOM tem RANK:
+* FINALGRADE pertence DISCIPLINE:
 
-  - Uma turma de um rank de grupos, e um rank de grupos pertence a apenas uma turma.
-  - **Cardinalidade**: 1x1
+  - Uma nota pertencer a uma disciplina, porém uma disciplina poder ter vários notas.
+  - **Cardinalidade**: Nx1
 
-* GROUP pertence HANK:
+* FINALGRADE pertence USER (Estudante):
 
-  - Um grupo pode esta em um rank, e um rank apresenta vários grupos
-  - **Cardinalidade**: nx1
+  - Uma nota pertencer a um estudante, porém um estudante poder ter várias notas.
+  - **Cardinalidade**: Nx1
 
-* GROUP pertence HALLOFFAME:
+* TBLSESSION pertence DISCIPLINE:
 
-  - Um grupo pode pertencer ao hall da fama de uma disciplina, e um hall da fama pode ter vários grupos.
-  - **Cardinalidade**: nx1
+  - Uma sessão de TBL pertencer a uma disciplina, porém uma disciplina poder ter várias sessões de TBL.
+  - **Cardinalidade**: Nx1
 
-* GROUP tem STUDENT:
+* SESSIONFILE pertence TBLSESSION:
 
-  - Um grupo tem vários estudantes, porém um estudante pode pertencer a vários grupos de disciplinas diferentes
-  - **Cardinalidade**: nxm
+  - Um arquivo pertencer a uma sessão de TBL, porém uma sessão de TBL poder ter vários arquivos.
+  - **Cardinalidade**: Nx1
+
+* GRADE pertence TBLSESSION:
+
+  - Um nota pertencer a uma sessão de TBL, porém uma sessão de TBL poder ter várias notas.
+  - **Cardinalidade**: Nx1
+
+* GRADE pertence USER (Estudante):
+
+  - Um nota pertencer a um estudante, porém um estudante poder ter várias notas.
+  - **Cardinalidade**: Nx1
+
+* GRADE pertence GROUP:
+
+  - Um nota pertencer a uma grupo, porém uma grupo poder ter várias notas.
+  - **Cardinalidade**: Nx1
+
+* QUESTION pertence TBLSESSION:
+
+  - Um questão pertencer a sessão de TBL, porém uma sessão de TBL poder ter várias questões.
+  - **Cardinalidade**: Nx1
+
+* ALTERNATIVE pertence QUESTION:
+
+  - Uma alternativa pertencer a uma questão, porém uma questão tem 4 alternativas.
+  - **Cardinalidade**: 4x1
+
+* SUBMISSION pertence TBLSESSION:
+
+  - Uma submissão (exercise, iRAT e gRAT) pertencer a sessão de TBL, porém uma sessão de TBL poder ter várias submissões.
+  - **Cardinalidade**: Nx1
+
+* SUBMISSION pertence QUESTION:
+
+  - Uma submissão (exercise, iRAT e gRAT) pertence a uma questão, porém uma questão poder ter várias submissões.
+  - **Cardinalidade**: Nx1
+
+* SUBMISSION pertence USER:
+
+  - Uma submissão (exercise, iRAT e gRAT) pertence a um usuário, porém um usuário poder ter várias submissões.
+  - **Cardinalidade**: Nx1
+
+* SUBMISSION pertence GROUP:
+
+  - Uma submissão (gRAT) pertence a um grupo, porém um grupo poder ter várias submissões.
+  - **Cardinalidade**: Nx1
