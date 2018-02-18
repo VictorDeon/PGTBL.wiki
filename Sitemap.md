@@ -4,4 +4,4 @@
 
 ## Sitemaps
 
-![sitemap](https://user-images.githubusercontent.com/14116020/28038745-43a9bf5a-6596-11e7-9b41-3312d7350f24.png)
+![sitemaps](https://user-images.githubusercontent.com/14116020/36355760-dffc1d14-14c6-11e8-9ed3-393475a4711e.png)
