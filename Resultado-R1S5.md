@@ -243,10 +243,12 @@ N/A
 |Documento|Melhoria|
 |---------|--------|
 |Home|Melhorar a home page com o conteúdo do artigo|
-|Processos de engenharia de requisitos e desenvolvimento|Melhorar o processo|
 |Rastreabilidade de requisitos|Criar a rastreabilidade da sprint02 até sprint05|
+|Product backlog|Colocar as novas sprints no product backlog|
 |MER|Completar as tabelas com as modificações realizadas|
-|Arquiterua|Modificar a arquitetura do software|
+|Arquitetua|Atualizar a arquitetura do software|
+|Sitemap|Atualizar o sitemap|
+|Framework i*|Atualizar o framework i*|
 
 ### 8.3 Controle de Custo
 
