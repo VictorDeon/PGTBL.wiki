@@ -21,28 +21,22 @@
 ## 1. Introdução
 
 <p align = "justify">O plano de Verificação e Validação (VeV) visa definir uma estratégia, infraestrutura necessária e as responsabilidades pelas atividades dentro do contexto de VeV. Tal plano aborda os processos de Verificação e Validação segundo a perspectiva modelo MPS-BR, juntamente com sua modelagem, além de técnicas estáticas de VeV (Inspeção, Peer-Review e Walkthrough) e dinâmicas (Plano de Teste).
-<p align = "justify">O modelo MPS baseia-se nos conceitos de maturidade e capacidade de processo para a avaliação e melhoria da qualidade e produtividade de software e serviços correlatos e também para a melhoria da qualidade e produtividade dos serviços prestados (MPS, 2012). 
 <p align = "justify">Dentro do MPS-BR os processos de verificação e validação estão dentro do nível D de maturidade (largamente definido). No caso da validação, são esperados sete resultados, enquanto que na verificação são apenas seis.
 
 <a name="verificacao"></a>
 ## 2. Verificação
 
-<p align = "justify">O processo Verificação trata de como avaliar produtos de trabalho e serviços, garantindo que atendam a seus requisitos, por meio da identificação dos itens a serem verificados, do planejamento da verificação de cada um destes itens e da execução da verificação conforme planejado ao longo do desenvolvimento do produto [SOFTEX, 2011].
 <p align = "justify">O propósito do processo Verificação é confirmar que cada serviço e/ou produto de trabalho do processo ou do projeto atende apropriadamente os requisitos especificados [Pressman, 1995].
-
 
 ### 2.1 Verificação no contexto MPS.Br
 
-<p align = "justify">O guia MPS.BR atribui, conforme SOFTEX(2011), a verificação ao nível D de maturidade. De acordo com o guia, o propósito da Verificação consiste na confirmação do serviço ou processo de um trabalho do processo ou do projeto em conformidade com os requisitos especificados.
-	<p align = "justify">Os resultados esperados, descritos por SOFTEX(2011) para esse contexto, abrangem a identificação do produto de trabalho a ser verificado, o desenvolvimento e  a implementação de uma estratégia de verificação, identificação de critérios e procedimentos para verificação dos produtos de verificação e definição de um ambiente de verificação, execução de revisões por pares e testes, identificação e registro de defeitos e análise dos resultados e redirecionamento para as partes interessadas. 
-	<p align = "justify">O MPS.BR, segundo SOFTEX(2011), descreve ainda a capacidade dos processos associados ao nível de Verificação, por meio de atributos do processo. Dessa forma, o processo do nível D é executado com geração de resultados bem definidos (AP 1.1), é executado com gerenciado (AP 2.1), possui produtos de trabalhos gerenciados (AP 2.2), é definido (AP 3.1) e está implementado (AP 3.2).
-<p align = "justify">O nível D, Largamente Definido, portanto, indica que a Verificação no contexto do MPS.BR é um processo bem definido, que perpassa uma série de passos e revisões. 
+<p align = "justify">O guia MPS.BR atribui, conforme SOFTEX(2011), a verificação ao nível D de maturidade. De acordo com o guia, o propósito da Verificação consiste na confirmação do serviço ou processo de um trabalho ou do projeto em conformidade com os requisitos especificados.
+<p align = "justify">Os resultados esperados, descritos por SOFTEX(2011) para esse contexto, abrangem a identificação do produto de trabalho a ser verificado, o desenvolvimento e  a implementação de uma estratégia de verificação, identificação de critérios e procedimentos para verificação dos produtos de verificação e definição de um ambiente de verificação, execução de revisões por pares e testes, identificação e registro de defeitos e análise dos resultados e redirecionamento para as partes interessadas. 
 
 ### 2.2 Processo de verificação
 
 ![Processo de Verificação](https://i.imgur.com/DZPPxCY.png)
 
-<p align = "justify">O processo de verificação definido pelo MPS.BR, conforme SOFTEX(2011), precisa ser definido, executado sob gerenciamento e com geração de resultados bem definidos, está implementado, e possuir geração de resultados bem definidos.
 <p align = "justify">O processo é detalhado pelo guia, segundo o SOFTEX(2011), em 6 tarefas gerais:
 
 * VER 1: Identificar os produtos de trabalho a serem verificados.
@@ -63,8 +57,7 @@
 ### 3.1 Validação no contexto do MPS.Br
 
 <p align = "justify">O processo de Validação está incluído no MPS.Br, descrito por SOFTEX(2011), no mesmo nível em que o processo de Verificação, o nível D, Largamente Definido. O propósito do processo de validação confirmar  que  um  produto  ou  componente  do produto atenderá a seu uso pretendido quando colocado no ambiente para o qual foi desenvolvido (SOFTEX, 2011).
-	<p align = "justify">Os atributos de processos são semelhantes ao processo de Verificação, uma vez que todos os processos de um mesmo nível possuem as capacidades definidas por ele. Portanto, o processo é definido, executado sob gerenciamento e com geração de resultados bem definidos, está implementado, e possui geração de resultados bem definidos (SOFTEX, 2011).
-	<p align = "justify">As atividades dentro do processo de validação abrangem a identificação dos produtos a serem avaliados, desenvolvimento e implementação de estratégias de avaliação, identificação de critérios e procedimentos para avaliação de produtos, execução das atividades de validação, identificação e registro de problemas, análise de resultados e encaminhamento aos envolvidos, evidências de que o produto está pronto para uso (SOFTEX, 2011).
+<p align = "justify">As atividades dentro do processo de validação abrangem a identificação dos produtos a serem avaliados, desenvolvimento e implementação de estratégias de avaliação, identificação de critérios e procedimentos para avaliação de produtos, execução das atividades de validação, identificação e registro de problemas, análise de resultados e encaminhamento aos envolvidos, evidências de que o produto está pronto para uso (SOFTEX, 2011).
 
 
 ### 3.2 Processo de validação
@@ -72,7 +65,7 @@
 ![Processo de Validação](https://i.imgur.com/ZL1YiAr.png)
 
 [Imagem ampliada](https://camo.githubusercontent.com/526be039966e112826a674da68e3603fd9724ecc/68747470733a2f2f692e696d6775722e636f6d2f5a4c31596941722e706e67)
-<p align = "justify">O processo de validação definido pelo MPS.BR, conforme SOFTEX(2011), precisa ser definido, executado sob gerenciamento e com geração de resultados bem definidos, está implementado, e possuir geração de resultados bem definidos.
+
 <p align = "justify">O processo é detalhado pelo guia, segundo o SOFTEX(2011), em 7 tarefas gerais, como resultados esperados:
 
 * VAL 1: Identificar os produtos de trabalho a serem validados.
@@ -166,7 +159,7 @@ Técnica é o processo que vai assegurar perfeito funcionamento de alguns aspect
 
 |Ferramenta|Definição|Aplicação|
 |----------|---------|---------|
-|Pytest|pytest é uma ferramenta de teste de Python com todas as características que ajuda a escrever melhores programas|Testes funcionais unitários|
+|Pytest do django|pytest é uma ferramenta de teste de Python com todas as características que ajuda a escrever melhores programas|Testes funcionais unitários|
 |Codacy|Ferramenta de revisão de código e monitoramento de qualidade de código |Análise estática|
 
 ### 5.5 Ambiente de teste
