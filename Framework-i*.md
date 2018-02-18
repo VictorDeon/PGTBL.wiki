@@ -33,7 +33,7 @@ Assim como o SD, o modelo SR também é composto por ligações de dependência:
 
    - **OR e OR**: uma das duas irá acontecer.
 
-![i__sr](https://user-images.githubusercontent.com/14116020/28044495-164afad4-65ae-11e7-9d7a-814ae3f4fdfa.png)
+![i__sr](https://user-images.githubusercontent.com/14116020/36355761-e01fc084-14c6-11e8-84bb-438e3b96a197.png)
 
 ## Referências
 
