@@ -40,15 +40,15 @@ As histórias de usuários se encontram na [release do produto](https://github.c
 
 ### 4.1.1 Sprint01
 
-![sprint01](https://user-images.githubusercontent.com/14116020/31158136-faa5b3e8-a895-11e7-9dd4-ce0154e5bcb9.png)
+![sprint1](https://user-images.githubusercontent.com/14116020/36357632-67c1efb8-14df-11e8-8cbf-a0d0ebff1539.png)
 
 ### 4.1.2 Sprint02
 
-![sprint02](https://user-images.githubusercontent.com/14116020/33811406-2d1dfc74-ddfa-11e7-8164-93eec316a158.png)
+![sprint2](https://user-images.githubusercontent.com/14116020/36357633-67e809c8-14df-11e8-8098-3dcec8d38bf0.png)
 
 ### 4.1.3 Sprint03
 
-![sprint03](https://user-images.githubusercontent.com/14116020/33812370-13cd38e8-de04-11e7-857c-3dbea56c35af.png)
+![sprint3](https://user-images.githubusercontent.com/14116020/36357634-680d29a6-14df-11e8-82f9-4861ff51dce9.png)
 
 ### 4.1.4 Sprint04
 
