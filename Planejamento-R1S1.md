@@ -24,8 +24,8 @@ O objetivo dessa sprint é:
 <a name="tamanho" /></a>
 ## Tamanho da sprint
 
-* **Data de início**: 1/10
-* **Data de término**: 31/10
+* **Data de início**: 1/10/2017
+* **Data de término**: 31/10/2017
 * **Duração**: 31 dias
 
 <a name="backlog" /></a>
