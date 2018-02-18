@@ -75,40 +75,125 @@ A partir das informações obtidas, esse modelo conceitual será utilizado para 
 |created_at|date|automático|Data de criação do grupo|
 |updated_at|date|automático|Data de modificação do grupo|
 
-<a name="grade">**Grade**</a>:
+<a name="final_grade">**FinalGrade**</a>:
 
 |Atributo|Tipo|Característica|Descrição|
 |--------|----|--------------|---------|
-|student|[Student](#student)>|obrigatório|Aluno dono da nota.|
-|student_group|[Group](#group)|obrigatorio|Grupo a qual o estudante pertence.|
-|classroom|[ClassRoom](#classroom)|obrigatório|Nota do aluno pertencente a turma.|
-|iRAT|float|automático|Nota da avaliação individual do aluno|
-|gRAT|float|automático|Nota da avaliação em grupo do aluno|
-|APP|float|automático|Nota da avaliação prática|
-|pair_test|float|automático|Nota da avaliação em pares|
-|final_grade|float|automático|Menção final do aluno.|
+|discipline|[Discipline](#discipline)|obrigatório|Disciplina que a nota pertence|
+|student|[User](#user)>|obrigatório|Aluno dono da nota.|
+|created_at|date|automático|Data de criação da nota|
+|updated_at|date|automático|Data de modificação da nota|
 
-<a name="halloffame">**HALLOFFAME**</a>:
+<a name="file">**File**</a>:
 
 |Atributo|Tipo|Característica|Descrição|
 |--------|----|--------------|---------|
-|groups|List<[Group](#group)>|obrigatório|Grupos 1° colocados dos semestres anteriores|
-|discipline|[Discipline](#discipline)|obrigatório|Disciplina na qual o hall of fame pertence|
-|date|date|obrigatorio|Data na qual foi realizado a disciplina.|
+|discipline|[Discipline](#discipline)|obrigatorio|Disciplina na qual o TBL pertence.|
+|title|string|obrigatório|Título do arquivo|
+|description|string|obrigatório|Descrição do arquivo|
+|extension|string|obrigatório|Extensão do arquivo, PDF, PPT, ...|
+|archive|File|obrigatório|Arquivo|
+|created_at|date|automático|Data de criação do arquivo|
+|updated_at|date|automático|Data de modificação do arquivo|
+
+<a name="discipline_file">**DisciplineFile: [File](#file)**</a>:
 
 <a name="tblsession">**TBLSession**</a>
 
 |Atributo|Tipo|Característica|Descrição|
 |--------|----|--------------|---------|
-|class|[ClassRoom](#classroom)|obrigatorio|Turma na qual o TBL pertence.|
-|materials|List<[Material](#material)>|obrigatório|Matérias da sessão de TBL.|
-|exercise|[Exercise](#exercise)|obrigatório|Lista de exercício da sessão de TBL.|
-|dashboard|[Dashboard](#dashboard)|obrigatório|Relatória da sessão de TBL.|
-|iRAT|[IndividualTest](#individual_test)|obrigatório|Teste individual iRAT da sessão de TBL..|
-|gRAT|[GroupTest](#group_test)|obrigatório|Teste em grupo gRAT da sessão de TBL.|
-|pratical_test|[PraticalTest](#pratical_test)|obrigatório|Teste prático da sessão de TBL.|
-|peer_review|[PeerReview](#peer_review)|opcional|Avaliação em pares da sessão de TBL.|
-|appellation|[Appellation](#appellation)|opcional|Apelações da sessão de TBL.|
+|discipline|[Discipline](#discipline)|obrigatorio|Disciplina na qual o TBL pertence.|
+|title|string|obrigatório|Título da sessão de TBL|
+|description|string|obrigatório|Descrição da sessão de TBL|
+|is_closed|booleano|padrão falso|Verifica se a sessão ta fechada ou não|
+|irat_datetime|datetime|obrigatório|Data e hora que será disponibilizado a avaliação iRAT|
+|irat_weight|inteiro positivo|opcional, padrão 3|Peso da avaliação iRAT|
+|irat_duration|inteiro positivo|opcional, padrão 30|Duração da avaliação iRAT em minutos|
+|grat_datetime|datetime|obrigatório|Data e hora que será disponibilizado a avaliação gRAT|
+|grat_weight|inteiro positivo|opcional, padrão 2|Peso da avaliação gRAT|
+|grat_duration|inteiro positivo|opcional, padrão 30|Duração da avaliação gRAT em minutos|
+|practical_available|boolean|padrão false|Verifica se a avaliação prática está visivel pelos alunos|
+|practical_description|string|obrigatório|Descrição da avaliação prática|
+|practical_weight|inteiro positivo|opcional, padrão 4|Peso da avaliação prática|
+|peer_review_available|boolean|padrão false|Verifica se a avaliação em pares está visivel pelos alunos|
+|peer_review_weight|inteiro positivo|opcional, padrão 1|Peso da avaliação em pares|
+|created_at|date|automático|Data de criação da sessão de TBL|
+|updated_at|date|automático|Data de modificação da sessão de TBL|
+
+<a name="grade">**Grade**</a>:
+
+|Atributo|Tipo|Característica|Descrição|
+|--------|----|--------------|---------|
+|session|[Session](#session)|obrigatório|Sessão TBL que a nota pertence|
+|student|[User](#user)>|obrigatório|Aluno dono da nota.|
+|group|[Group](#group)|obrigatorio|Grupo a qual o estudante pertence.|
+|iRAT|float|automático, padrão 0|Nota da avaliação individual do aluno|
+|gRAT|float|automático, padrão 0|Nota da avaliação em grupo do aluno|
+|practical|float|automático, padrão 0|Nota da avaliação prática|
+|peer_review|float|automático|Nota da avaliação em pares|
+|created_at|date|automático|Data de criação da nota|
+|updated_at|date|automático|Data de modificação da nota|
+
+<a name="session_file">**SessionFile: [File](#file)**</a>:
+
+|Atributo|Tipo|Característica|Descrição|
+|--------|----|--------------|---------|
+|session|[Session](#session)|obrigatório|Sessão TBL que o arquivo pertence|
+
+<a name="question">**Question**</a>:
+
+|Atributo|Tipo|Característica|Descrição|
+|--------|----|--------------|---------|
+|session|[Session](#session)|obrigatório|Sessão TBL que a questão pertence|
+|title|string|obrigatório|Título da questão|
+|level|string|obrigatório|Nível de dificuldade da questão|
+|topic|string|obrigatório|Tópico da questão|
+|is_exercise|boolean|padrão true|Verifica se a questão é um exercício ou uma avaliação|
+|created_at|date|automático|Data de criação da questão|
+|updated_at|date|automático|Data de modificação da questão|
+
+<a name="alternative">**Alternative**</a>:
+
+|Atributo|Tipo|Característica|Descrição|
+|--------|----|--------------|---------|
+|question|[Question](#question)|obrigatório|Questão na qual a alternativa pertence|
+|title|string|obrigatório|Título da alternativa|
+|is_correct|boolean|padrão false|Verifica se a alternativa está correta|
+|created_at|date|automático|Data de criação da alternativa|
+|updated_at|date|automático|Data de modificação da alternativa|
+
+<a name="submission">**Submission**</a>:
+
+|Atributo|Tipo|Característica|Descrição|
+|--------|----|--------------|---------|
+|correct_alternative|string|obrigatório|Título da alternativa correta|
+|score|inteiro positivo|obrigatório, padrao 0|Pontuação da alternativa|
+|created_at|date|automático|Data de criação da submissão|
+
+<a name="exercise_submission">**ExerciseSubmission: [Submission](#submission)**</a>:
+
+|Atributo|Tipo|Característica|Descrição|
+|--------|----|--------------|---------|
+|session|[Session](#session)|obrigatório|Sessão TBL que a submissão foi realizada|
+|question|[Question](#question)|obrigatório|Questão da lista de exercicio respondida|
+|user|[User](#user)|obrigatório|Usuário que submeteu a questão|
+
+<a name="irat_submission">**IRATSubmission: [Submission](#submission)**</a>:
+
+|Atributo|Tipo|Característica|Descrição|
+|--------|----|--------------|---------|
+|session|[Session](#session)|obrigatório|Sessão TBL que a submissão foi realizada|
+|question|[Question](#question)|obrigatório|Questão da avaliação iRAT respondida|
+|user|[User](#user)|obrigatório|Estudante que submeteu a questão|
+
+<a name="grat_submission">**GRATSubmission: [Submission](#submission)**</a>:
+
+|Atributo|Tipo|Característica|Descrição|
+|--------|----|--------------|---------|
+|session|[Session](#session)|obrigatório|Sessão TBL que a submissão foi realizada|
+|question|[Question](#question)|obrigatório|Questão da avaliação gRAT respondida|
+|user|[User](#user)|obrigatório|Estudante do grupo que submeteu a questão|
+|group|[Group](#group)|obrigatório|Grupo que submeteu a questão|
 
 ## Relacionamentos entre classes
 
