@@ -12,7 +12,7 @@ O projeto será implementado utilizando o framework [Django](https://www.djangop
 
 #### 2.2.1 Pacotes Significativos do Ponto de Vista da Arquitetura
 
-![backend_package](https://user-images.githubusercontent.com/14116020/28756659-0bc58d4a-7549-11e7-823e-0532df6f953e.png)
+![package](https://user-images.githubusercontent.com/14116020/36355763-e065e10e-14c6-11e8-9fef-fdd8b4d33ed1.png)
 
 Os pacotes dos apps:
 
@@ -47,7 +47,7 @@ Os pacotes gerais do projeto tbl:
 
 ### 2.3 Modelo
 
-![arquitetura](https://user-images.githubusercontent.com/14116020/27890244-cdb9fd22-61c7-11e7-9b1d-2c3f2827e531.png)
+![arquitetura](https://user-images.githubusercontent.com/14116020/36355764-e085d73e-14c6-11e8-8802-ac83e8799db7.png)
 
 ## 3 Qualidade
 
