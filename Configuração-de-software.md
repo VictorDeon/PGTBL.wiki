@@ -43,7 +43,6 @@ Ocorrendo essa integração frequente, é possível visualizar problemas na inte
 |Ansible|Automatização dos ambientes acima.|
 |GULP|Ferramenta para automatização de build do frontend|
 |LESS|Pré processador de CSS, deixa o css mais organizado e limpo para manutenção|
-|AWS|Ferramenta final para deploy da aplicação|
 
 <a name="branchs"></a>
 ## 4. Política de branches
