@@ -75,7 +75,7 @@ Dado que um dos objetivos dos stakeholders é a implantação do TBL (Team Based
 
 ### [EP04: Administração de alunos e grupos](../issues/4)
 
-![ep4](https://user-images.githubusercontent.com/14116020/36356040-19749658-14cb-11e8-9582-5699992e29d8.png)
+![ep4](https://user-images.githubusercontent.com/14116020/36356081-742ee878-14cb-11e8-8168-d2c1c8c87dcf.png)
 
 ### [EP05: Administração de sessões do TBL](../issues/5)
 
