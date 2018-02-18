@@ -7,6 +7,7 @@
 |04/07/2017|0.1.0|Começando plano de recursos humano|[Victor Arnaud](https://github.com/VictorArnaud)|
 |04/07/2017|1.0.0|Finalizando a primeira versão do documento|[Victor Arnaud](https://github.com/VictorArnaud)|
 |04/07/2017|1.1.0|Sumário, Melhorando algumas partes|[Victor Arnaud](https://github.com/VictorArnaud)|
+|04/07/2017|1.2.0|Modificar tecnologias|[Victor Arnaud](https://github.com/VictorArnaud)|
 
 ## Sumário
 
@@ -45,9 +46,7 @@ A capacitação da equipe de desenvolvimento nas tecnologias utilizadas no proje
 |:---------:|:---------|:-------------|
 |Python|[Victor Arnaud](https://github.com/VictorArnaud)|Youtube|
 |Django|[Victor Arnaud](https://github.com/VictorArnaud)|Documentação oficial e video aulas|
-|Angular4|[Victor Arnaud](https://github.com/VictorArnaud)|Documentação oficial e video aulas|
-|NativeScript|[Victor Arnaud](https://github.com/VictorArnaud)|Documentação oficial e video aulas|
 |Docker|[Victor Arnaud](https://github.com/VictorArnaud)|Documentação oficial e video aulas|
-|AWS|[Victor Arnaud](https://github.com/VictorArnaud)|Documentação oficial e video aulas|
+|Vagrant|[Victor Arnaud](https://github.com/VictorArnaud)|Documentação oficial e video aulas|
 |PMBok|[Victor Arnaud](https://github.com/VictorArnaud)|Livros|
 |Testes automatizados|[Victor Arnaud](https://github.com/VictorArnaud)|Documentação oficial do django/pytest e angular2|
