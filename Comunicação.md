@@ -62,12 +62,10 @@ Como especificado, o meio de comunicação da equipe se da por meio do whatsapp 
 |:--------|:--:|:-:|:-----:|:----|:----------------|
 |Elicitação de requisitos com o cliente e apresentação do projeto|Presencial|10/07/2017|14h|FGA|Victor Arnaud e Cristiane Soares Ramos|
 |Validação do protótipo e reunião com o cliente|Presencial|17/08/2017|12h|FGA|Victor Arnaud, Cristiane Soares Ramos e Ricardo Ajax|
-|Reunião para elicitar requisitos e validação de artefatos|01/09/2017|13h|FGA|Victor Arnaud, Cristiane Soares e Ricardo Ajax|
+|Reunião para elicitar requisitos e validação de artefatos|Presencial|01/09/2017|13h|FGA|Victor Arnaud, Cristiane Soares e Ricardo Ajax|
 
 <a name="atas"></a>
 ## 7. Atas de reunião
-
-As reuniões irão sempre ser marcadas a cada 15 dias na sexta feira, de 13h as 14h.
 
 * [[10/07/2017]]
 * [[17/08/2017]]
