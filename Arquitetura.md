@@ -16,22 +16,24 @@ O projeto será implementado utilizando o framework [Django](https://www.djangop
 
 Os pacotes dos apps:
 
-* **model**: faz interface com o banco de dados, é responsável por leitura, validação e escrita de dados no banco de dados.
-* **view**: contém a camada lógica do sistema e a comunicação com a API por meio de rotas (Classe Based Views).
-* **forms**: contém os campos que será inserido no formularios
-* **urls**: São as rotas para ser acessada pelo navegador
-* **admin**: contém a instância da modelo que fará parte do sistema de administração do django, lá pode-se fazer CRUD das models.
-* **app**: arquivo que contém informações da aplicação do django.
+* **locale**: Pasta que irá ter toda a tradução do software para pt-BR.
+* **migrations**: pasta com todas as migrações das modelos para o banco, são os SQLs.
+* **static**: É onde fica os arquivos estáticos da aplicação (CSS, JS e IMG)
+* **templates**: É onde fica os templates da aplicação (HTML)
 * **tests**: contém os testes unitários feitos no sistema.
 * **__init__**: É o arquivo que define que sua pasta é um pacote python.
-* **migrations**: pasta com todas as migrações das modelos para o banco, são os SQLs.
-* **locale**: Pasta que irá ter toda a tradução do software para pt-BR.
+* **admin**: contém a instância da modelo que fará parte do sistema de administração do django, lá pode-se fazer CRUD das models.
+* **app**: arquivo que contém informações da aplicação do django.
+* **forms**: contém os campos que será inserido no formularios
+* **model**: faz interface com o banco de dados, é responsável por leitura, validação e escrita de dados no banco de dados.
 * **permissions**: Arquivo de implementação de permissões do aplicativo.
+* **urls**: São as rotas para ser acessada pelo navegador
+* **view**: contém a camada lógica do sistema e a comunicação com a API por meio de rotas (Classe Based Views).
 
 Os pacotes do projeto settings:
 
-* **settings**: São as configurações gerais do software importadas da pasta config.
 * **config**: É uma pasca que contém as configurações do software separada em arquivos.
+* **settings**: São as configurações gerais do software importadas da pasta config.
 * **urls**: Arquivo que terá o mapeamento de rotas de todo o projeto com todas as aplicações.
 * **wsgi**: Arquivo usado para deploy do projeto.
 
@@ -48,7 +50,3 @@ Os pacotes gerais do projeto tbl:
 ### 2.3 Modelo
 
 ![arquitetura](https://user-images.githubusercontent.com/14116020/36355764-e085d73e-14c6-11e8-8802-ac83e8799db7.png)
-
-## 3 Qualidade
-
-A arquitetura utilizada no sistema afeta diretamente sua capacidade de manutenção, facilitando-a, já que sua implementação estará devidamente organizada, separando o que é lógica de negócio, do que é interface.
