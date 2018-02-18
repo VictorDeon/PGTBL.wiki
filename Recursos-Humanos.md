@@ -49,4 +49,4 @@ A capacitação da equipe de desenvolvimento nas tecnologias utilizadas no proje
 |Docker|[Victor Arnaud](https://github.com/VictorArnaud)|Documentação oficial e video aulas|
 |Vagrant|[Victor Arnaud](https://github.com/VictorArnaud)|Documentação oficial e video aulas|
 |PMBok|[Victor Arnaud](https://github.com/VictorArnaud)|Livros|
-|Testes automatizados|[Victor Arnaud](https://github.com/VictorArnaud)|Documentação oficial do django/pytest e angular2|
+|Testes automatizados|[Victor Arnaud](https://github.com/VictorArnaud)|Documentação oficial do django|
