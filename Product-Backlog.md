@@ -38,26 +38,26 @@ Essa extensão permite uma melhor organização das _issues_ em diferentes quadr
 
 As histórias de usuários se encontram na [release do produto](https://github.com/TeamBasedLearning/TBL/wiki/Product-Backlog/_edit#reports?report=release&release=59d445c5792dd3677cfc961e)
 
-### 4.1.1 Sprint01
+### 4.1.1 [Sprint01](https://github.com/VictorArnaud/TBL/milestone/1)
 
 ![sprint1](https://user-images.githubusercontent.com/14116020/36357632-67c1efb8-14df-11e8-8cbf-a0d0ebff1539.png)
 
-### 4.1.2 Sprint02
+### 4.1.2 [Sprint02](https://github.com/VictorArnaud/TBL/milestone/2)
 
 ![sprint2](https://user-images.githubusercontent.com/14116020/36357633-67e809c8-14df-11e8-8098-3dcec8d38bf0.png)
 
-### 4.1.3 Sprint03
+### 4.1.3 [Sprint03](https://github.com/VictorArnaud/TBL/milestone/3)
 
 ![sprint3](https://user-images.githubusercontent.com/14116020/36357634-680d29a6-14df-11e8-82f9-4861ff51dce9.png)
 
-### 4.1.4 Sprint04
+### 4.1.4 [Sprint04](https://github.com/VictorArnaud/TBL/milestone/4)
 
 ![sprint4](https://user-images.githubusercontent.com/14116020/36357594-ff30f426-14de-11e8-930c-6a47216a880b.png)
 
-### 4.1.5 Sprint05
+### 4.1.5 [Sprint05](https://github.com/VictorArnaud/TBL/milestone/5)
 
 ![sprint5](https://user-images.githubusercontent.com/14116020/36357595-ff55d7dc-14de-11e8-8725-1e3038aca960.png)
 
-### 4.1.6 Sprint06
+### 4.1.6 [Sprint06](https://github.com/VictorArnaud/TBL/milestone/6)
 
 ![sprint6](https://user-images.githubusercontent.com/14116020/36357596-ff7a11a6-14de-11e8-9e03-ce29ebfe9fef.png)
