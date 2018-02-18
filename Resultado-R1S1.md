@@ -48,7 +48,7 @@ Esse indicador auxilia a equipe à observar a constância dos pontos concluídos
 
 #### 4.1 Resultado
 
-Como podemos houve não houve constância nos pontos concluidos, a maioria foi queimada em um único dia, apesar da linha real (azul) está abaixo da linha ideal (cinza) a constância não foi alcançada.
+Como podemos ver não houve constância nos pontos concluidos, a maioria foi queimada em um único dia, apesar da linha real (azul) está abaixo da linha ideal (cinza) a constância não foi alcançada.
 
 #### 4.2 Pontos a melhorar
 
