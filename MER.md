@@ -8,55 +8,41 @@ A partir das informações obtidas, esse modelo conceitual será utilizado para 
 
 ## Entidades e Atributos
 
+<a name="tags">**Tags**</a>
+
+|Atributo|Tipo|Característica|Descrição|
+|--------|----|--------------|---------|
+|title|string|obrigatório|Título da tag|
+|slug|string|obrigatório|Usado para inserir URLs nomeadas|
+
 <a name="news">**News**</a>
 
 |Atributo|Tipo|Característica|Descrição|
 |--------|----|--------------|---------|
 |title|string|obrigatório|Título da notícia|
-|description|string|obrigatório|corpo da notícia|
-|link|Link|opcional|Link da notícia|
-|tags|List<string>|opcional|tags da notícia|
 |image|Image|opcional|Imagem da notícia|
 |created_at|date|automático|Data de criação da noticia|
+|link|string|opcional|Link da notícia|
+|content|string|obrigatório|corpo da notícia|
+|tags|List<[Tag](#tags)>|opcional|tags da notícia|
+|slug|string|obrigatório|Usado para inserir URLs nomeadas|
 
 <a name="user">**User**</a>:
 
 |Atributo|Tipo|Característica|Descrição|
 |--------|----|--------------|---------|
-|email|string|obrigatório|Email que será usado como username do usuário|
+|username|string|obrigatório, único|Nome de usuário para identificação do mesmo, pode ser usado para logar|
+|email|string|obrigatório, único|Email que pode ser usado como username do usuário|
 |name|string|obrigatório|Nome completo do usuário|
 |institution|string|opcional|Universidade ou Escola que o usuário está inserido|
 |course|string|opcional|Curso da universidade ou período escolar|
 |photo|image|opcional|Foto do usuário|
-|is_active|boolean|obrigatório|Verifica se o usuário está ativo no sistema|
-|is_staff|boolean|obrigatório|Verifica se o usuário é super administrador|
 |is_teacher|boolean|obrigatório|Verifica se o usuário é professor ou aluno|
 |last_login|date|automático|Ultimo momento que o usuário logou|
+|is_active|boolean|obrigatório|Verifica se o usuário está ativo no sistema|
+|is_staff|boolean|obrigatório|Verifica se o usuário é super administrador|
 |created_at|date|automático|Data de criação da conta|
 |updated_at|date|automático|Data de modificação da informações da conta|
-|notifications|[Notification](#notification)|automático|Notificações que o usuário irá receber em seu perfil.|
-
-<a name="teacher">**Teacher -> User**</a>:
-
-|Atributo|Tipo|Característica|Descrição|
-|--------|----|--------------|---------|
-|disciplines|List<[Discipline](#discipline)>|opcional|Disciplinas que o professor ministra.|
-
-<a name="student">**Student -> User**</a>:
- 
-|Atributo|Tipo|Característica|Descrição|
-|--------|----|--------------|---------|
-|classes|List<[ClassRoom](#classroom)>|opcional|Turmas da disciplina que o aluno participa.|
-|register_number|int|obrigatorio|Mátricula de identificação do aluno.|
-
-<a name="notification">**Notification**</a>:
- 
-|Atributo|Tipo|Característica|Descrição|
-|--------|----|--------------|---------|
-|title|string|obrigatorio|Título da notificação.|
-|body|text|obrigatorio|Corpo da notificação.|
-|date|date|obrigatorio|Data da notificação.|
-|link|link|opcional|Link da notificação.|
 
 <a name="discipline">**Discipline**</a>:
 
@@ -65,36 +51,29 @@ A partir das informações obtidas, esse modelo conceitual será utilizado para 
 |title|string|obrigatório|Título da disciplina|
 |description|string|opcional|Descrição da disciplina|
 |course|string|obrigatório|Curso na qual pertence a disciplina|
-|teacher|[User](#user)<[Teacher](#teacher)>|obrigatório|Professor que ministra a disciplina|
-|classes|List<[ClassRoom](#classroom)>|opcional|Turmas da disciplina|
-|hall_of_fame|[HallOfFame](#halloffame)|opcional|Hall da fama da disciplina|
-|materials|List<[Material](#material)>|opcional|Livros, apostilas e outros materias de referência para a disciplina.|
-
-<a name="classroom">**ClassRoom**</a>
-
-|Atributo|Tipo|Característica|Descrição|
-|--------|----|--------------|---------|
-|title|string|obrigatório|Título da disciplina|
-|password|string|obrigatório|Senha de acesso a turma|
-|student_limit|integer|obrigatório|Número máximo de alunos na turma|
-|is_closed|boolean|obrigatório|Verifica se a turma está fechada, padrão é False|
-|discipline|[Discipline](#discipline)|obrigatório|Disciplina na qual a turma pertence|
-|groups|List<[Group](#group)>|obrigatório|Grupos que irá participar do TBL|
-|students|List<[Student](#student)>|opcional|Lista de alunos da turma|
-|tbls|List<[TBLSession](#tblsession)>|opcional|Lista de alunos da turma|
-|grades|List<[Grade](#grade)>|opcional|Notas dos alunos da turma.|
-|rank|[Rank](#rank)|obrigatório|Rank de grupos da turma|
+|slug|string|obrigatório|Usado para inserir URLs nomeadas|
+|classroom|string|obrigatório|Turmas da disciplina|
+|password|string|30 caracteres, optativa|Senha para entrar na disciplina|
+|students_limit|inteiro positivo|valor máximo 60 e minimo 5, padrão 0 e obrigatório|Limite de estudantes na turma|
+|monitors_limit|inteiro positivo|valor máximo 5 e minimo 0, padrão 0 e obrigatório|Limite de monitores na turma|
+|is_closed|booleano|padrão falso|Verifica se a disciplina ta fechada ou não|
+|was_group_prodived|booleano|padrão falso|Disponibiliza os grupos para os alunos verem|
+|teacher|[User](#user)|obrigatório|Professor da disciplina|
+|students|List<[User](#user)>|obrigatório|Lista de estudantes da disciplina|
+|monitors|List<[User](#user)>|obrigatório|Lista de monitores da disciplina|
+|created_at|date|automático|Data de criação da disciplina|
+|updated_at|date|automático|Data de modificação da disciplina|
 
 <a name="group">**Group**</a>:
 
 |Atributo|Tipo|Característica|Descrição|
 |--------|----|--------------|---------|
-|name|string|obrigatório|Nome do grupo|
-|group_class|[ClassRoom](#classroom)|obrigatório|Disciplina na qual o grupo pertence|
-|students|List<[Student](#student)>|obrigatório|Lista de estudantes que faz parte do grupo|
-|rank_position|integer|opcional|Posição no rank|
-|student_limit|integer|obrigatorio|Quantidade de alunos máxima do grupo.|
-|visible|boolean|obrigatorio|Visibilidade dos grupos, valor padrão é Falso|
+|title|string|obrigatório|Título do grupo|
+|discipline|[Discipline](#discipline)|obrigatório|Disciplina na qual o grupo pertence|
+|students|List<[User](#user)>|obrigatório|Lista de estudantes que faz parte do grupo|
+|students_limit|inteiro positivo|padrão 0 e obrigatório|Limite de estudantes no grupo|
+|created_at|date|automático|Data de criação do grupo|
+|updated_at|date|automático|Data de modificação do grupo|
 
 <a name="grade">**Grade**</a>:
 
