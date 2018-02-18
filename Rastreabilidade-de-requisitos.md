@@ -71,27 +71,27 @@ Dado que um dos objetivos dos stakeholders é a implantação do TBL (Team Based
 
 ### [EP03: Administração de Disciplinas e turmas](../issues/3)
 
-Em construção...
+![ep3](https://user-images.githubusercontent.com/14116020/36356039-194ef560-14cb-11e8-81fa-17592e5965e0.png)
 
 ### [EP04: Administração de alunos e grupos](../issues/4)
 
-Em construção...
+![ep4](https://user-images.githubusercontent.com/14116020/36356040-19749658-14cb-11e8-9582-5699992e29d8.png)
 
 ### [EP05: Administração de sessões do TBL](../issues/5)
 
-Em construção...
+![ep5](https://user-images.githubusercontent.com/14116020/36356041-19993e36-14cb-11e8-8e79-c3e5d188b198.png)
 
 ### [EP06: Preparação](../issues/6)
 
-Em construção...
+![ep6](https://user-images.githubusercontent.com/14116020/36356042-19bf6804-14cb-11e8-9bff-5dbdf9a493dc.png)
 
 ### [EP07: Garantia de preparo individual ou iRAT](../issues/7)
 
-Em construção...
+![ep7](https://user-images.githubusercontent.com/14116020/36356043-19e15716-14cb-11e8-9cdc-171fd86957a6.png)
 
 ### [EP08: Garantia de preparo em grupo ou gRAT](../issues/8)
 
-Em construção...
+![ep8](https://user-images.githubusercontent.com/14116020/36356044-1a03e1be-14cb-11e8-87de-da19e1cabae5.png)
 
 ### [EP09: Apelação](../issues/9)
 
@@ -99,11 +99,11 @@ Em construção...
 
 ### [EP10: Aplicação de conceitos](../issues/10)
 
-Em construção...
+![ep10](https://user-images.githubusercontent.com/14116020/36356045-1a2f4fac-14cb-11e8-9bda-1e2edcd0711a.png)
 
 ### [EP11: Avaliação em pares](../issues/11)
 
-Em construção...
+![ep11](https://user-images.githubusercontent.com/14116020/36356046-1a54d272-14cb-11e8-9f23-5de7fb7f0822.png)
 
 ### [EP12: Relatorio](../issues/12)
 
