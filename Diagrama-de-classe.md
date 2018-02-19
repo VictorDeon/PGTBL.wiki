@@ -4,10 +4,4 @@ Um diagrama de classe UML descreve o objeto e informações de estruturas usadas
 
 **Observação**: Os diagramas abaixo vão ser criados ao longo do projeto.
 
-### Modelo de domínio
-
-![diagramadeclasse](https://user-images.githubusercontent.com/14116020/28756660-0d770a88-7549-11e7-8ab1-4ea3fadcc160.png)
-
-### Diagrama de classe
-
-Em construção...
+![diagramadeclasse](https://user-images.githubusercontent.com/14116020/36361389-3031c656-150a-11e8-8f08-57b06f2deb6d.png)
