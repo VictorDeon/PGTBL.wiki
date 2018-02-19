@@ -253,11 +253,7 @@ Estudar mais algumas tecnologias como o django, LESS, pytest e python para a pr�
 |Baixo domínio sobre a tecnologia|Alto:Prevenção|Treinamentos constantes sobre os diversos aspectos da tecnologia empregada|Cumprimento do escopo da sprint, porém custou um tempo significativo de estudo da tecnologia.|20h|R$ 306,60|
 |Funcionalidades com maior dificuldade que o esperado|Alto:Prevenção|Estudo prévio sobre as tecnologias mais desafiadoras relativas ao projeto|A parte de configuração do software foi mais difícil do que o esperado, levando muito tempo e estudo.|10h|R$ 153,30|
 
-### 8.3 Controle de Aquisição
-
-N/A
-
-### 8.4 Controle de Custo
+### 8.3 Controle de Custo
 
 |Sigla|Descrição|Formula|Valor|Resultado|
 |:---:|:--------|:------|:----|:--------|
@@ -269,7 +265,7 @@ N/A
 |PC|Custo planejado da sprint|PP * CP|R$ 1594,32||
 |RC|Custo real da sprint|PC * CP|R$ 1594,32|Os custos dessa sprint está de acordo com o planejado|
 
-### 8.5 Custo da sprint
+### 8.4 Custo da sprint
 
 |Processo|Custo|
 |--------|-----|
