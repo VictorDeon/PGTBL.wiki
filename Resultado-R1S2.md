@@ -263,23 +263,15 @@ Estudar mais algumas tecnologias como o django, LESS, pytest e python para a pr�
 
 ### 8.3 Controle de Custo
 
-|Sigla|Significado|Descrição/Fórmula|Valor|Resultado|
-|:---:|:----------|:----------------|:----|:--------|
-|PC (Points Completed)|Pontos Completados na Sprint|Pontos completos em cada sprint, considerando somente as histórias agregadas ao cliente|58|100% dos pontos foram queimados.|
-|PSP (Planned Store Points)|Pontos Planejados na Release|É a soma dos Pontos Planejados Inicialmente para a Release|||
-|SPC (Story Points Completed)|Pontos Completados na Release atualmente|É a soma dos pontos completos na release, de acordo com as sprints.|154||
-|EPC (Expected Percent Complete)|Porcentagem de sprints planejada e completada da release|Número de sprints completadas / Total de sprints|||
-|APC (Actual Percent Complete)|Porcentagem de issues planejadas e completada da release|SPC / PSP|||
-|CP (Cost Point)|Custo por ponto|Um ponto equivale a uma hora de trabalho, logo equivale ao (Preço do profissional por hora) * (Quantidade de integrantes trabalhando nesse ponto)|R$ 15.33||
-|BAC (Budget At Complete)|Custo Total Planejado da Release ou Orçamento da release.|PSP * CP|R$ ||
-|AC (Actual Cost)|Custo Atual da Release|SPC * CP|R$ ||
-|EV (Earned Value)|O valor ganho realizado com base no orçamento, EV tem que ser maior ou igual ao valor do custo atual AC|APC * BAC|R$ ||
-|PV (Planned Value)|O valor planejado para ser realizado com base no orçamento. O EV tem que ser maior ou igual ao PV|EPC * BAC|R$ ||
-|CV (Cost Variance)|Variação De Custo, É a diferença entre o valor ganho e o custo do projeto atualmente|EV - AC, se tiver positivo você está ganhando acima dos custos do projeto.|||
-|SV (Schedule Variance)|Variação De Planejamento, é a diferença entre o trabalho que você já fez e o trabalho que você planejou fazer, se der positivo quer dizer que você fez tudo que planejou e um pouco mais.|EV - PV|||
-|CPI (Cost Performance Index)|Índice de Performance de Custo, CPI > 1 abaixo do orçamento, CPI = 1 está no orçamento e CPI < 1 está acima do orçamento |EV / AC|||
-|SPI (Schedule Performance Index)|Índice de performance de planejado, SPI > 1 o projeto está a frente do previsto, SPI = 1 o projeto está de acordo com o cronograma, SPI < 1 o projeto está atrás do previsto pelo cronograma.|EV / PV|||
-|EAC (Estimate At Complete)|Estimativa final de custo da release|AC + 1/CPI * (BAC - EV)|R$ ||
+|Sigla|Descrição|Formula|Valor|Resultado|
+|:---:|:--------|:------|:----|:--------|
+|PP|Pontos planejados na Sprint||58||
+|PC|Pontos completados na Sprint||58|100% dos pontos foram queimados.|
+|QI|Quantidade de integrantes trabalhando na sprint||1||
+|PPH|Preço do profissional por hora||R$ 15,33||
+|CP|Custo por ponto: Um ponto equivale a uma hora de trabalho|PPH * QI|R$ 15,33||
+|PC|Custo planejado da sprint|PP * CP|R$ 889,14||
+|RC|Custo real da sprint|PC * CP|R$ 889,14|Os custos dessa sprint está de acordo com o planejado|
 
 ### 8.4 Custo da sprint
 
@@ -288,7 +280,5 @@ Estudar mais algumas tecnologias como o django, LESS, pytest e python para a pr�
 |Controle de mudança|R$ 0,00|
 |Controle de Riscos|R$ 0,00|
 |Controle de Aquisição|R$ 0,00|
-|Controle de Custo|R$ |
-|Custo total|R$ |
-|Orçamento|R$ |
-|Valor final|R$ |
+|Controle de Custo|R$ 889,14|
+|Custo total|R$ 889,14|
