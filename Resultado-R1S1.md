@@ -286,5 +286,5 @@ N/A
 |Controle de Aquisição|R$ 0,00|
 |Controle de Custo|R$ 1594,32|
 |Custo total|R$ 2119,55|
-|Orçamento|R$ 8262,87|
-|Valor final|R$ 6143,32|
+|Orçamento|R$ 15.636,60|
+|Valor final|R$ 13517.05|
