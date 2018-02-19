@@ -282,3 +282,4 @@ Estudar mais algumas tecnologias como o django, LESS, pytest e python para a pr�
 |Controle de Aquisição|R$ 0,00|
 |Controle de Custo|R$ 889,14|
 |Custo total|R$ 889,14|
+|Lucro|R$ 0,00|
