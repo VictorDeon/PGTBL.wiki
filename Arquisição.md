@@ -52,11 +52,11 @@ Etapa de finalização da aquisição dos recursos, garantindo que todo o proces
 |Notebook HP Pavilion dm4|Desenvolvimento|R$ 2.199,00 unidade|1|R$ 2.199,00|HP|
 |Energia|Desenvolvimento e Planejamento|R$ 0,0452 kW/h|1872 kW/h|R$ 846,144|CEB|
 |Internet|Desenvolvimento e Planejamento|R$ 120,00 por mês|20 meses|R$ R$ 2.400,00|GVT|
-|Servidor AWS|Deploy|US$0.061 por hora|12 meses|R$ 1.641,60|AWS|
 
 **Observações**:
 
 * O valor do dólar no mês de Julho de 2017 que realizamos o planejamento foi de US$ 1,00 = R$ 3,1341
+
 * Energia: Adotemos um meio termo e assumamos que um computador opera a 130 watts e que ele permanece ligado 6 horas por dia ao longo de um mês, vamos calcular a operação ao longo de 1 ano e meio. Sendo assim, temos a seguinte equação:
 
 ```
@@ -64,17 +64,11 @@ Consumo = (130 w x 6 horas x 30 dias) / 1.000 = 93,6 kW/h mensais x 20 meses = 1
 ```
 
 * De acordo com o site: http://www.aneel.gov.br/ranking-das-tarifas o KW/h equivale há R$ 0,452 no DF pela CEB.
+
 * Adotando um meio termo em relação aos preços da internet NET, equivale ao preço mensal de R$ 120,00, com isso temos:
 
 ```
 Consumo = (120 reais x 20 meses) = R$ 2.400,00 
-```
-
-* Para o servidor AWS, de acordo com o site: https://aws.amazon.com/pt/ec2/pricing/on-demand/, adotamos a região para Oeste dos EUA ao norte na California, que tem um preço mais acessivel de $0.061 por hora de uma máquina com 4GB de memória, iremos implementar ele somente daqui 8 meses logo:
-
-```
-US$ 1,00 = (R$ 3,1341 x US$0.061) = R$ 0,19 por hora
-Consumo = (R$ 0,19 x 24h x 30 dias x 12 meses) = R$ 1.641,60
 ```
 
 <a name="recursos" /></a>
