@@ -72,6 +72,8 @@ Consumo = (130 w x 6 horas x 30 dias) / 1.000 = 93,6 kW/h mensais x 20 meses = 1
 Consumo = (120 reais x 20 meses) = R$ 2.400,00 
 ```
 
+* O deploy da aplicação será realizado na máquina do ITRAC, logo não haverá custos relacionados
+
 <a name="recursos" /></a>
 ## 4. Recursos para aquisição
 
