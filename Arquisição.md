@@ -51,7 +51,7 @@ Etapa de finalização da aquisição dos recursos, garantindo que todo o proces
 |Item a ser adquirido|Necessidade/Finalidade|Valor(R$)|Quantidade|Total(R$)|Fornecedor|
 |:------------------:|:--------------------:|:-------:|:--------:|:-------:|:--------:|
 |Notebook HP Pavilion dm4|Desenvolvimento|R$ 2.199,00 unidade|1|R$ 2.199,00|HP|
-|Energia|Desenvolvimento e Planejamento|R$ 0,0452 kW/h|156 kW/h|R$ 7,05|CEB|
+|Energia|Desenvolvimento e Planejamento|R$ 0,48 kW/h|156 kW/h|R$ 74,88|CEB|
 |Internet|Desenvolvimento e Planejamento|R$ 120,00 por mês|10 meses|R$ 1.200,00|GVT|
 
 **Observações**:
