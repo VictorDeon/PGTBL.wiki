@@ -92,8 +92,8 @@ Os custos de equipamentos e serviços forma definidos no [plano de gerenciamento
 | |Total|
 |:-:|:-:|
 |Equipamentos|R$ 2.199,00|
-|Serviços|R$ 2.886,144|
-|Total|R$ 5.085,144|
+|Serviços|R$ 1.274,88|
+|Total|R$ 3.473,88|
 
 ### 2.3 Ferramentas
 
@@ -116,9 +116,9 @@ O orçamento do software encontra-se na tabela abaixo:
 |Tipo de recurso|Custo|
 |:-------------:|:----|
 |Recursos humanos|R$ 20.252,40|
-|Equipamentos e serviços|R$ 5.085,144|
+|Equipamentos e serviços|R$ 3.473,88|
 |Ferramentas|R$ 0,00|
-|Total|R$ 25.337,544|
+|Total|R$ 23.726,28|
 
 <a name="controle"></a>
 ## 4. Controlar Custos
