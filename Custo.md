@@ -75,8 +75,8 @@ R$ 20.252,40 custo do time (1 integrante)
 
 Esse é o custo para o projeto do software, na qual o gerente de projeto e o desenvolvedor se encontram na mesma pessoa:
 
-||Desenvolvedor e Gerente|Total|
-|---|-------------------|---------------|-----|
+| |Desenvolvedor e Gerente|Total|
+|-|-----------------------|-----|
 |**Quantidade de membros**|1|1|
 |**Custo por hora de trabalho**|R$ 24,11|R$ 24,11|
 |**Horas trabalhadas na semana**|20|20|
