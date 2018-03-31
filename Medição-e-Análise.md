@@ -108,7 +108,7 @@ Foi definido dois objetivos estratégicos para a coleta de métricas:
 </table>
 
 <a name="questoes"></a>
-## 3. Questões
+## 4. Questões
 
 As questões são o foco de qualidade que deve ser respondido através das métricas coletadas para alcançar o objetivo estratégico proposto.
 
@@ -119,54 +119,54 @@ As questões são o foco de qualidade que deve ser respondido através das métr
 |**Hipótese de Baseline**|Como a equipe no momento responderia essas questões|
 |**Impactos nas hipóteses de Baseline**|São os impactos que as fontes de variação causam nas hipóteses de baseline.|
 
-### 3.1 Abstraction sheet da qualidade de código
+### 4.1 Abstraction sheet da qualidade de código
 
-#### 3.1.1 Foco na qualidade:
+#### 4.1.1 Foco na qualidade:
 
 * Q1.1 O software está com uma cobertura de código aceitável?
 
 * Q1.2 A qualidade do código está aceitável?
 
-#### 3.1.2 Fontes de variação
+#### 4.1.2 Fontes de variação
 
 * Complexidade de código
 
 * Conhecimento da equipe em relação a tecnologia
 
-#### 3.1.3 Hipótese de Baseline
+#### 4.1.3 Hipótese de Baseline
 
 * No momento não há cobertura de código
 
 * O código está com uma qualidade aceitável
 
-#### 3.1.4 Impactos nas hipóteses de Baseline
+#### 4.1.4 Impactos nas hipóteses de Baseline
 
 * Caso a complexidade do código esteja fácil o esforço da equipe tende a diminuir, conseguindo ser mais produtivo e agregando mais qualidade e segurança ao cliente, além de diminuir o custo de manutenção, caso contrário, o esforço da equipe tende a aumentar, podendo ocasionar uma baixa qualidade na solução desenvolvida e a manutenção tende a ser muito cara.
 
 * Caso a equipe tenha dificuldade em aprender a tecnologia, ocasiona um atraso na entrega do produto e gera um produto com qualidade ruim e inseguro, consequentemente a insatisfação do cliente, porém se a equipe se adapta bem a tecnologia isso torna o desenvolvimento bem mais rápido e eficiente, gerando códigos com boa qualidade e seguros, consequentemente o usuário ficará satisfeito.
 
-### 3.2 Abstraction sheet do conhecimento da equipe
+### 4.2 Abstraction sheet do conhecimento da equipe
 
-#### 3.2.1 Foco na qualidade:
+#### 4.2.1 Foco na qualidade:
 
 * Q2.1 A equipe está tendo conhecimento suficiente para desenvolver a aplicação?
 
-#### 3.2.2 Fontes de variação
+#### 4.2.2 Fontes de variação
 
 * Conhecimento da equipe em relação a tecnologia.
 
-#### 3.2.3 Hipótese de Baseline
+#### 4.2.3 Hipótese de Baseline
 
 * No momento a equipe tem um conhecimento prévio da tecnologia.
 
 * A tecnologia que causa mais dificuldade no momento são os testes em javascript, e o deploy contínuo.
 
-#### 3.2.4 Impactos nas hipóteses de Baseline
+#### 4.2.4 Impactos nas hipóteses de Baseline
 
 * Caso a equipe tenha dificuldade em aprender a tecnologia, ocasiona um atraso na entrega do produto e gera um produto com qualidade ruim e inseguro, consequentemente a insatisfação do cliente, porém se a equipe se adapta bem a tecnologia isso torna o desenvolvimento bem mais rápido e eficiente, gerando códigos com boa qualidade e seguros, consequentemente o usuário ficará satisfeito.
 
 <a name="metricas" /></a>
-## 4. Métricas de Qualidade
+## 5. Métricas de Qualidade
 
 Durante a construção do escopo do plano de projeto, as métricas que são levantadas e dadas como candidatas, devem ser consideradas e analisadas no contexto em que vão ser coletadas, assim como é necessário verificar qual a validade e a importância da informação inserida no ambiente, para que os dados coletados sobres as entidades estabelecidas possam ser ratificadas e façam sentido completo, tanto para a equipe de medição quanto para os atores presentes no processo analisado. Deste modo, então, é possível, com os dados coletados, quantificar e/ou qualificar apropriadamente a fim de corroborar para os objetivos da organização. As métricas devem ser confiáveis, ou seja, devem produzir resultados coerentes com a realidade, sendo autônomo de condições externas de aplicação. Deve buscar, igualmente, ser prático, com a finalidade de manter um esforço de execução que vise a excelência, ser de fácil interpretação e de aplicação simples.
 
@@ -186,7 +186,7 @@ Será feito o uso de cinco métricas de qualidade de código e uma de conhecimen
 
 O acompanhamento dos valores das métricas será realizado com auxílio das ferramentas discutidas em [Ferramentas Utilizadas](#ferramentas). As métricas são coletadas a partir da branch dev/master. A coleta é realizada após a finalização de cada funcionalidade e serão utilizadas para avaliar a necessidade de refatoração, conforme deliberado em cada métrica e possivelmente apontar vícios de programação, de forma que a equipe de gerência pode sugerir melhorias antes da codificação de novas funcionalidades e antes de disponibilizar o código na branch master.
 
-### 4.1 Tipos de métricas
+### 5.1 Tipos de métricas
 
 **Tipos de métricas**: Métrica é uma definição matemática, algorítmica ou função usada para obter uma avaliação quantitativa de um produto, processo ou recurso (ISO-9126-1, 1991).
 
@@ -199,7 +199,7 @@ O acompanhamento dos valores das métricas será realizado com auxílio das ferr
 |**Métrica Interna**|Aplicadas a um produto não-executável que permite avaliar os produtos de software antes do produto ser executável, também mede atributos internos de uma entidade ou indica atributos externos.|Especificações, código fonte, e etc...|
 |**Métrica Externa**|Obtidas a partir do comportamento do sistema através de testes, operação ou observando sua execução em um ambiente e permite avaliar durante o teste e operação.|Número de bugs, erros, e etc...|
 
-### 4.2 Tipos de escala
+### 5.2 Tipos de escala
 
 **Tipos de escala**: Definem proporções entre medidas de mesma unidade, variam em significado dos valores admitidos e operações sobre esses valores, pode ser ordinal, nominal, intervalo, racional ou absoluta
 
@@ -215,14 +215,14 @@ O acompanhamento dos valores das métricas será realizado com auxílio das ferr
 
 **Unidade**: Uma medida representa um valor de uma métrica em uma dada unidade.
 
-### 4.3 Indicadores
+### 5.3 Indicadores
 
 Os indicadores são as bases as quais buscam auxiliar na interpretação e verificação das métricas definidas, pois os mesmo buscam, quando possível, representar numericamente os dados das métricas, ou representar de uma forma mais palpável para a compreensão, interpretação, análise, conclusão e agregação de outras métricas para a confecção de um relatório de resultados. Os indicadores estão apresentados incorporados às métricas.
 
 <a name="detalhamento"></a>
-## 5. Detalhamento das métricas
+## 6. Detalhamento das métricas
 
-### 5.1 Cobertura de código
+### 6.1 Cobertura de código
 
 <table>
   <tr>
@@ -284,7 +284,7 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
   </tr>
 </table>
 
-### 5.2 Índice de certificação de projeto
+### 6.2 Índice de certificação de projeto
 
 <table>
   <tr>
@@ -346,7 +346,7 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
   </tr>
 </table>
 
-### 5.3 Segurança
+### 6.3 Segurança
 
 <table>
   <tr>
@@ -405,7 +405,7 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
   </tr>
 </table>
 
-### 5.4 Churn: Alterações de arquivo e complexidade ciclomática
+### 6.4 Churn: Alterações de arquivo e complexidade ciclomática
 
 <table>
   <tr>
@@ -467,7 +467,7 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
   </tr>
 </table>
 
-### 5.5 Quantidade de issues
+### 6.5 Quantidade de issues
 
 <table>
   <tr>
@@ -529,7 +529,7 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
   </tr>
 </table>
 
-### 5.6 Quadro de conhecimento
+### 6.6 Quadro de conhecimento
 
 <table>
   <tr>
@@ -581,7 +581,7 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
 </table>
 
 <a name="rastreabilidade" /></a>
-## 6. Rastreabilidade
+## 7. Rastreabilidade
 
 Junto com o processo de GQM que foi o paradigma que norteou a equipe durante as fases de concepção e planejamento do projeto, a rastreabilidade seguiu com a visão, onde a definição do plano seguiu no formato ​ top-down ​ de objetivos, questões e métricas, então foi elaborado uma matriz de rastreabilidade que auxiliará a interpretação dos dados coletados, este que se dá na forma de ​ bottom-up ​ para melhor percepção dos resultados gerados pela medição. No topo da matriz estão os objetivos, abaixo são mostradas as questões e na sua base são apresentadas as métricas abstraídas. Lembrando que cada métrica está conectada a questão que deu origem a ela, e as matrizes estão organizadas por objetivo.
 
@@ -619,26 +619,26 @@ Junto com o processo de GQM que foi o paradigma que norteou a equipe durante as 
 </table>
 
 <a name="criterios" /></a>
-## 7. Critérios de Qualidade
+## 8. Critérios de Qualidade
 
-### 7.1 Qualidade de código
+### 8.1 Qualidade de código
 
 O [PEP8 - Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/) estabelece padrões de codificação que devem ser utilizados na implementação do software. A partir do PEP8 foi desenvolvido a Folha de estilo que visa aplicar uniformidade na escrita de código buscando melhorar a qualidade do mesmo em termos de legibilidade e manutenibilidade. Nela constam parâmetros tais como espaçamentos, linhas em branco, nomes de funções, variáveis e afins, e pequenas técnicas simplistas que visam impactar em um código mais eficaz através da identificação de anti-patterns, a ferramenta Codacy utiliza do pylint para padronizar a folha de estilo no código.
 
-### 7.2 Integração Contínua
+### 8.2 Integração Contínua
 
 É uma prática de integração frequente das diversas partes de código de forma a evitar precocemente diversos problemas que possam surgir em uma integração de código tardia. O desenvolvimento do projeto contará com auxílio da ferramenta Travis CI para integração contínua de código.
 
 O Travis apresenta um dashboard com todas as builds feitas. As builds são feitas toda vez que há um novo commit no repositório do projeto na branch dev, o Travis irá travar qualquer pull request que não passe na build, testes e que esteja com a qualidade de código ruim.
 
-### 7.3 Usabilidade
+### 8.3 Usabilidade
 
 O framework Bootstrap será utilizado visando melhorar a experiência de usuário e implementar responsividade nas telas do sistema. Serão feitos protótipos de alta fidelidade e validados com o cliente antes da construção da interface, para que as mesmas sigam o protótipo aprovado pelo cliente sendo ele reutilizável.
 
 Utilizar de algumas ferramentas de UX para que o software possa ter uma boa aceitação no meio social, técnicas com 360 view entre outras...
 
 <a name="ferramentas" /></a>
-## 8. Ferramentas Utilizadas
+## 9. Ferramentas Utilizadas
 
 * [Travis CI](https://travis-ci.org/) - Integração contínua.
 
@@ -655,7 +655,7 @@ Utilizar de algumas ferramentas de UX para que o software possa ter uma boa acei
 * [Docker](https://docs.docker.com/) - Ferramenta para gerar o container de produção do projeto.
 
 <a name="controle" /></a>
-## 5. Monitoramento e Controle da Qualidade
+## 10. Monitoramento e Controle da Qualidade
 
 * **Documentação**: A equipe de gerência de projeto deverão realizar uma leitura minuciosa dos planos de gerenciamento após tais serem elaborados, de forma a elucidar eventuais falhas ou melhorias aplicáveis.
 
