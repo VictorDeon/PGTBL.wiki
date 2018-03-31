@@ -126,6 +126,7 @@ O orçamento do software encontra-se na tabela abaixo:
 Para controlar os custos será utilizado como base: o **AVM** que é uma adaptação da EVM tradicional, agregando valores de custo, cronograma e escopo, tudo isso relacionado com uma baseline planejada no inicio da release, os EVM estão localizados em cada release do projeto.
 
 <a name="referencias"></a>
+## Referências
 Guia do calouro 1°/2018. Universidade de Brasília. Disponível em http://boasvindas.unb.br/images/Noticias/2018/Documentos/guia_calouro_1_2018.pdf. Acessado em 12 de março de 2018 às 20:00.
 
 Relatório de Gestão 2016, Universidade de Brasília. Disponível em http://www.dpo.unb.br/index.php?option=com_phocadownload&view=category&download=558:relatorio-2016&id=1:relatorio-de-gestao&Itemid=675. Acesso em 12 de março de 2018 às 20:28.
