@@ -1,12 +1,8 @@
 # [Team Based Learning](Home)
 ## [[Processo de engenharia de requisitos]]
 
-#### Elicitação:
-
 * [[Técnicas de elicitação]]
 * [[Rastreabilidade de requisitos]]
-
-#### Análise:
 
 <ul>
   <li>
@@ -28,8 +24,6 @@
     </details>
   </li>
 </ul>
-
-## [[UX]]
 
 * [Kanban](https://github.com/TeamBasedLearning/TBL/projects/1)
 * [[Protótipo]]
