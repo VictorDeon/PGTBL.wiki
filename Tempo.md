@@ -50,7 +50,7 @@ A partir do momento em que se há esses pacotes bem definidos, tem-se uma base s
 
 A Estrutura Analítica do Projeto ou EAP, foi utilizada como entrada do processo fornecendo os pacotes de trabalho previamente discutidos. Esses pacotes foram então decompostos de maneira a gerar suas respectivas atividades.
 
-![eap](https://user-images.githubusercontent.com/14116020/27890242-caeb4498-61c7-11e7-996a-523cb1797e8d.png)
+![eap](https://user-images.githubusercontent.com/14116020/38158455-0ce9b48a-346b-11e8-8df0-7d04d929c7fd.png)
 
 <a name="sequencia" /></a>
 ## 4. Sequenciamento das Atividades e Durações
@@ -58,11 +58,13 @@ A Estrutura Analítica do Projeto ou EAP, foi utilizada como entrada do processo
 Este é um processo fundamental responsável pela estabelecimento de uma relação cronológica entre as atividades previamente definidas. Permite que a equipe de gerenciamento saiba qual deve ser a ordem das atividades durante a execução, além de permitir antecipar certos pontos críticos ou atrasos. Uma ferramenta útil seria criar um processo BPM.
 
 <a name="cronograma" /></a>
-## 5. Desenvolvimento do Cronograma
+## 5. Cronograma ou ROADMAP
 
 Após adquirir conhecimento sobre as atividades que devem ser feitas e suas relações de dependência e estimar as durações das mesmas, deve-se sequenciá-las em um documento que consiste no cronograma. O mesmo é extremamente importante para dar uma visibilidade geral sobre o projeto. Além disso, o cronograma consiste na principal forma de monitoramento e controle referente ao escopo de tempo do projeto.
 
-![cronograma](https://user-images.githubusercontent.com/14116020/27892331-69b9c22c-61d5-11e7-903f-d2a5671a22fe.png)
+Roadmap é uma ferramenta muito útil para gestores de produto. Com ele é possível planejar e comunicar a visão de futuro que vc tem para o seu produto.
+
+![roadmap](https://user-images.githubusercontent.com/14116020/38158456-0d0a2710-346b-11e8-8155-ce93e107446f.png)
 
 <a name="controle" /></a>
 ## 6. Controle do Cronograma
