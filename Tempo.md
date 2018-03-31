@@ -9,6 +9,7 @@
 |05/07/2017|1.1.0|Inserção da EAP|[Victor Arnaud](https://github.com/VictorArnaud)|
 |05/07/2017|1.2.0|Inserção da primeira versão do cronograma|[Victor Arnaud](https://github.com/VictorArnaud)|
 |05/07/2017|1.3.0|Inserção do processo|[Victor Arnaud](https://github.com/VictorArnaud)|
+|20/03/2018|1.4.0|Trocando cronograma por ROADMAP|[Victor Arnaud](https://github.com/VictorArnaud)|
 
 ## Sumário
 
