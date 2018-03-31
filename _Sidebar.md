@@ -3,24 +3,12 @@
 
 #### Elicitação:
 
-* [[5W2H]]
-* [[Cenários]]
-* [[Léxico]]
-* [[Canvas de projeto]]
 * [[Técnicas de elicitação]]
 * [[Rastreabilidade de requisitos]]
-
-#### Modelagem:
-
-* [[Framework i*]]
-* [[Diagrama de classe]]
-* [[Framework NFR]]
-* [[MER]]
 
 #### Análise:
 
 <ul>
-  <li>[[Visão do produto]]<\li>
   <li>
     <details>
       <summary>Planos de gerenciamento</summary>
@@ -44,14 +32,11 @@
 ## [[UX]]
 
 * [Kanban](https://github.com/TeamBasedLearning/TBL/projects/1)
-* [[Sitemap]]
 * [[Protótipo]]
-* [[Storyboards]]
 
 ## [[Processo de desenvolvimento]]
 
 <ul>
-  <li>[[Arquitetura]]<\li>
   <li><a href="https://www.python.org/dev/peps/pep-0008/">Folha de estilo - PEP8</a><\li>
   <li>[[Product Backlog]]</li>
   <li>
