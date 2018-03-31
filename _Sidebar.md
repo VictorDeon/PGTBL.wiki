@@ -22,7 +22,7 @@
       </ul>
     </details>
   </li>
-  <li>[Kanban](https://github.com/TeamBasedLearning/TBL/projects/1)</li>
+  <li><a href="https://github.com/TeamBasedLearning/TBL/projects/1">Kanban</a></li>
   <li>[[Protótipo]]</li>
 </ul>
 
