@@ -55,7 +55,3 @@ A ideia é pensar que um mesmo aplicativo deva conter essas três característic
 O 360 view consegue dar uma visão de quais idéias vão agregar mais valor ao software através dessas três características, tudo que estiver dentro do círculo é algo positivo, o objetivo é achar ideias para a aplicação que fique no centro das 3 circunferências
 
 ![360view](https://user-images.githubusercontent.com/14116020/28044052-781af85c-65ab-11e7-9a73-20b4d752f1c4.png)
-
-## 2° Brainstorm
-
-A definir
