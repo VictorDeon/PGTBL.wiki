@@ -44,33 +44,10 @@ Aprendizagem baseada em equipe ou TBL é uma estratégia de ensino aprendizagem 
  
 * Aplicação do conhecimento (conceitos) adquiridos por meio da resolução de situações problemas ou cenários relevantes e presentes na prática profissional diária do estudante, ou seja problemas reais que ele pode enfrentar, preparando eles para o que o mercado cobra, deve ocupar a maior parte da carga horária.
  
-* Conclui-se, assim, um módulo ou sessão TBL.
- 
+#### 3.1.4 Avaliação em pares:
+
 Tem-se também no durante o semestre **avaliação em pares**, cada integrante da equipe irá avaliar os outros integrantes da equipe, será disponibilizado uma pontuação máxima de 100 pontos para cada membro distribuir entre os outros membros da equipe e um campo para dizer o porque da pontuação podendo inserir feedback para o colega de equipe, essa avaliação não precisa se identificar ela será anônima e a pontuação fará parte da nota individual de cada membro da equipe.
  
 Por exemplo tem 5 membros na equipe, então cada membro terá 100 pontos para distribuir entre os 5 membros, logo pode dar 20 pontos para cada se todos trabalharam de forma igual ou se um membro trabalhou menos de 10 pontos a ele e 30 para o que trabalhou mais, no final soma-se os pontos de cada membro e se der 100 ponto o membro ganha nota máxima, se passar de 100 ele ganha nota máxima mas um bônus, e se tiver menos de 100 ganha a nota proporcional à pontuação.
 
-Os documentos abaixos são de leitura obrigatória para quem irá contribuir com o software.
-
-## Open Source
-
-* **Documentos importantes para leitura**:
-
-  - [[5W2H]]: Te da o direcionamento da parte mais gerencial do projeto.
-  - [[Visão do Produto]]: Uma visão global do produto.
-  - [[Canvas de projeto]]: Uma visão simplificada do projeto.
-  - [[Cenários]]: Mostra os principais cenários que a pessoa que irá usar o software irá passar.
-  - [[Framework i*]]: Diagrama dos cenários, exemplificando as dependências entre um e outro através do modelo SD e o fluxo dentro do software através do modelo SR.
-  - [[Framework NFR]]: Diagrama dos principais características não funcionais do software.
-  - [[Sitemap]]: Dará um mapeamento do site em alto nível
-  - [[Protótipo]]: Aqui ficará o link e algumas fotos do protótipo de alta fidelidade.
-  - [[Storyboards]]: Uma pequena história em quadrinhos do uso do software em uma instituição de ensino
-
-* **Para quem irá contribuir**: além dos documentos acima, procure saber sobre as issues, releases e leia principalmente os arquivos abaixo.
-
-  - [[Arquitetura]]: Como funciona a arquitetura do software
-  - [[Diagrama de classe]]: Tem toda estrutura de classes do projeto em forma de diagrama.
-  - [[Configuração de software]]: Verificar como funciona a politica de _branchs_ e _issues_ além da instalação do ambiente de desenvolvimento.
-  - [Classe Based View](http://ccbv.co.uk/): Como funciona as views baseadas em classe, o projeto é todo implementado seguindo esse principio.
-  - [Folha de estilo - PEP8](https://www.python.org/dev/peps/pep-0008/): Folha de estilo do python.
-  - [Boas práticas de programação](tecprog): Algumas técnicas de programação importantes para deixar o código limpo.
+Conclui-se, assim, um módulo ou sessão TBL.
