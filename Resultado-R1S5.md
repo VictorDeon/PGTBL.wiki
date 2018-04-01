@@ -249,25 +249,3 @@ Manter o conhecimento estável.
 |Arquitetua|Atualizar a arquitetura do software|
 |Sitemap|Atualizar o sitemap|
 |Framework i*|Atualizar o framework i*|
-
-### 8.2 Controle de Custo
-
-|Sigla|Descrição|Formula|Valor|Resultado|
-|:---:|:--------|:------|:----|:--------|
-|PP|Pontos planejados na Sprint||105||
-|PC|Pontos completados na Sprint||126|100% dos pontos foram queimados.|
-|QI|Quantidade de integrantes trabalhando na sprint||1||
-|PPH|Preço do profissional por hora||R$ 15,33||
-|CP|Custo por ponto: Um ponto equivale a uma hora de trabalho|PPH * QI|R$ 15,33||
-|PC|Custo planejado da sprint|PP * CP|R$ 1609,65||
-|RC|Custo real da sprint|PC * CP|R$ 1931,58|A sprint gerou um lucro de R$ 321.93|
-
-### 8.3 Custo da sprint
-
-|Processo|Custo|
-|--------|-----|
-|Controle de mudança|R$ 0,00|
-|Controle de Riscos|R$ 0,00|
-|Controle de Aquisição|R$ 0,00|
-|Controle de Custo|R$ 1931,58|
-|Custo total|R$ 1931,58|
