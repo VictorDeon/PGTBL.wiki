@@ -247,9 +247,9 @@ Estudar mais algumas tecnologias como o django, LESS, pytest e python para a pr�
 
 ### 8.1 Controle de Riscos
 
-|Riscos ocorridos|Impacto|Estratégia de controle|Resultado|Tempo da estratégia|Custo|
-|:---------------|-------|----------------------|---------|------------------|-----|
-|Não conseguir mexer no código devido as provas|Alto:Prevenção|Trabalhar no tempo livre|Conseguir finalizar as histórias em alguns dias|N/A|N/A|
+|Riscos ocorridos|Impacto|Estratégia de controle|Resultado|
+|:---------------|-------|----------------------|---------|
+|Não conseguir mexer no código devido as provas|Alto:Prevenção|Trabalhar no tempo livre|Conseguir finalizar as histórias em alguns dias|
 
 ### 8.2 Controle de Verificação e Validação
 
@@ -260,25 +260,3 @@ Estudar mais algumas tecnologias como o django, LESS, pytest e python para a pr�
 |Rastreabilidade de requisitos|Criar a rastreabilidade da sprint02 e sprint03|
 |MER|Completar as tabelas com as modificações realizadas|
 |Código|Refatorar os testes e os códigos com alta complexidade de acordo com o codacy|
-
-### 8.3 Controle de Custo
-
-|Sigla|Descrição|Formula|Valor|Resultado|
-|:---:|:--------|:------|:----|:--------|
-|PP|Pontos planejados na Sprint||58||
-|PC|Pontos completados na Sprint||58|100% dos pontos foram queimados.|
-|QI|Quantidade de integrantes trabalhando na sprint||1||
-|PPH|Preço do profissional por hora||R$ 15,33||
-|CP|Custo por ponto: Um ponto equivale a uma hora de trabalho|PPH * QI|R$ 15,33||
-|PC|Custo planejado da sprint|PP * CP|R$ 889,14||
-|RC|Custo real da sprint|PC * CP|R$ 889,14|Os custos dessa sprint está de acordo com o planejado|
-
-### 8.4 Custo da sprint
-
-|Processo|Custo|
-|--------|-----|
-|Controle de mudança|R$ 0,00|
-|Controle de Riscos|R$ 0,00|
-|Controle de Aquisição|R$ 0,00|
-|Controle de Custo|R$ 889,14|
-|Custo total|R$ 889,14|
