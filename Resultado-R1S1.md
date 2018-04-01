@@ -240,37 +240,15 @@ Estudar mais algumas tecnologias como o django, LESS, pytest e python para a pr�
 
 ### 8.1 Controle de mudança
 
-|Mudanças|Requerente|Responsável pela análise|Motivo|Ação tomada|Impacto|Tempo estimado|Custo Estimado|
-|:-------|----------|------------------------|------|-----------|-------|--------------|--------------|
-|Mudança no sitemap|Stakeholder|Equipe de gestão|Inserir a avaliação em pares dentro das sessões do TBL.|Modificar todo o sitemap para adaptar a avaliação dentro das sessões|Baixo: não havia começado a implementar o sistema ainda|3h|R$ 50,00|
-|Retirar wireframes|Victor Arnaud|Equipe de gestão|Estava dando muito trabalho e não agregava tanto valor.|Fazer wireframes no papel para servir de base para o protótipo de alta fidelidade|Baixo.|5 minutos|R$ 0|
+|Mudanças|Requerente|Responsável pela análise|Motivo|Ação tomada|Impacto|
+|:-------|----------|------------------------|------|-----------|-------|
+|Mudança no sitemap|Stakeholder|Equipe de gestão|Inserir a avaliação em pares dentro das sessões do TBL.|Modificar todo o sitemap para adaptar a avaliação dentro das sessões|Baixo: não havia começado a implementar o sistema ainda|
+|Retirar wireframes|Victor Arnaud|Equipe de gestão|Estava dando muito trabalho e não agregava tanto valor.|Fazer wireframes no papel para servir de base para o protótipo de alta fidelidade|Baixo.|
 
 ### 8.2 Controle de Riscos
 
-|Riscos ocorridos|Impacto|Estratégia de controle|Resultado|Tempo da estratégia|Custo|
-|:---------------|-------|----------------------|---------|------------------|-----|
-|Mudança no escopo|Alto:Prevenção|Planejar novamente o projeto|Foi tranquilo, devido que a implementação não tinha começado ainda|1h|R$ 15,33|
-|Baixo domínio sobre a tecnologia|Alto:Prevenção|Treinamentos constantes sobre os diversos aspectos da tecnologia empregada|Cumprimento do escopo da sprint, porém custou um tempo significativo de estudo da tecnologia.|20h|R$ 306,60|
-|Funcionalidades com maior dificuldade que o esperado|Alto:Prevenção|Estudo prévio sobre as tecnologias mais desafiadoras relativas ao projeto|A parte de configuração do software foi mais difícil do que o esperado, levando muito tempo e estudo.|10h|R$ 153,30|
-
-### 8.3 Controle de Custo
-
-|Sigla|Descrição|Formula|Valor|Resultado|
-|:---:|:--------|:------|:----|:--------|
-|PP|Pontos planejados na Sprint||104||
-|PC|Pontos completados na Sprint||104|100% dos pontos foram queimados.|
-|QI|Quantidade de integrantes trabalhando na sprint||1||
-|PPH|Preço do profissional por hora||R$ 15,33||
-|CP|Custo por ponto: Um ponto equivale a uma hora de trabalho|PPH * QI|R$ 15,33||
-|PC|Custo planejado da sprint|PP * CP|R$ 1594,32||
-|RC|Custo real da sprint|PC * CP|R$ 1594,32|Os custos dessa sprint está de acordo com o planejado|
-
-### 8.4 Custo da sprint
-
-|Processo|Custo|
-|--------|-----|
-|Controle de mudança|R$ 50,00|
-|Controle de Riscos|R$ 475,23|
-|Controle de Aquisição|R$ 0,00|
-|Controle de Custo|R$ 1594,32|
-|Custo total|R$ 2119,55|
+|Riscos ocorridos|Impacto|Estratégia de controle|Resultado|
+|:---------------|-------|----------------------|---------|
+|Mudança no escopo|Alto:Prevenção|Planejar novamente o projeto|Foi tranquilo, devido que a implementação não tinha começado ainda|
+|Baixo domínio sobre a tecnologia|Alto:Prevenção|Treinamentos constantes sobre os diversos aspectos da tecnologia empregada|Cumprimento do escopo da sprint, porém custou um tempo significativo de estudo da tecnologia.|
+|Funcionalidades com maior dificuldade que o esperado|Alto:Prevenção|Estudo prévio sobre as tecnologias mais desafiadoras relativas ao projeto|A parte de configuração do software foi mais difícil do que o esperado, levando muito tempo e estudo.|
