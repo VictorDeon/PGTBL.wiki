@@ -253,25 +253,3 @@ Manter o conhecimento estável.
 |Processos de engenharia de requisitos e desenvolvimento|Melhorar o processo|
 |Rastreabilidade de requisitos|Criar a rastreabilidade da sprint02 e sprint03|
 |MER|Completar as tabelas com as modificações realizadas|
-
-### 8.2 Controle de Custo
-
-|Sigla|Descrição|Formula|Valor|Resultado|
-|:---:|:--------|:------|:----|:--------|
-|PP|Pontos planejados na Sprint||49||
-|PC|Pontos completados na Sprint||49|100% dos pontos foram queimados.|
-|QI|Quantidade de integrantes trabalhando na sprint||1||
-|PPH|Preço do profissional por hora||R$ 15,33||
-|CP|Custo por ponto: Um ponto equivale a uma hora de trabalho|PPH * QI|R$ 15,33||
-|PC|Custo planejado da sprint|PP * CP|R$ 751,17||
-|RC|Custo real da sprint|PC * CP|R$ 751,17|Os custos dessa sprint está de acordo com o planejado|
-
-### 8.3 Custo da sprint
-
-|Processo|Custo|
-|--------|-----|
-|Controle de mudança|R$ 0,00|
-|Controle de Riscos|R$ 0,00|
-|Controle de Aquisição|R$ 0,00|
-|Controle de Custo|R$ 751,17|
-|Custo total|R$ 751,17|
