@@ -8,13 +8,25 @@ Seguiremos o SCRUM e XP para o desenvolvimento e gerenciamento do projeto.
  
 A duração das sprints são de 1 mês.
  
-O gerenciamento da sprint será feito por quadros kanban, na qual teremos 4 quadros principais, os kanbans se encontram nos Boards do github, utilizando como base o zenhub:
- 
-* **Product Backlog**: São todas as funcionalidades que serão implementadas no projeto
-* **Sprint Backlog**: São as funcionalidades que serão implementadas na sprint
-* **In progress**: Funcionalidade em andamento
-* **Review**: Funcionalidades que precisam ser testadas e revisadas
-* **Done**: Funcionalidades concluidas
+O gerenciamento da sprint será feito por quadros kanban, na qual teremos 9 quadros principais, os kanbans se encontram nos Boards do github, utilizando como base o zenhub:
+
+* **Epic**: Épicos do software.
+
+* **Features**: Features do software.
+
+* **New issues:** Novas histórias de usuário, _bug reports_ ou qualquer tipo de situações de trabalho relacionadas ao desenvolvimento da aplicação que ainda não foram mapeadas, pontuadas ou priorizadas e consequentemente alocadas nos demais quadros.
+
+* **Ice Box:** Issues congeladas por dependência de outras, por alguma necessidade de reavaliação da necessidade ou do esforço necessário para concluí-la, por dependência de funcionalidades externas que não são disponibilizadas pelos mantenedores, por temporária incapacidade da equipe de solucionar determinado problema, etc.
+
+* **Backlog:** _Board_ para histórias/tarefas ou correções já mapeadas e priorizadas. É importante esclarecer que nesse quadro, a prioridade é definida pela posição da _issue_ na board, sendo que as posições superiores determinam maior relevância para o projeto.
+
+* **Sprint Backlog:** _Issues_ alocadas para os pares na sprint corrente ou _bug fixes_ de alta prioridade.
+
+* **Review:** Tarefas concluídas que necessitam de revisão para entrarem no _Core_.
+
+* **Done:** Código já revisado que pode ser anexado ao _Core_ na próxima release.
+
+* **Closed:** _Issues_ fechadas já anexado ao _Core_.
  
 ## Níveis
  
