@@ -4,6 +4,7 @@
 * [[Comunicação]]
 * [[Risco]]
 * [[Tempo]]
+* [[Medição e Análise]]
 * [[Configuração de software]]
 * [[Arquisição]]
 * [[Custo]]
