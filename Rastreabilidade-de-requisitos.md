@@ -59,7 +59,7 @@ O Team é o último nível do SAFe, nesta etapa do trabalho o nível de time é 
 
 Dado que um dos objetivos dos stakeholders é a implantação do TBL (Team Based Learning) em suas disciplinas, o tema de investimento foi uma plataforma educacional para aplicação do TBL
 
-**Tema de investimento**: Plataforma educacional para aplicação do TBL
+**Tema de investimento**: PGTBL - Plataforma Gerenciadora de Team Based Learning
 
 ### [EP01: Home Page](../issues/1)
 
