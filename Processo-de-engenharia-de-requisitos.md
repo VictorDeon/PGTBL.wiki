@@ -12,16 +12,8 @@ O processo a seguir segue três atividades principais:
 
 * **Análise**: Resumidamente, essa atividade usa a modelagem para obter maior conhecimento sobre as necessidades do software em investigação, no caso estão os planos de análise de riscos, custos, tempo, viabilidade técnica e outros aspectos são levados em consideração.
 
-## Artefatos
-
-* Tema de investimento
-* Épicos e enables
-* Features
-* Protótipos e brainstorms documentados
-* Diagramas e modelos
-* Planos de análise e gerenciamento
-* Documento de visão
-
 ## Modelo BPMN
 
-![processo_requisitos](https://user-images.githubusercontent.com/14116020/27973957-4983bedc-6332-11e7-9991-5e9541786327.png)
+![requisitos](https://user-images.githubusercontent.com/14116020/40564981-31300fea-6041-11e8-8fb9-fe4fd929e7fc.png)
+
+
