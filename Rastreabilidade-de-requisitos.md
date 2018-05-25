@@ -112,3 +112,7 @@ Em construção...
 ### [EP13: Gameficação](../issues/13)
 
 Em construção...
+
+### [EN: Enables](../issues/22)
+
+![enable](https://user-images.githubusercontent.com/14116020/40562871-1c30d38e-6039-11e8-9136-c5df8b49dcd1.png)
