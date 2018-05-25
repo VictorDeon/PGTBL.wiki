@@ -22,7 +22,9 @@ Vamos utilizar a estratégia para ver quais ideias são viáveis, tem ou não ca
 
 ## 1° Brainstorm - 10/07/2017:
 
-As ideias abaixo são funcionalidades a mais a ser inseridos no software além das funcionalidades previstas da metodologia ativa de aprendizagem TBL
+As ideias abaixo são funcionalidades a mais a ser inseridos no software além das funcionalidades previstas da metodologia ativa de aprendizagem TBL.
+
+Será selecionados funcionalidades acima de 5 pontos (:five:) e com pelo menos dois :+1: e nenhum :-1:
 
 |Ideia|Descrição|:battery:|:moneybag:|:gem:|:bar_chart:|
 |-----|---------|---------|----------|-----|-----------|
