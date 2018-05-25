@@ -33,13 +33,17 @@ O gerenciamento da sprint será feito por quadros kanban, na qual teremos 9 quad
 Há uma adaptação em 3 principais níveis dentro do processo (portifólio, programa e time), o nível de portfólio é responsável por gerar boa parte da documentação do projeto aplicando as 3 atividades principais da engenharia de requisitos, que são elicitação, modelagem e análise, o nível de programa é onde irá documentar a arquitetura, as ferramentas de UX e definir o product backlog com sua rastreabilidade e o nível de time que é onde irá codificar a solução, está dividido em desenvolvimento que irá executar a sprint e gestão na qual irá aplicar as práticas do scrum.
  
 ## Papéis
- 
-* **Scrum Team**: Responsável por garantir que os valores scrum sejam adotados e praticados.
- 
-* **Product Owner**: Única pessoa responsável pelo gerenciamento do Product Backlog e por garantir o valor do trabalho realizado, é o cliente que faz parte do time.
- 
-* **Developer Time**: Transforma o Product Backlog em incrementos de funcionalidades potencialmente entregáveis em cada Sprint
- 
+
+* **Scrum Master**: Responsável por garantir que os valores scrum sejam adotados e praticados
+
+* **Scrum Team**: Transforma o Product Backlog em incrementos de funcionalidades potencialmente entregáveis em cada Sprint utilizando de boas práticas definidas no XP.
+
+* **Product Owner**: Responsável por gerenciar o product backlog e responsável pelo produto, são os stakeholders, ou seja, as pessoas interessadas no software.
+
+* **Devops**: Responsável por toda a parte de infraestrutura e pipeline do projeto.
+
+* **Architecture Owner**: Responsável por definir a estrutura, a organização e a forma de manutenção do software, atuando junto ao Agile Team em uma abordagem colaborativa e incremental.
+
 ## Artefatos
  
 Temos como artefatos do projeto:
