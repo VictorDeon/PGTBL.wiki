@@ -6,7 +6,7 @@
   <li>[[Rastreabilidade de requisitos]]</li>
   <li>
     <details>
-      <summary>Planos de gerenciamento</summary>
+      <summary>[[Planos de gerenciamento]]</summary>
       <ul>
         <li>[[Recursos Humanos]]</li>
         <li>[[Comunicação]]</li>
