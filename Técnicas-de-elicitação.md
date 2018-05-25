@@ -2,7 +2,7 @@
 
 Brainstorm é uma chuva de ideias, na qual equipe se reúne e cada um vai dando ideias sem julgamentos, todas as ideias são válidas.
 
-O primeiro brainstorm será focado mais em tecnologias e funcionalidade em alto nível, do segundo em diante será focado nas features que serão implementadas em cada sprint
+O primeiro brainstorm será focado mais em tecnologias e funcionalidade em alto nível.
 
 No Zen voting cada pessoa irá dar um voto de 0 a 9 em cada funcionalidade: :zero:, :one:, :two:, :three:, :four:, :five:, :six:, :seven:, :eight:, :nine:, :keycap_ten:.
 
@@ -21,6 +21,8 @@ Com isso todas a ideias do brainstorm é votada e as que tiver a maior somatóri
 Vamos utilizar a estratégia para ver quais ideias são viáveis, tem ou não capacidade ou/e é desejável utilizando :+1:, :-1: ou deixa em branco.
 
 ## 1° Brainstorm - 10/07/2017:
+
+As ideias abaixo são funcionalidades a mais a ser inseridos no software além das funcionalidades previstas da metodologia ativa de aprendizagem TBL
 
 |Ideia|Descrição|:battery:|:moneybag:|:gem:|:bar_chart:|
 |-----|---------|---------|----------|-----|-----------|
