@@ -35,13 +35,13 @@ Será selecionados funcionalidades acima de :five: pontos e com pelo menos dois 
 |5. Testes automatizados|Sistema totalmente testado para evitar erros futuros (teste unitário, integração, usabilidade, stress e etc...)|:+1:|:+1:|:+1:|:nine:|
 |6. Obrigatoriedade da folha de estilo|Utilização de boas práticas de programação, principalmente folha de estilo.|:+1:|:+1:||:nine:|
 |7. Documentação bem feita|Gerar toda a documentação para o software|:+1:|:+1:|:+1:|:keycap_ten:|
-|8. Sistema de notificação| Sistema de notificação pelo software e por email caso algum evento ocorra ou algum aviso|||:+1:|:five:|
-|9. Sistema de permissões eficiente| É um requisito não funcional|||:+1:|:keycap_ten:|
+|8. Sistema de notificação| Sistema de notificação pelo software e por email caso algum evento ocorra ou algum aviso||:+1:|:+1:|:five:|
+|9. Sistema de permissões eficiente| É um requisito não funcional||:+1:|:+1:|:keycap_ten:|
 |10. Data science|Para disciplinas de exatas aplicação de _data sciense_|:+1:|||:three:|
 |11. Criação de uma API|API para o _backend_ utilizando _Django Rest Framework_ para desacoplar do _frontend_ que será utilizando o _framework Angular2_ da google podendo mudá-lo e re-aproveitar o _backend_|:+1:|:+1:||:keycap_ten:|
 |12. Criação de apps multiplataforma|Mobile para o software utilizando a tecnologia _NativeScript_ do _framework_ da Google _Angular2_||:+1:|:+1:|:three:|
 |13. Aplicações de padrões de projeto| para organização do mesmo utilizando as boas práticas de orientação a objeto definidas pelo _SOLID_ e _GRASPs_|:+1:|||:eight:|
-|14. Automatizar processos de deploy| utilizando _Docker_ e _TravisCI_||:+1:||:eight:|
+|14. Automatizar processos de deploy| utilizando _Docker_ e _TravisCI_|:+1:|:+1:||:eight:|
 |15. Utilizar de ferramentas de análise estática|Ferramentas como _Codeclimate_ para analisar a qualidade do código, bloqueando novas funcionalidades caso não siga a folha de estilo corretamente.|:+1:|:+1:||:eight:|
 |16. Técnicas de Ethical Hacker|Avaliação da segurança do software utilizando técnicas de _ethical hacker_|:-1:|:+1:||:three:|
 |17. UX|Utilização e documentação de técnicas de _UX - User Experience_|:+1:|:+1:|:+1:|:keycap_ten:|
