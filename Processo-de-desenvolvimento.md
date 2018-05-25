@@ -43,20 +43,9 @@ Há uma adaptação em 3 principais níveis dentro do processo (portifólio, pro
 * **Devops**: Responsável por toda a parte de infraestrutura e pipeline do projeto.
 
 * **Architecture Owner**: Responsável por definir a estrutura, a organização e a forma de manutenção do software, atuando junto ao Agile Team em uma abordagem colaborativa e incremental.
-
-## Artefatos
- 
-Temos como artefatos do projeto:
- 
-* Documento de arquitetura
-* Documentos UX
-* Product backlog e Sprints backlog
-* Rastreabilidade
-* Revisão e retrospectiva da sprint
-* Planos de melhoria
-* Incremento do produto
-* Produto final
  
 ## Modelo BPMN
  
-![processo_desenvolvimento](https://user-images.githubusercontent.com/14116020/27970956-40c3d058-6327-11e7-9a29-af4bfd75330a.png)
+![desenvolvimento](https://user-images.githubusercontent.com/14116020/40564980-310d965e-6041-11e8-94c5-304c1d8ae3fc.png)
+
+### Atividades
