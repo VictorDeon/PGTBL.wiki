@@ -6,7 +6,7 @@ Para constante melhoria do projeto, a execução do projeto foi feito seguindo o
  
 Seguiremos o SCRUM e XP para o desenvolvimento e gerenciamento do projeto.
  
-A duração das sprints ainda não foram definidas
+A duração das sprints são de 1 mês.
  
 O gerenciamento da sprint será feito por quadros kanban, na qual teremos 4 quadros principais, os kanbans se encontram nos Boards do github, utilizando como base o zenhub:
  
