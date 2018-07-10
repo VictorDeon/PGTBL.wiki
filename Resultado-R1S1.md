@@ -54,27 +54,6 @@ Como podemos ver não houve constância nos pontos concluidos, a maioria foi que
 
 Tentar queimar os pontos ao longo da sprint de maneira que a linha azul coincida com a linha cinza que é o ideal.
 
-<a name="velocity" /></a>
-## 4. Velocity
-
-O velocity indica a quantidade de pontos que a equipe consegue concluir em uma sprint.
-
-O gráfico possui uma coluna verde que indica a quantidade de pontos planejados para aquela sprint e a coluna cinza que indica a quantidade de pontos concluídos naquela sprint.
-
-O valor do velocity (em verde) é calculado a partir da divisão entre o número de pontos concluídos até aquela sprint e o número de semanas de desenvolvimento até aquela sprint.
-
-Portanto, este valor indica a média de produtividade da equipe até a sprint indicada.
-
-![velocity](https://user-images.githubusercontent.com/14116020/31980019-80dac6f4-b928-11e7-967d-1d614fa94626.png)
-
-#### 4.1 Resultados
-
-Como é a primeira sprint não há muito o que comparar, mas como pode ver todos os pontos foram queimados.
-
-#### 4.2 Pontos a melhorar
-
-Manter a performace.
-
 <a name="retro" /></a>
 ## 5. Retrospectiva da sprint
 
@@ -112,54 +91,6 @@ Evolução do número de issues ao longo do tempo. Cada linha representa quantas
 
 ![img](https://user-images.githubusercontent.com/14116020/31981425-fc53f040-b931-11e7-87eb-55c573a9f88a.png)
 
-#### 7.1.1 Nível de gravidade em issues
-
-Evolução da gravidade das issues ao longo do tempo. Cada seção representa a porcentagem de avisos(warning), informações(info) e erros(error) que Codacy detectou.
-
-* **Info** - O tipo de problema mais baixo aparecerá como azul; Documentação e algum estilo de código são mostrados desta maneira;
-* **Warning** - Você deve ter cuidado com estes, eles são baseados em padrões de código e convenções;
-* **Error** - Tire seu tempo para corrigir isso, embora o código possa ser executado, esses problemas mostram um código que é muito suscetível a problemas. Esses erros são propensos a erros e / ou podem ter problemas sérios em relação à segurança e compatibilidade.
-
-![img](https://user-images.githubusercontent.com/14116020/31981448-1929d9dc-b932-11e7-9c72-06f62365c8f9.png)
-
-#### 7.1.2 Resultado
-
-Tivemos uma variação muito grande de qualidade de código no decorrer da sprint, porém no final se estabilizou.
-
-#### 7.1.3 Pontos a melhorar
-
-Manter a qualidade estável.
-
-### 7.2 Segurança
-
-* **Auth**: A autenticação está presente em quase todos os aplicativos da web hoje em dia.
-* **CSRF**: Cross-Site Request Forgery (CSRF) é um ataque que obriga um usuário final a executar ações indesejadas em um aplicativo web no qual eles estão atualmente autenticados.
-* **Command Injection**: A injeção de comando é um ataque em que o objetivo é a execução de comandos arbitrários no sistema operacional host.
-* **Cookies**: Um cookie HTTP é um pequeno pedaço de dados enviado de um site e armazenado no computador do usuário pelo navegador enquanto o usuário está navegando.
-* **Cryptography**: Cryptography é uma técnica de segurança amplamente utilizada e existem várias funções criptográficas, mas nem todas elas são seguras.
-* **DoS**: O ataque de Negação de Serviço (DoS) está focado em tornar um recurso (site, aplicativo, servidor) indisponível para o propósito que foi projetado.
-* **File Access**: Um invasor pode usar caminhos especiais para acessar arquivos que não devem estar acessíveis.
-* **HTTP**: Os cabeçalhos HTTP são um vetor de ataque comum para usuários malignos.
-* **Input validation**: A entrada não validada pode originar ataques de Injeção SQL, por exemplo.
-* **Insecure modules/libraries**: Considere possíveis implicações de segurança associadas a alguns módulos.
-* **Mass assignment**: A atribuição de massa é uma característica do Rails que permite que um aplicativo crie um registro a partir dos valores de um hash.
-* **Other**: Outros problemas de segurança específicos da linguagem de programação.
-* **Regex**: O Regex pode ser usado em um ataque de Negação de Serviço, que explora o fato de que a maioria das implementações de Expressão Regular podem atingir situações de computação pesada que os fazem funcionar muito devagar (exponencialmente relacionado ao tamanho da entrada).
-* **Routes**: Rotas mal configuradas podem dar acesso não desejado a um invasor.
-* **SQL Injection**: Um ataque de injeção SQL consiste em inserção ou "injeção" de uma consulta SQL através dos dados de entrada do cliente para o aplicativo.
-* **SSL**: Simplesmente usar SSL não é suficiente para garantir que os dados que você está enviando são seguros. Os ataques do homem no meio são bem conhecidos e amplamente utilizados.
-* **XSS**: O XSS permite que os invasores injetem scripts do lado do cliente em páginas da Web vistas por outros usuários.
-
-![img](https://user-images.githubusercontent.com/14116020/31981481-54e72204-b932-11e7-99cc-0117513c446d.png)
-
-#### 7.2.1 Resultados
-
-Como podemos observar a segurança do software está estável, só temos um pequeno erro de criptografia.
-
-#### 7.2.2 Pontos a melhorar
-
-Manter o resultado estável e ajustar o erro encontrado.
-
 ### 7.3 CHURN e Complexidade Ciclomática
 
 Churn representa o número de vezes que cada arquivo foi alterado no git. Quando associamos esse valor à complexidade de um arquivo, podemos detectar **hotspots**(pontos que merecem atenção) nos projetos. Os arquivos que aparecem no canto superior direito (alta complexidade e alta churn) indicam um problema de manutenção e provavelmente precisam ser refatorados.
@@ -180,8 +111,6 @@ Evolução da cobertura de código do software ao longo do tempo.
 
 ![img](https://user-images.githubusercontent.com/14116020/31981517-9ae27024-b932-11e7-85a1-18fe5a88f1ed.png)
 
-![coverage2](https://user-images.githubusercontent.com/14116020/28757192-ddda7502-7553-11e7-8b66-0815b1446f38.png)
-
 #### 7.4.1 Resultados
 
 Estamos com a cobertura de código ótima, acima de 90%, porém ainda existe arquivos que precisam de testes.
@@ -195,10 +124,6 @@ Manter a cobertura de código estável e aumenta-la a medida do possível.
 Qualidade geral do projeto e sua nota de certificação. Vai de A (ótimo) até F (péssimo)
 
 ![certification](https://user-images.githubusercontent.com/14116020/31981540-ce1b981c-b932-11e7-9835-202031751732.png)
-
-Qualidade de cada arquivo ao longo do tempo em cada commit. Vai de A (ótimo) até F (péssimo)
-
-![quality](https://user-images.githubusercontent.com/14116020/31981559-eea0cda0-b932-11e7-898d-502a3b0bfbd7.png)
 
 #### 7.5.1 Resultado
 
