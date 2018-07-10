@@ -45,16 +45,16 @@ Esse indicador auxilia a equipe à observar a constância dos pontos concluídos
 
 ![burndown](https://user-images.githubusercontent.com/14116020/31979936-14a366a8-b928-11e7-9198-0af953b18770.png)
 
-#### 4.1 Resultado
+#### 3.1 Resultado
 
 Como podemos ver não houve constância nos pontos concluidos, a maioria foi queimada em um único dia, apesar da linha real (azul) está abaixo da linha ideal (cinza) a constância não foi alcançada.
 
-#### 4.2 Pontos a melhorar
+#### 3.2 Pontos a melhorar
 
 Tentar queimar os pontos ao longo da sprint de maneira que a linha azul coincida com a linha cinza que é o ideal.
 
 <a name="retro" /></a>
-## 5. Retrospectiva da sprint
+## 4. Retrospectiva da sprint
 
 |Pontos Positivos|Pontos Negativos|Pontos de melhoria|
 |:---------------|:---------------|:-----------------|
@@ -64,7 +64,7 @@ Tentar queimar os pontos ao longo da sprint de maneira que a linha azul coincida
 |Protótipo de alta fidelidade da sprint feito e reutilizável|||
 
 <a name="revisao" /></a>
-## 6. Revisão da sprint
+## 5. Revisão da sprint
 
 Alguns pontos importantes a adicionar ou melhorar:
 
@@ -73,9 +73,9 @@ Alguns pontos importantes a adicionar ou melhorar:
 * Inserir permissões por grupos (professor, aluno e monitor)
 
 <a name="metricas" /></a>
-## 7. Métricas coletadas
+## 6. Métricas coletadas
 
-### 7.1 Quantidade de issues por categoria
+### 6.1 Quantidade de issues por categoria
 
 Evolução do número de issues ao longo do tempo. Cada linha representa quantas issues Codacy detectou por categoria e como eles se envolveram em commits recentes, as categorias que se mantiverem 100% não aparece no gráfico, pois não há issues nessa categoria. Quanto mais baixo os valores melhores.
 
@@ -90,49 +90,49 @@ Evolução do número de issues ao longo do tempo. Cada linha representa quantas
 
 ![img](https://user-images.githubusercontent.com/14116020/31981425-fc53f040-b931-11e7-87eb-55c573a9f88a.png)
 
-### 7.3 CHURN e Complexidade Ciclomática
+### 6.3 CHURN e Complexidade Ciclomática
 
 Churn representa o número de vezes que cada arquivo foi alterado no git. Quando associamos esse valor à complexidade de um arquivo, podemos detectar **hotspots**(pontos que merecem atenção) nos projetos. Os arquivos que aparecem no canto superior direito (alta complexidade e alta churn) indicam um problema de manutenção e provavelmente precisam ser refatorados.
 
 ![img](https://user-images.githubusercontent.com/14116020/31981501-8088ed52-b932-11e7-8ae0-2428d82fecc6.png)
 
-#### 7.3.1 Resultado
+#### 6.3.1 Resultado
 
 Como podemos observar tem arquivos com complexidade ainda um pouco elevada, sào os que estão mais a direita e acima do gráfico que precisam ser monitorado com mais frequência.
 
-#### 7.3.2 Pontos a melhorar
+#### 6.3.2 Pontos a melhorar
 
 Observar e melhorar arquivos localizados mais a direita e acima do gráfico.
 
-### 7.4 Cobertura de Código
+### 6.4 Cobertura de Código
 
 Evolução da cobertura de código do software ao longo do tempo.
 
 ![img](https://user-images.githubusercontent.com/14116020/31981517-9ae27024-b932-11e7-85a1-18fe5a88f1ed.png)
 
-#### 7.4.1 Resultados
+#### 6.4.1 Resultados
 
 Estamos com a cobertura de código ótima, acima de 90%, porém ainda existe arquivos que precisam de testes.
 
-#### 7.4.2 Pontos a melhorar
+#### 6.4.2 Pontos a melhorar
 
 Manter a cobertura de código estável e aumenta-la a medida do possível.
 
-### 7.5 Qualidade do projeto
+### 6.5 Qualidade do projeto
 
 Qualidade geral do projeto e sua nota de certificação. Vai de A (ótimo) até F (péssimo)
 
 ![certification](https://user-images.githubusercontent.com/14116020/31981540-ce1b981c-b932-11e7-9835-202031751732.png)
 
-#### 7.5.1 Resultado
+#### 6.5.1 Resultado
 
 Como foi observado nas imagens, praticamente todas as categorias de issues estão 100% OK, e a maioria dos arquivos estão com uma qualidade boa, com poucas ou sem issues, complexidade relativamente baixa, e cobertura de código aceitável, logo o projeto tem uma avaliação positiva tendo a certificação de projeto como A.
 
-#### 7.5.2 Pontos a melhorar
+#### 6.5.2 Pontos a melhorar
 
 Manter a qualidade estável e melhorar principalmente a complexidade de alguns arquivos e sua cobertura de cógigo.
 
-### 7.6 Conhecimento
+### 6.6 Conhecimento
 
 * :sunglasses: - Tenho domínio sobre a tecnologia.
 * :relieved: - Tenho conhecimento da tecnologia e estou confiante.
@@ -145,7 +145,7 @@ Manter a qualidade estável e melhorar principalmente a complexidade de alguns a
 |:--------------|------|------|------|-------|------|--------|---------|----|----|
 |Victor Arnaud|:relieved:|:neutral_face:|:neutral_face:|:relieved:|:relieved:|:confused:|:sunglasses:|:worried:|:worried:|
 
-#### 7.6.1 Resultados
+#### 6.6.1 Resultados
 
 Melhoramos algumas habilidades ao longo da sprint, as tecnologias que o conhecimento melhorou foram:
 
@@ -155,21 +155,21 @@ Conhecimento que se perdeu na sprint:
 
 N/A
 
-#### 7.6.2 Pontos a melhorar
+#### 6.6.2 Pontos a melhorar
 
 Estudar mais algumas tecnologias como o django, LESS, pytest e python para a próxima sprint.
 
 <a name="relatorios" /></a>
-## 8. Relatórios
+## 7. Relatórios
 
-### 8.1 Controle de mudança
+### 7.1 Controle de mudança
 
 |Mudanças|Requerente|Responsável pela análise|Motivo|Ação tomada|Impacto|
 |:-------|----------|------------------------|------|-----------|-------|
 |Mudança no sitemap|Stakeholder|Equipe de gestão|Inserir a avaliação em pares dentro das sessões do TBL.|Modificar todo o sitemap para adaptar a avaliação dentro das sessões|Baixo: não havia começado a implementar o sistema ainda|
 |Retirar wireframes|Victor Arnaud|Equipe de gestão|Estava dando muito trabalho e não agregava tanto valor.|Fazer wireframes no papel para servir de base para o protótipo de alta fidelidade|Baixo.|
 
-### 8.2 Controle de Riscos
+### 7.2 Controle de Riscos
 
 |Riscos ocorridos|Impacto|Estratégia de controle|Resultado|
 |:---------------|-------|----------------------|---------|
