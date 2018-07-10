@@ -176,8 +176,6 @@ Será feito o uso de cinco métricas de qualidade de código e uma de conhecimen
 
 * índice de qualidade (Certification);
 
-* Segurança;
-
 * Quantidade de issues geradas pela ferramenta de análise estática;
 
 * Churn: Alterações de arquivo e Complexidade ciclomática;
@@ -346,66 +344,7 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
   </tr>
 </table>
 
-### 6.3 Segurança
-
-<table>
-  <tr>
-    <td colspan="2"><b>Questão 1.2 A qualidade do código está aceitável?</b></td>
-  </tr>
-  <tr>
-    <td><b>Objetivo da medição</b></td>
-    <td>Esta métrica avalia a segurança do nosso código evitando ataques perigosos de usuários maliciosos.</td>
-  </tr>
-  <tr>
-    <td><b>Entidade</b></td>
-    <td>Produto</td>
-  </tr>
-  <tr>
-    <td><b>Tipo</b></td>
-    <td>Métrica objetiva, direta e externa</td>
-  </tr>
-  <tr>
-    <td><b>Escala da Medição</b></td>
-    <td>Nominal</td>
-  </tr>
-  <tr>
-    <td><b>Coleta</b></td>
-    <td>
-        <ul>
-            <li><b>Responsável</b>: Equipe de Gerência</li>
-            <li><b>Periodicidade ou Evento</b>​: por sprint</li>
-            <li><b>Procedimentos​</b>: A segurança se da através de uma lista de técnicas de segurança disponibilizado pela ferramenta Codacy, entre essas técnicas temos: CSRF, Command Injection, Auth, Cryptography, Input validation, SQL Injection, entre outras.</li>
-            <li><b>Armazenamento</b>: ​ Resultados da sprint - Wiki</li>
-        </ul>
-    </td>
-  </tr>
-  <tr>
-    <td><b>Análise</b></td>
-    <td>
-        <ul>
-            <li><b>Responsável</b>: Equipe de Gerência</li>
-            <li><b>Valor aceitável</b>: Verde, manter segurança estável.</li>
-            <li><b>Valor preocupante</b>: vermelho, verificar o que é possível fazer para melhorar a segurança no ponto em que estiver vermelho.</li>
-        </ul>
-    </td>
-  </tr>
-  <tr>
-    <td><b>Indicadores</b></td>
-    <td>O resultado desta métrica será dado de acordo com duas cores básicas, se tiver vermelho quer dizer que a segurança do software está instável e se tiver verde a segurança está boa.</td>
-  </tr>
-  <tr>
-    <td><b>Qualidade de Produto de Software</b></td>
-    <td>
-        <ul>
-            <li><b>Dimensão</b>: Qualidade interna de código</li>
-            <li><b>Característica</b>​: Segurança</li>
-            <li><b>Sub-característica</b>: Integridade - Verifique a integridade do sistema em relação a produção do software</li>
-        </ul>
-    </td>
-  </tr>
-</table>
-
-### 6.4 Churn: Alterações de arquivo e complexidade ciclomática
+### 6.3 Churn: Alterações de arquivo e complexidade ciclomática
 
 <table>
   <tr>
@@ -467,7 +406,7 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
   </tr>
 </table>
 
-### 6.5 Quantidade de issues
+### 6.4 Quantidade de issues
 
 <table>
   <tr>
@@ -529,7 +468,7 @@ Os indicadores são as bases as quais buscam auxiliar na interpretação e verif
   </tr>
 </table>
 
-### 6.6 Quadro de conhecimento
+### 6.5 Quadro de conhecimento
 
 <table>
   <tr>
