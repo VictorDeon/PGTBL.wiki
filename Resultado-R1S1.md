@@ -90,49 +90,49 @@ Evolução do número de issues ao longo do tempo. Cada linha representa quantas
 
 ![img](https://user-images.githubusercontent.com/14116020/31981425-fc53f040-b931-11e7-87eb-55c573a9f88a.png)
 
-### 6.3 CHURN e Complexidade Ciclomática
+### 6.2 CHURN e Complexidade Ciclomática
 
 Churn representa o número de vezes que cada arquivo foi alterado no git. Quando associamos esse valor à complexidade de um arquivo, podemos detectar **hotspots**(pontos que merecem atenção) nos projetos. Os arquivos que aparecem no canto superior direito (alta complexidade e alta churn) indicam um problema de manutenção e provavelmente precisam ser refatorados.
 
 ![img](https://user-images.githubusercontent.com/14116020/31981501-8088ed52-b932-11e7-8ae0-2428d82fecc6.png)
 
-#### 6.3.1 Resultado
+#### 6.2.1 Resultado
 
 Como podemos observar tem arquivos com complexidade ainda um pouco elevada, sào os que estão mais a direita e acima do gráfico que precisam ser monitorado com mais frequência.
 
-#### 6.3.2 Pontos a melhorar
+#### 6.2.2 Pontos a melhorar
 
 Observar e melhorar arquivos localizados mais a direita e acima do gráfico.
 
-### 6.4 Cobertura de Código
+### 6.3 Cobertura de Código
 
 Evolução da cobertura de código do software ao longo do tempo.
 
 ![img](https://user-images.githubusercontent.com/14116020/31981517-9ae27024-b932-11e7-85a1-18fe5a88f1ed.png)
 
-#### 6.4.1 Resultados
+#### 6.3.1 Resultados
 
 Estamos com a cobertura de código ótima, acima de 90%, porém ainda existe arquivos que precisam de testes.
 
-#### 6.4.2 Pontos a melhorar
+#### 6.3.2 Pontos a melhorar
 
 Manter a cobertura de código estável e aumenta-la a medida do possível.
 
-### 6.5 Qualidade do projeto
+### 6.4 Qualidade do projeto
 
 Qualidade geral do projeto e sua nota de certificação. Vai de A (ótimo) até F (péssimo)
 
 ![certification](https://user-images.githubusercontent.com/14116020/31981540-ce1b981c-b932-11e7-9835-202031751732.png)
 
-#### 6.5.1 Resultado
+#### 6.4.1 Resultado
 
 Como foi observado nas imagens, praticamente todas as categorias de issues estão 100% OK, e a maioria dos arquivos estão com uma qualidade boa, com poucas ou sem issues, complexidade relativamente baixa, e cobertura de código aceitável, logo o projeto tem uma avaliação positiva tendo a certificação de projeto como A.
 
-#### 6.5.2 Pontos a melhorar
+#### 6.4.2 Pontos a melhorar
 
 Manter a qualidade estável e melhorar principalmente a complexidade de alguns arquivos e sua cobertura de cógigo.
 
-### 6.6 Conhecimento
+### 6.5 Conhecimento
 
 * :sunglasses: - Tenho domínio sobre a tecnologia.
 * :relieved: - Tenho conhecimento da tecnologia e estou confiante.
@@ -145,7 +145,7 @@ Manter a qualidade estável e melhorar principalmente a complexidade de alguns a
 |:--------------|------|------|------|-------|------|--------|---------|----|----|
 |Victor Arnaud|:relieved:|:neutral_face:|:neutral_face:|:relieved:|:relieved:|:confused:|:sunglasses:|:worried:|:worried:|
 
-#### 6.6.1 Resultados
+#### 6.5.1 Resultados
 
 Melhoramos algumas habilidades ao longo da sprint, as tecnologias que o conhecimento melhorou foram:
 
@@ -155,7 +155,7 @@ Conhecimento que se perdeu na sprint:
 
 N/A
 
-#### 6.6.2 Pontos a melhorar
+#### 6.5.2 Pontos a melhorar
 
 Estudar mais algumas tecnologias como o django, LESS, pytest e python para a próxima sprint.
 
