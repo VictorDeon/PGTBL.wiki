@@ -5,7 +5,6 @@
 1. <a href="#relato">Relato da Sprint.</a>
 1. <a href="#fechamento">Fechamento da Sprint.</a>
 1. <a href="#burndown">Burndown Chart.</a>
-1. <a href="#velocity">Velocity.</a>
 1. <a href="#retro">Retrospectiva da sprint.</a>
 1. <a href="#metricas">Métricas Coletadas.</a>
 1. <a href="#relatorios">Relatórios</a>
@@ -50,37 +49,16 @@ Esse indicador auxilia a equipe à observar a constância dos pontos concluídos
 
 ![img1](https://user-images.githubusercontent.com/14116020/36228588-b71ecb70-11bb-11e8-9f84-203aec057797.png)
 
-#### 4.1 Resultado
+#### 3.1 Resultado
 
 A sprint foi finalizada muito antes do prazo estipulado.
 
-#### 4.2 Pontos a melhorar
+#### 3.2 Pontos a melhorar
 
 Manter a constância para a ultima sprint da release 01
 
-<a name="velocity" /></a>
-## 4. Velocity
-
-O velocity indica a quantidade de pontos que a equipe consegue concluir em uma sprint.
-
-O gráfico possui uma coluna verde que indica a quantidade de pontos planejados para aquela sprint e a coluna cinza que indica a quantidade de pontos concluídos naquela sprint.
-
-O valor do velocity (em verde) é calculado a partir da divisão entre o número de pontos concluídos até aquela sprint e o número de semanas de desenvolvimento até aquela sprint.
-
-Portanto, este valor indica a média de produtividade da equipe até a sprint indicada.
-
-![img1](https://user-images.githubusercontent.com/14116020/36228659-f2809c02-11bb-11e8-9cda-f92614cd6a07.png)
-
-#### 4.1 Resultados
-
-A quinta sprint está acima da média comparado com as outras.
-
-#### 4.2 Pontos a melhorar
-
-Manter o desempenho acima da média.
-
 <a name="retro" /></a>
-## 5. Retrospectiva da sprint
+## 4. Retrospectiva da sprint
 
 |Pontos Positivos|Pontos Negativos|Pontos de melhoria|
 |:---------------|:---------------|:-----------------|
@@ -89,14 +67,14 @@ Manter o desempenho acima da média.
 |Finalização de todas as sprints sem dividas técnicas|Processamento javascript terá que ser realizado|Estudar a utilização de javascript nas avaliações para melhorar o layout|
 
 <a name="revisao" /></a>
-## 6. Revisão da sprint
+## 5. Revisão da sprint
 
 Todas os pontos foram queimados, a sprint foi mais fácil do que o planejado.
 
 <a name="metricas" /></a>
-## 7. Métricas coletadas
+## 6. Métricas coletadas
 
-### 7.1 Quantidade de issues por categoria
+### 6.1 Quantidade de issues por categoria
 
 Evolução do número de issues ao longo do tempo. Cada linha representa quantas issues Codacy detectou por categoria e como eles se envolveram em commits recentes, as categorias que se mantiverem 100% não aparece no gráfico, pois não há issues nessa categoria. Quanto mais baixo os valores melhores.
 
@@ -111,104 +89,55 @@ Evolução do número de issues ao longo do tempo. Cada linha representa quantas
 
 ![issues1](https://user-images.githubusercontent.com/14116020/36228929-bf14f39e-11bc-11e8-8780-93cd7ef90449.png)
 
-#### 7.1.2 Resultado
+#### 6.1.2 Resultado
 
 Essa sprint não teve uma preocupação grande com a qualidade do código devido ao tempo.
 
-#### 7.1.3 Pontos a melhorar
+#### 6.1.3 Pontos a melhorar
 
 Melhorar a qualidade do código
 
-#### 7.1.1 Nível de gravidade em issues
-
-Evolução da gravidade das issues ao longo do tempo. Cada seção representa a porcentagem de avisos(warning), informações(info) e erros(error) que Codacy detectou.
-
-* **Info** - O tipo de problema mais baixo aparecerá como azul; Documentação e algum estilo de código são mostrados desta maneira;
-* **Warning** - Você deve ter cuidado com estes, eles são baseados em padrões de código e convenções;
-* **Error** - Tire seu tempo para corrigir isso, embora o código possa ser executado, esses problemas mostram um código que é muito suscetível a problemas. Esses erros são propensos a erros e / ou podem ter problemas sérios em relação à segurança e compatibilidade.
-
-![issues2](https://user-images.githubusercontent.com/14116020/36228930-bf391cc4-11bc-11e8-9661-25feaabe5383.png)
-
-#### 7.1.2 Resultado
-
-A maioria das issues é de código que não está sendo utilizado
-
-#### 7.1.3 Pontos a melhorar
-
-Melhorar a qualidade do código
-
-### 7.2 Segurança
-
-* **Auth**: A autenticação está presente em quase todos os aplicativos da web hoje em dia.
-* **CSRF**: Cross-Site Request Forgery (CSRF) é um ataque que obriga um usuário final a executar ações indesejadas em um aplicativo web no qual eles estão atualmente autenticados.
-* **Command Injection**: A injeção de comando é um ataque em que o objetivo é a execução de comandos arbitrários no sistema operacional host.
-* **Cookies**: Um cookie HTTP é um pequeno pedaço de dados enviado de um site e armazenado no computador do usuário pelo navegador enquanto o usuário está navegando.
-* **Cryptography**: Cryptography é uma técnica de segurança amplamente utilizada e existem várias funções criptográficas, mas nem todas elas são seguras.
-* **DoS**: O ataque de Negação de Serviço (DoS) está focado em tornar um recurso (site, aplicativo, servidor) indisponível para o propósito que foi projetado.
-* **File Access**: Um invasor pode usar caminhos especiais para acessar arquivos que não devem estar acessíveis.
-* **HTTP**: Os cabeçalhos HTTP são um vetor de ataque comum para usuários malignos.
-* **Input validation**: A entrada não validada pode originar ataques de Injeção SQL, por exemplo.
-* **Insecure modules/libraries**: Considere possíveis implicações de segurança associadas a alguns módulos.
-* **Mass assignment**: A atribuição de massa é uma característica do Rails que permite que um aplicativo crie um registro a partir dos valores de um hash.
-* **Other**: Outros problemas de segurança específicos da linguagem de programação.
-* **Regex**: O Regex pode ser usado em um ataque de Negação de Serviço, que explora o fato de que a maioria das implementações de Expressão Regular podem atingir situações de computação pesada que os fazem funcionar muito devagar (exponencialmente relacionado ao tamanho da entrada).
-* **Routes**: Rotas mal configuradas podem dar acesso não desejado a um invasor.
-* **SQL Injection**: Um ataque de injeção SQL consiste em inserção ou "injeção" de uma consulta SQL através dos dados de entrada do cliente para o aplicativo.
-* **SSL**: Simplesmente usar SSL não é suficiente para garantir que os dados que você está enviando são seguros. Os ataques do homem no meio são bem conhecidos e amplamente utilizados.
-* **XSS**: O XSS permite que os invasores injetem scripts do lado do cliente em páginas da Web vistas por outros usuários.
-
-![img](https://user-images.githubusercontent.com/14116020/33812005-575119b2-de00-11e7-8d68-b02e7a015cd6.png)
-
-#### 7.2.1 Resultados
-
-Como podemos observar a segurança do software está estável, só temos um pequeno erro de XSS devido a uma função chamada safe.
-
-#### 7.2.2 Pontos a melhorar
-
-Manter o resultado estável o safe como é em código não ocasiona muita insegurança já que o usuário
-não terá acesso ao mesmo.
-
-### 7.3 CHURN e Complexidade Ciclomática
+### 6.2 CHURN e Complexidade Ciclomática
 
 Churn representa o número de vezes que cada arquivo foi alterado no git. Quando associamos esse valor à complexidade de um arquivo, podemos detectar **hotspots**(pontos que merecem atenção) nos projetos. Os arquivos que aparecem no canto superior direito (alta complexidade e alta churn) indicam um problema de manutenção e provavelmente precisam ser refatorados.
 
 ![complexity](https://user-images.githubusercontent.com/14116020/36228928-beebb722-11bc-11e8-8666-e80f1ca3df78.png)
 
-#### 7.3.1 Resultado
+#### 6.2.1 Resultado
 
 Como podemos observar temos vários arquivos com complexidade ainda um pouco elevada, sào os que estão mais a direita e acima do gráfico que precisam ser monitorado com mais frequência.
 
-#### 7.3.2 Pontos a melhorar
+#### 6.2.2 Pontos a melhorar
 
 A maioria dos arquivos com complexidade maior é devido a padronização das views do django (Class Based View) que repete o mesmo nome de funções e a implementação difere em poucas coisas. Porém tem alguns arquivos que necessitam de refatoração.
 
-### 7.4 Cobertura de Código
+### 6.3 Cobertura de Código
 
 Essa sprint não houve preocupação com testes.
 
-#### 7.4.1 Resultados
+#### 6.3.1 Resultados
 
 Essa sprint não houve preocupação com testes.
 
-#### 7.4.2 Pontos a melhorar
+#### 6.3.2 Pontos a melhorar
 
 Focar uma sprint para realização dos testes
 
-### 7.5 Qualidade do projeto
+### 6.4 Qualidade do projeto
 
 Qualidade geral do projeto e sua nota de certificação. Vai de A (ótimo) até F (péssimo)
 
 ![certification](https://user-images.githubusercontent.com/14116020/36228926-bec2b688-11bc-11e8-8f0f-de16d8e37066.png)
 
-#### 7.5.1 Resultado
+#### 6.4.1 Resultado
 
 Como foi observado nas imagens, praticamente todas as categorias de issues estão 100% OK, e a maioria dos arquivos estão com uma qualidade boa, com poucas ou sem issues, porém alguns precisam ser refatorados, complexidade relativamente baixa, e cobertura de código aceitável, logo o projeto tem uma avaliação positiva tendo a certificação de projeto como A.
 
-#### 7.5.2 Pontos a melhorar
+#### 6.4.2 Pontos a melhorar
 
 Manter a qualidade estável e melhorar principalmente a complexidade de alguns arquivos e sua cobertura de código.
 
-### 7.6 Conhecimento
+### 6.5 Conhecimento
 
 * :sunglasses: - Tenho domínio sobre a tecnologia.
 * :relieved: - Tenho conhecimento da tecnologia e estou confiante.
@@ -221,7 +150,7 @@ Manter a qualidade estável e melhorar principalmente a complexidade de alguns a
 |:--------------|------|------|------|-------|------|--------|---------|----|----|
 |Victor Arnaud|:relieved:|:relieved:|:relieved:|:relieved:|:relieved:|:neutral_face:|:sunglasses:|:worried:|:worried:|
 
-#### 7.6.1 Resultados
+#### 6.5.1 Resultados
 
 Melhoramos algumas habilidades ao longo da sprint, as tecnologias que o conhecimento melhorou foram:
 
@@ -231,14 +160,14 @@ Conhecimento que se perdeu na sprint:
 
 * N/A
 
-#### 7.6.2 Pontos a melhorar
+#### 6.5.2 Pontos a melhorar
 
 Manter o conhecimento estável.
 
 <a name="relatorios" /></a>
-## 8. Relatórios
+## 7. Relatórios
 
-### 8.1 Controle de Verificação e Validação
+### 7.1 Controle de Verificação e Validação
 
 |Documento|Melhoria|
 |---------|--------|
