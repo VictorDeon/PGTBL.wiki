@@ -15,6 +15,7 @@
 1. <a href="#pratica">Práticas de Gerência de Configuração Adotadas.</a>
 1. <a href="#ferramentas">Ferramentas Utilizadas.</a>
 1. <a href="#branchs">Política de branches.</a>
+1. <a href="#devops">Pipeline de Devops.</a>
 1. <a href="#dev">Configuração do ambiente de desenvolvimento.</a>
 
 <a name="objetivos"></a>
@@ -78,29 +79,18 @@ Signed-off-by: Victor Arnaud <victorhad@gmail.com>
 
 Para que o "Pull Request" das funcionalidades seja devidamente aceito, esta deve estar devidamente testada e conforme os padrões de commit e estilo de código. Além disso, a build da Integração Contínua deve estar "passando" para tal funcionalidade.
 
+<a name="devops"></a>
+## 5. Pipeline de Devops
+
+![devops_tbl](https://user-images.githubusercontent.com/14116020/42727480-e2b04d30-877d-11e8-9c8b-94efbe3be94e.png)
+
 <a name="dev"></a>
-## 5. Configuração do ambiente de desenvolvimento
+## 6. Configuração do ambiente de desenvolvimento
 
-Neste tópico serão abordadas as etapas para configuração do ambiente de desenvolvimento do projeto. Este será desenvolvido em Python/Django. Utilizamos para o desenvolvimento uma Máquina Virtual configurada com o Vagrant e com o Virtual Box atuando como provider.
+Execute o comando:
 
-Os passos para configuração do ambiente estão definidos abaixo.
+```
+docker-compose up -d
+```
 
-1 - O primeiro passo é o clone do [repositório](https://github.com/VictorArnaud/TBL)
-
-2 - O próximo passo é a instalação do [Vagrant](https://www.vagrantup.com/downloads.html) e do [virtual box](https://www.virtualbox.org/wiki/Downloads) a forma de instalação depende do seu sistema operacional, caso utilize o windows baixe o [GIT BASH](git-scm.com) utilizando a configuração Unix Tool.
-
-3 - Execute o ```vagrant up``` no repositório que tem o **Vagrantfile** para criar a máquina, isso irá instalar tudo que estiver dentro do provision "shell" especificado no Vagrantfile, ele instalará automaticamente o projeto para desenvolvimento.
-
-4. Execute o ```Vagrant ssh``` para entrar na máquina, o repositório do projeto estará em **/home/vagrant** dentro da máquina é só da o comando ```cd /home/vagrant```
-
-5. Ao sair da máquina lembre-se de fecha-la com um ```vagrant halt```. Se quiser entrar novamente só executar o ```vagrant up```.
-
-6. Dentro do vagrant você precisa executar o comando ```mkvirtualenv nome_do_ambiente --python=python3```, isso irá criar o ambiente de desenvolvimento para instalar as dependências do software. Podemos sair do ambiente com o comando ```deactivate``` e entrar novamente nele com o comando ```workon nome_do_ambiente```.
-
-7. Dentro do ambiente você precisa instalar todos os pacotes do software, incluindo o django, esses pacotes se encontram no arquivo **requirements.txt** e você pode instala-los com o comando ```pip3 install -r requeriments.txt``` se der algum problema de permissão insira o sudo na frente.
-
-Com isso você já pode começar a desenvolver o sistema, tem vários comandos/atalhos dentro do arquivo **Makefile** que pode facilitar sua vida no desenvolvimento.
-
-**Observações**:
-
-* O Docker serve apenas para deploy, se for desenvolver use o vagrant, não mexa no docker a menos que precisa instalar alguma dependência importante para deploy nele.
+Obs: Se der erro tente com o **sudo** na frente do comando.
