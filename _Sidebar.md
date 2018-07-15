@@ -56,11 +56,6 @@
           <li>[[Planejamento R1S5]]</li>
           <li>[[Resultado R1S5]]</li>
         </ul>
-        <li>Sprint06</li>
-        <ul>
-          <li>[[Planejamento R1S6]]</li>
-          <li>[[Resultado R1S6]]</li>
-        </ul>
         <li>[[EVM Agile R1]]</li>
         <li>[[Postmortem R1]]</li>
         <li>[[Notas de Release 01]]</li>
