@@ -57,7 +57,3 @@ As histórias de usuários se encontram na [release do produto](https://github.c
 ### 4.1.5 [Sprint05](https://github.com/VictorArnaud/TBL/milestone/5)
 
 ![sprint5](https://user-images.githubusercontent.com/14116020/36357595-ff55d7dc-14de-11e8-8725-1e3038aca960.png)
-
-### 4.1.6 [Sprint06](https://github.com/VictorArnaud/TBL/milestone/6)
-
-![sprint6](https://user-images.githubusercontent.com/14116020/36357596-ff7a11a6-14de-11e8-9e03-ce29ebfe9fef.png)
