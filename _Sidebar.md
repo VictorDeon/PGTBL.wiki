@@ -64,10 +64,10 @@
 <details>
       <summary>Release 02</summary>
       <ul>
-        <li>Sprint01</li>
+        <li>Sprint06</li>
         <ul>
-          <li>[[Planejamento R2S1]]</li>
-          <li>[[Resultado R2S1]]</li>
+          <li>[[Planejamento S6]]</li>
+          <li>[[Resultado S6]]</li>
         </ul>
       </ul>
     </details>
