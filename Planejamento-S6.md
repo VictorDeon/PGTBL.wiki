@@ -28,7 +28,7 @@ O objetivo dessa sprint é:
 
 A milestone correspondente a esta sprint se encontra [aqui](../milestone/6).
 
-IMAGEM
+![s6](https://user-images.githubusercontent.com/14116020/44301024-ea301e80-a2e6-11e8-887a-e2221ce6cd63.png)
 
 <a name="pontuacao" /></a>
 ## Pontuação da sprint
