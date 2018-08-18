@@ -76,8 +76,7 @@ As histórias de usuários se encontram na release do produto
 
 ### 4.1.10 [Sprint10](https://github.com/VictorArnaud/TBL/milestone/11)
 
-![sprint10](https://user-images.githubusercontent.com/14116020/44301703-eeae0480-a2f1-11e8-8b6d-
-c7d9ee831967.png)
+![sprint10](https://user-images.githubusercontent.com/14116020/44301703-eeae0480-a2f1-11e8-8b6d-c7d9ee831967.png)
 
 ### 4.1.11 [Sprint11](https://github.com/VictorArnaud/TBL/milestone/12)
 
