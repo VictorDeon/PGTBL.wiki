@@ -142,4 +142,4 @@ Estudar mais algumas tecnologias como o django, LESS, pytest para a próxima spr
 
 ### 7.1 Controle de Verificação e Validação
 
-Revisar e Atualizar toda a documentação de acordo com a Release 01
+Foi Revisado e Atualizado toda a documentação de acordo com a Release 01
