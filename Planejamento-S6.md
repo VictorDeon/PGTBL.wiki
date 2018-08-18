@@ -26,7 +26,7 @@ O objetivo dessa sprint é:
 <a name="backlog" /></a>
 ## Sprint Backlog
 
-A milestone correspondente a esta sprint se encontra [aqui](../milestone/6).
+A milestone correspondente a esta sprint se encontra [aqui](../milestone/7).
 
 ![s6](https://user-images.githubusercontent.com/14116020/44301024-ea301e80-a2e6-11e8-887a-e2221ce6cd63.png)
 
