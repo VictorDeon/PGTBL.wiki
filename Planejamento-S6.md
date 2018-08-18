@@ -35,8 +35,8 @@ IMAGEM
 
 * **Pontos de dívida técnica**: 0 pontos
 * **Pontos adicionados**: 0 pontos
-* **Pontos planejados**: 105 pontos
-* **Pontuação total**: 105 pontos
+* **Pontos planejados**: 29 pontos
+* **Pontuação total**: 29 pontos
 
 <a name="conhecimento" /></a>
 ## Quadro de conhecimento
