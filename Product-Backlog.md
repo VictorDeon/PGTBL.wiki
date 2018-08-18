@@ -10,7 +10,7 @@ Link: https://www.zenhub.com/
 
 ## 3. Organização
  
-Essa extensão permite uma melhor organização das _issues_ em diferentes quadros, dependendo de sua relevância e do estado corrente do projeto. Os seguintes quadros estão disponíveis na ferramenta ([Clique aqui para visualizar o quadro](https://github.com/TeamBasedLearning/TBL/wiki/Product-Backlog/_edit#boards?repos=105090464)):
+Essa extensão permite uma melhor organização das _issues_ em diferentes quadros, dependendo de sua relevância e do estado corrente do projeto. Os seguintes quadros estão disponíveis na ferramenta:
 
 * **Epic**: Épicos do software.
 
