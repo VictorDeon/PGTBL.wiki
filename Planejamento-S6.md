@@ -50,4 +50,4 @@ IMAGEM
 
 |Nome/Tecnologia|Python|Django|Pytest|Vagrant|docker|TravisCI|Bootstrap|Gulp|LESS|
 |:--------------|------|------|------|-------|------|--------|---------|----|----|
-|Victor Arnaud|:sunglasses:|:relieved:|:relieved:|:relieved:|:relieved:|:relieved:|:sunglasses:|:worried:|:worried:|
+|Victor Arnaud|:relieved:|:relieved:|:relieved:|:relieved:|:relieved:|:neutral_face:|:sunglasses:|:worried:|:worried:|
