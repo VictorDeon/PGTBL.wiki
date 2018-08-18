@@ -95,7 +95,7 @@ Qualidade geral do projeto e sua nota de certificação. Vai de A (ótimo) até 
 
 Com a complexidade cíclomática de um arquivo, podemos detectar **hotspots**(pontos que merecem atenção) nos projetos.
 
-![certification](https://user-images.githubusercontent.com/14116020/44301283-b48d3480-a2ea-11e8-8f63-6841ef067f16.png)
+![certificacao](https://user-images.githubusercontent.com/14116020/44301409-755fe300-a2ec-11e8-967f-213900902c4c.png)
 
 ![cobertura](https://user-images.githubusercontent.com/14116020/44301284-b48d3480-a2ea-11e8-82f7-7f03317eff92.png)
 
