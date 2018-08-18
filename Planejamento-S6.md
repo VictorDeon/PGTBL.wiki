@@ -15,6 +15,8 @@ O objetivo dessa sprint é:
 
 * Avaliação em pares
 * Dividas técnicas
+* Documentação
+* Testes pendentes
 
 <a name="tamanho" /></a>
 ## Tamanho da sprint
