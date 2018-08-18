@@ -70,60 +70,42 @@ Futuramente o cálculo das notas o Peer Review será feito assim que o professor
 <a name="metricas" /></a>
 ## 6. Métricas coletadas
 
-### 6.1 Quantidade de issues por categoria
-
-Evolução do número de issues ao longo do tempo. Cada linha representa quantas issues Codacy detectou por categoria e como eles se envolveram em commits recentes, as categorias que se mantiverem 100% não aparece no gráfico, pois não há issues nessa categoria. Quanto mais baixo os valores melhores.
+### 6.1 Issues
 
 * **Erro Prone** - Código que pode se comportar anormalmente na produção
-* **Code Complexity** - Código complexo a ser simplificado
 * **Code Style**: - Regras para especificar um padrão de codificação
 * **Unused Code** - código inoperante que pode ser removido
 * **Security**: - Problemas de segurança que devem ser abordados
 * **Compatibility**: - Garante compatibilidade com versões anteriores do seu código
-* **Documentation**: - Verificações básicas da documentação
 * **Performance**: - Problemas que podem ter um impacto no desempenho em seu código
 
-IMG
+![issues](https://user-images.githubusercontent.com/14116020/44301286-b525cb00-a2ea-11e8-9932-55f4ba19f447.png)
 
-### 6.2 CHURN e Complexidade Ciclomática
+#### 6.1.1 Resultado
 
-Churn representa o número de vezes que cada arquivo foi alterado no git. Quando associamos esse valor à complexidade de um arquivo, podemos detectar **hotspots**(pontos que merecem atenção) nos projetos. Os arquivos que aparecem no canto superior direito (alta complexidade e alta churn) indicam um problema de manutenção e provavelmente precisam ser refatorados.
+Foi acumulado algumas issues que deverão ser resolvidas ao longo da próxima sprint
 
-IMG
+#### 6.1.2 Pontos a melhorar
 
-#### 6.2.1 Resultado
+Zerar todas as issues
 
-Como podemos observar tem arquivos com complexidade ainda um pouco elevada, sào os que estão mais a direita e acima do gráfico que precisam ser monitorado com mais frequência.
-
-#### 6.2.2 Pontos a melhorar
-
-Observar e melhorar arquivos localizados mais a direita e acima do gráfico.
-
-### 6.3 Cobertura de Código
-
-IMG
-
-#### 6.3.1 Resultados
-
-Estamos com a cobertura de código ótima, acima de 90%, porém ainda existe arquivos que precisam de testes.
-
-#### 6.3.2 Pontos a melhorar
-
-Manter a cobertura de código estável e aumenta-la a medida do possível.
-
-### 6.4 Qualidade do projeto
+### 6.3 Qualidade do projeto
 
 Qualidade geral do projeto e sua nota de certificação. Vai de A (ótimo) até F (péssimo)
 
-IMG
+Com a complexidade cíclomática de um arquivo, podemos detectar **hotspots**(pontos que merecem atenção) nos projetos.
+
+![certification](https://user-images.githubusercontent.com/14116020/44301283-b48d3480-a2ea-11e8-8f63-6841ef067f16.png)
+
+![cobertura](https://user-images.githubusercontent.com/14116020/44301284-b48d3480-a2ea-11e8-82f7-7f03317eff92.png)
 
 #### 6.4.1 Resultado
 
-Como foi observado nas imagens, praticamente todas as categorias de issues estão 100% OK, e a maioria dos arquivos estão com uma qualidade boa, com poucas ou sem issues, complexidade relativamente baixa, e cobertura de código aceitável, logo o projeto tem uma avaliação positiva tendo a certificação de projeto como A.
+Como foi observado o projeto ta com certificação A, ou seja, sua qualidade ta excelente, temos 92% de cobertura de código o que é positivo em relação a métrica de cobertura.
 
 #### 6.4.2 Pontos a melhorar
 
-Manter a qualidade estável e melhorar principalmente a complexidade de alguns arquivos e sua cobertura de cógigo.
+Manter a qualidade estável e melhorar a complexidade ciclomática que está a 20%
 
 ### 6.5 Conhecimento
 
