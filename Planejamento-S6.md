@@ -1,4 +1,4 @@
-# Planejamento da sprint 05
+# Planejamento da sprint 06
 
 ## Sumário
 
