@@ -158,12 +158,6 @@ Estudar mais algumas tecnologias como o django, LESS, pytest para a próxima spr
 <a name="relatorios" /></a>
 ## 7. Relatórios
 
-### 7.1 Controle de mudança
+### 7.1 Controle de Verificação e Validação
 
-|Mudanças|Requerente|Responsável pela análise|Motivo|Ação tomada|Impacto|
-|:-------|----------|------------------------|------|-----------|-------|
-|Mudança no documentação|Desenvolvedores|Equipe de gestão|Documentação desatualizada em relação a release 02|Refatorar toda a documentação|Baixo: não influencia no andamento do projeto|
-
-### 7.2 Controle de Riscos
-
-N/A
+Revisar e Atualizar toda a documentação de acordo com a Release 01
