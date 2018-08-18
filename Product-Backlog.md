@@ -36,7 +36,7 @@ Essa extensão permite uma melhor organização das _issues_ em diferentes quadr
 
 ### 4.1 Release 01
 
-As histórias de usuários se encontram na [release do produto](https://github.com/TeamBasedLearning/TBL/wiki/Product-Backlog/_edit#reports?report=release&release=59d445c5792dd3677cfc961e)
+As histórias de usuários se encontram na [release do produto](https://github.com/VictorArnaud/PGTBL/wiki/Product-Backlog/_edit#reports?report=release&release=59d445c5792dd3677cfc961e)
 
 ### 4.1.1 [Sprint01](https://github.com/VictorArnaud/TBL/milestone/1)
 
