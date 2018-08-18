@@ -89,7 +89,7 @@ Foi acumulado algumas issues que deverão ser resolvidas ao longo da próxima sp
 
 Zerar todas as issues
 
-### 6.3 Qualidade do projeto
+### 6.2 Qualidade do projeto
 
 Qualidade geral do projeto e sua nota de certificação. Vai de A (ótimo) até F (péssimo)
 
@@ -99,15 +99,15 @@ Com a complexidade cíclomática de um arquivo, podemos detectar **hotspots**(po
 
 ![cobertura](https://user-images.githubusercontent.com/14116020/44301284-b48d3480-a2ea-11e8-82f7-7f03317eff92.png)
 
-#### 6.4.1 Resultado
+#### 6.2.1 Resultado
 
 Como foi observado o projeto ta com certificação A, ou seja, sua qualidade ta excelente, temos 92% de cobertura de código o que é positivo em relação a métrica de cobertura.
 
-#### 6.4.2 Pontos a melhorar
+#### 6.2.2 Pontos a melhorar
 
 Manter a qualidade estável e melhorar a complexidade ciclomática que está a 20%
 
-### 6.5 Conhecimento
+### 6.3 Conhecimento
 
 * :sunglasses: - Tenho domínio sobre a tecnologia.
 * :relieved: - Tenho conhecimento da tecnologia e estou confiante.
@@ -121,7 +121,7 @@ Manter a qualidade estável e melhorar a complexidade ciclomática que está a 2
 |Victor Arnaud|:sunglasses:|:relieved:|:relieved:|:relieved:|:relieved:|:relieved:|:sunglasses:|:worried:|:worried:|
 
 
-#### 6.5.1 Resultados
+#### 6.3.1 Resultados
 
 Melhoramos algumas habilidades ao longo da sprint, as tecnologias que o conhecimento melhorou foram:
 
@@ -133,7 +133,7 @@ Conhecimento que se perdeu na sprint:
 
 N/A
 
-#### 6.5.2 Pontos a melhorar
+#### 6.3.2 Pontos a melhorar
 
 Estudar mais algumas tecnologias como o django, LESS, pytest para a próxima sprint.
 
