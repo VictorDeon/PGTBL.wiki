@@ -57,3 +57,28 @@ As histórias de usuários se encontram na release do produto
 ### 4.1.5 [Sprint05](https://github.com/VictorArnaud/TBL/milestone/5)
 
 ![sprint5](https://user-images.githubusercontent.com/14116020/36357595-ff55d7dc-14de-11e8-8725-1e3038aca960.png)
+
+### 4.1.6 [Sprint06](https://github.com/VictorArnaud/TBL/milestone/7)
+
+![sprint6](https://user-images.githubusercontent.com/14116020/44301699-ee156e00-a2f1-11e8-8007-0071ec9bcf7b.png)
+
+### 4.1.7 [Sprint07](https://github.com/VictorArnaud/TBL/milestone/8)
+
+![sprint7](https://user-images.githubusercontent.com/14116020/44301700-ee156e00-a2f1-11e8-9d8b-0b336a6a1311.png)
+
+### 4.1.8 [Sprint08](https://github.com/VictorArnaud/TBL/milestone/9)
+
+![sprint8](https://user-images.githubusercontent.com/14116020/44301701-ee156e00-a2f1-11e8-8b77-c4bffa832796.png)
+
+### 4.1.9 [Sprint09](https://github.com/VictorArnaud/TBL/milestone/10)
+
+![sprint9](https://user-images.githubusercontent.com/14116020/44301702-ee156e00-a2f1-11e8-8078-b0c5da40e48b.png)
+
+### 4.1.10 [Sprint10](https://github.com/VictorArnaud/TBL/milestone/11)
+
+![sprint10](https://user-images.githubusercontent.com/14116020/44301703-eeae0480-a2f1-11e8-8b6d-
+c7d9ee831967.png)
+
+### 4.1.11 [Sprint11](https://github.com/VictorArnaud/TBL/milestone/12)
+
+![sprint11](https://user-images.githubusercontent.com/14116020/44301704-eeae0480-a2f1-11e8-9299-b9534212ecb4.png)
