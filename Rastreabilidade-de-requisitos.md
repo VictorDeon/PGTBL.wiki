@@ -41,10 +41,6 @@ Nessa etapa foi criado as **histórias de usuário** e as **tarefas** de cada hi
 
 Na atividade para validar as histórias levantadas, utilizamos da técnica prototipação, com o intuito de verificar se o que o Time estava imaginando, era realmente o que os stakeholders queriam.
 
-**3.1.1 Prototipação**
-
-[[Protótipo]]
-
 <a name="time" /></a>
 ## 4. Nível de Time
 
@@ -59,7 +55,7 @@ O Team é o último nível do SAFe, nesta etapa do trabalho o nível de time é 
 
 Dado que um dos objetivos dos stakeholders é a implantação do TBL (Team Based Learning) em suas disciplinas, o tema de investimento foi uma plataforma educacional para aplicação do TBL
 
-**Tema de investimento**: PGTBL - Plataforma Gerenciadora de Team Based Learning
+**Tema de investimento**: PGTBL - Plataforma de Gerenciamento e Aplicação da Metodologia Ativa de Aprendizado Team Based Learning
 
 ### [EP01: Home Page](../issues/1)
 
@@ -93,25 +89,25 @@ Dado que um dos objetivos dos stakeholders é a implantação do TBL (Team Based
 
 ![ep8](https://user-images.githubusercontent.com/14116020/36356044-1a03e1be-14cb-11e8-87de-da19e1cabae5.png)
 
-### [EP09: Apelação](../issues/9)
+### [EP09: Aplicação de conceitos](../issues/10)
 
-Em construção...
+![ep9](https://user-images.githubusercontent.com/14116020/36356045-1a2f4fac-14cb-11e8-9bda-1e2edcd0711a.png)
 
-### [EP10: Aplicação de conceitos](../issues/10)
+### [EP10: Avaliação em pares](../issues/11)
 
-![ep10](https://user-images.githubusercontent.com/14116020/36356045-1a2f4fac-14cb-11e8-9bda-1e2edcd0711a.png)
+![ep10](https://user-images.githubusercontent.com/14116020/36356046-1a54d272-14cb-11e8-9f23-5de7fb7f0822.png)
 
-### [EP11: Avaliação em pares](../issues/11)
+### [EP11: Apelação e Notificação](../issues/9)
 
-![ep11](https://user-images.githubusercontent.com/14116020/36356046-1a54d272-14cb-11e8-9f23-5de7fb7f0822.png)
+![ep11](https://user-images.githubusercontent.com/14116020/44301604-76930f00-a2f0-11e8-80cc-1373cdca9f33.png)
 
 ### [EP12: Relatorio](../issues/12)
 
-Em construção...
+![ep12](https://user-images.githubusercontent.com/14116020/44301605-772ba580-a2f0-11e8-8afc-fa23a9ed5508.png)
 
 ### [EP13: Gameficação](../issues/13)
 
-Em construção...
+![ep13](https://user-images.githubusercontent.com/14116020/44301606-772ba580-a2f0-11e8-84f7-5c343d753008.png)
 
 ### [EN: Enables](../issues/22)
 
