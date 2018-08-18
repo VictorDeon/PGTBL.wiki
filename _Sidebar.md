@@ -18,7 +18,6 @@
       </ul>
     </details>
   </li>
-  <li><a href="https://github.com/VictorArnaud/TBL/wiki/_Sidebar/_edit#boards?repos=105090464">Kanban</a></li>
   <li>[[Protótipo]]</li>
 </ul>
 
