@@ -13,15 +13,16 @@
 
 O objetivo dessa sprint é:
 
-* Avaliação em pares
-* Dividas técnicas
+* Gameficação (Rank de grupos e Hall da Fama)
+* Finalização de sessões TBL
+* Resetar disciplinas
 
 <a name="tamanho" /></a>
 ## Tamanho da sprint
 
-* **Data de início**: 01/08/2018
-* **Data de término**: 31/08/2018
-* **Duração**: 30 dias
+* **Data de início**: 01/09/2018
+* **Data de término**: 30/09/2018
+* **Duração**: 29 dias
 
 <a name="backlog" /></a>
 ## Sprint Backlog
