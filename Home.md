@@ -40,7 +40,7 @@ Aprendizagem baseada em equipe ou TBL é uma estratégia de ensino aprendizagem 
  
 #### 3.1.4 Avaliação em pares:
 
-* Tem-se também no durante o semestre **avaliação em pares**, cada integrante da equipe irá avaliar os outros integrantes da equipe, será disponibilizado uma pontuação máxima de 100 pontos para cada membro distribuir entre os outros membros da equipe e um campo para dizer o porque da pontuação podendo inserir feedback para o colega de equipe, essa avaliação não precisa se identificar ela será anônima e a pontuação fará parte da nota individual de cada membro da equipe.
+* Tem-se também no durante o semestre **avaliação em pares**, cada integrante da equipe irá avaliar os outros integrantes da equipe, será disponibilizado uma pontuação máxima de 100 pontos para cada membro distribuir para os outros membros da equipe e um campo para dizer o porque da pontuação podendo inserir feedback para o colega de equipe, essa avaliação não precisa se identificar ela será anônima e a pontuação fará parte da nota individual de cada membro da equipe.
  
 * Por exemplo tem 5 membros na equipe, então cada membro terá 100 pontos para distribuir aos 5 membros, logo se um aluno trabalhou bem e ganhou 100 pontos de todos os seus colegas ele terá nota 10 nessa avaliação.
 
