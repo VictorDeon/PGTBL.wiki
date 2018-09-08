@@ -46,6 +46,6 @@ Há uma adaptação em 3 principais níveis dentro do processo (portifólio, pro
  
 ## Modelo BPMN
  
-![desenvolvimento](https://user-images.githubusercontent.com/14116020/40564980-310d965e-6041-11e8-94c5-304c1d8ae3fc.png)
+![desenvolvimento](https://user-images.githubusercontent.com/14116020/45258236-c19dc080-b38a-11e8-8a82-53e1d7082841.png)
 
 ### Atividades
