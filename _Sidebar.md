@@ -15,6 +15,7 @@
         <li>[[Configuração de software]]</li>
         <li>[[Arquisição]]</li>
         <li>[[Custo]]</li>
+        <li>[[Gamificação]]</li>
       </ul>
     </details>
   </li>
