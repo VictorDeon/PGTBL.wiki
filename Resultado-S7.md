@@ -117,18 +117,16 @@ Manter a qualidade estável e melhorar a complexidade ciclomática que está a 2
 * :worried: - Não conheço a tecnologia ainda.
 * :trollface: - Desisti da tecnologia.
 
-|Nome/Tecnologia|Python|Django|Pytest|Vagrant|docker|TravisCI|Bootstrap|Gulp|LESS|
-|:--------------|------|------|------|-------|------|--------|---------|----|----|
-|Victor Arnaud|:sunglasses:|:relieved:|:relieved:|:relieved:|:relieved:|:relieved:|:sunglasses:|:trollface:|:trollface:|
+|Nome/Tecnologia|Python|Django|Pytest|Vagrant|docker|TravisCI|Bootstrap|Javascript|
+|:--------------|------|------|------|-------|------|--------|---------|----------|
+|Victor Arnaud|:sunglasses:|:relieved:|:relieved:|:relieved:|:relieved:|:relieved:|:sunglasses:|:worried:|
 
 
 #### 6.3.1 Resultados
 
 Melhoramos algumas habilidades ao longo da sprint, as tecnologias que o conhecimento melhorou foram:
 
-* Python
-* Docker
-* TravisCI
+* N/A
 
 Conhecimento que se perdeu na sprint (não há necessidade de se usar):
 
