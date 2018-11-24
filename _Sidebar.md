@@ -57,8 +57,6 @@
           <li>[[Resultado R1S5]]</li>
         </ul>
         <li>[[EVM Agile R1]]</li>
-        <li>[[Postmortem R1]]</li>
-        <li>[[Notas de Release 01]]</li>
       </ul>
     </details>
 <details>
@@ -94,6 +92,7 @@
           <li>[[Planejamento S11]]</li>
           <li>[[Resultado S11]]</li>
         </ul>
+        <li>[[EVM Agile R2]]</li>
       </ul>
     </details>
   </li>
