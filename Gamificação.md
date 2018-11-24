@@ -175,15 +175,12 @@ No dashboard terá um sistema de badges que a equipe pode conseguir conquistar a
 
 #### 2.5.1 Badges positivas:
 
-* **Equipe Engajada**: equipe conseguiu ultrapassar os (100*numero_de_membros) pontos.
-* **Equipe Unida**: todos os membros com uma média de pontos iguais.
+* **500 pontos**: equipe conseguiu ultrapassar 500 pontos.
+* **1000 pontos**: equipe conseguiu ultrapassar 1000 pontos
+* **2000 pontos**: equipe conseguiu ultrapassar 2000 pontos
+* **3000 pontos**: equipe conseguiu ultrapassar 3000 pontos
 * **Equipe Campeã**: Equipe ganhadora na sessão de TBL "X".
-
-#### 2.5.2 Badges negativas:
-
-* **Equipe Esforçada**: até o final da sessão de TBL a equipe não conseguiu alcançar os (50*numero_de_membros) pontos.
-* **Equipe Desunida**: membros da equipe que não estão pontuando para a equipe, ou seja, diferença gritante de pontuação.
-
+* **Equipe Sempre Campeã**: Equipe ganhadora de todas as sessões de TBL.
 
 ### 2.6. Tipo de Jogadores:
 
@@ -253,81 +250,3 @@ A fase do Scaffolding termina quando os usuários acreditam que tentaram tudo o 
 ### 3.4 Saída (The Endgame)
 
 O Endgame é quando os jogadores acreditam ter feito tudo o que há para fazer pelo menos uma vez e estão começando a sentir que já não existem estados inexplorados. Isso acontece ao finalizar uma disciplina, os estudantes já terão todo o conhecimento para realizar outras disciplinas utilizando essa metodologia na plataforma.
-
-<a name="desenvolvimento"></a>
-## 4. Desenvolvimento
-
-### 4.1 Definição das Ferramentas, linguagens e Infraestrutura
-
-#### 4.1.1 Ferramentas
-
-|Ferramenta|Descrição|
-|:--------:|:--------|
-|Git|Ferramenta utilizada para o controle e versionamento do código|
-|GitHub|Plataforma onde será hospedado o repositório do código da aplicação|
-|Zenhub|Plugin para criação do kanban de projeto, e outras ferramentas agil no github|
-|Travis CI|Ferramenta responsável por realizar a integração contínua das funcionalidades realizadas|
-|Codacy|Ferramenta para cobertura de testes e análise estática de código, usado para coletar métricas e melhorar a qualidade do código|
-|Docker|Ferramentas responsáveis por criar um ambientes de desenvolvimento e produção|
-|Octalysis|Framework criado por [Yu-kai Chou](https://yukaichou.com/gamification-expert/) após mais de 10 anos de pesquisa e estudo da Gamification|
-
-### 4.2 Conteúdos multimídia
-
-Todo conteúdo de multimídia está dentro da pasta static de cada app do django.
-
-![organizacao](https://user-images.githubusercontent.com/14116020/44312142-d6a9b400-a3c9-11e8-91aa-b5efb1d0dd03.png)
-
-### 4.3 Instalação e Contribuição
-
-Todo o processo de instalação e contribuição se encontra no documento: https://victorarnaud.github.io/PGTBL/contribuicao/install/
-
-### 4.3 Metodologia de desenvolvimento
-
-A metodologia de desenvolvimento será uma mistura da metodologia ágil SCRUM com algumas práticas do XP.
-
-#### 4.3.1 SCRUM
-
-No SCRUM utilizaremos histórias de usuário granularizadas com critérios de aceitação para o desenvolvimento do mesmo. Os rituais como daily, retrospectiva e revisão serão feitos porém não documentados e as sprints serão de 1 semana.
-
-#### 4.3.2 XP
-
-Como práticas do XP apenas adotaremos a Integração continua e a refatoração.
-
-<a name="arquitetura"></a>
-## 5. Deploy e Arquitetura
-
-### 5.1 Arquitetura
-
-A arquitetura do software é baseada no padrão arquitetura MVT do Framework Django
-
-![Arquitetura](https://user-images.githubusercontent.com/14116020/38155355-b1b6269c-344d-11e8-82a2-dcb89ed534f4.png)
-
-* O web client (navegador) manda uma requisição para o web server (Nginx) com o protocolo HTTP.
-
-* Os arquivos estáticos armazenados no sistema de arquivos, como CSS, JavaScript, Imagens e documentos PDF, podem ser processados diretamente pelo web server (Nginx).
-
-* A parte dinâmica é delegada ao servidor de aplicativos WSGI (Web Server Gateway Interface) do django, no caso o gunicorn que é um servidor WSGI para Unix feito em python puro, ele irá converter solicitações HTTP recebidas do servidor em chamadas python em colaboração com o framework django que irá ter um arquivo chamado urls.py que diz ao nginx qual código deverá ser executado de acordo com o path e código HTTP recebido, através de proxy reverso será feito o redirecionamento inicial do Nginx com o servidor da aplicação, ou seja, o proxy reverso irá funcionar como uma ponte de ligação entre o nginx e o django através do gunicorn.
-
-* Dentro do django a requisição recebida pelo web server é mapeado para uma view especifica através das urls, a view pede dados a modelo, a model pega os dados do banco de dados postgresql e retorna a view, a view seleciona o template e fornece os dados, com isso o template é preenchido e devolvido a view, a view devolve o template como resposta ao web server.
-
-* O web server (nginx) retorna a resposta para o web client (navegador)
-
-O projeto será implementado utilizando o framework Django na versão 2.0. O django utiliza-se do MVT (Model-View-Template) como uma adaptação do MVC (Model-View-Controller), o que muda é que a view do MVC virou template do MVT e a controller do MVC virou view do MVT, nas views utilizaremos as Classe Based Views. Esse framework fará comunicação com o banco de dados Postgresql e o servidor nginx.
-
-<a name="infraestrutura"></a>
-## 6. Infraestrutura
-
-Para a implantação do sistema é necessário uma infraestrutura de TI com ao menos um servidor para que a aplicação seja executada e acessada pelos alunos e professores.
-
-De acordo com nossas pesquisas a máquina, que será o servidor, deverá ter as seguintes configurações:
-* Número de núcleos: 2
-* RAM: 4 GB
-* Armazenamento: 30 GB
-* Sistema operacional: Ubuntu Server 16.04
-* Transferência: maior que 100GB/mês
-
-Além de uma máquina para ser o servidor da plataforma é necessário um nome de domínio para a aplicação.
-
-### 6.1 Outras informações
-
-Para mais informações do software acesse: https://victorarnaud.github.io/PGTBL/
