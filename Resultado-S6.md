@@ -116,9 +116,9 @@ Manter a qualidade estável e melhorar a complexidade ciclomática que está a 2
 * :worried: - Não conheço a tecnologia ainda.
 * :trollface: - Desisti da tecnologia.
 
-|Nome/Tecnologia|Python|Django|Pytest|Vagrant|docker|TravisCI|Bootstrap|Gulp|LESS|
-|:--------------|------|------|------|-------|------|--------|---------|----|----|
-|Victor Arnaud|:sunglasses:|:relieved:|:relieved:|:relieved:|:relieved:|:relieved:|:sunglasses:|:worried:|:worried:|
+|Nome/Tecnologia|Python|Django|Pytest|Vagrant|docker|TravisCI|Bootstrap|Javascript|
+|:--------------|------|------|------|-------|------|--------|---------|----------|
+|Victor Arnaud|:sunglasses:|:relieved:|:relieved:|:relieved:|:relieved:|:relieved:|:sunglasses:|:worried:|
 
 
 #### 6.3.1 Resultados
