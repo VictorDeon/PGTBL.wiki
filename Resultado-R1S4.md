@@ -149,9 +149,9 @@ Manter a qualidade estável e melhorar principalmente a complexidade de alguns a
 * :worried: - Não conheço a tecnologia ainda.
 * :trollface: - Desisti da tecnologia.
 
-|Nome/Tecnologia|Python|Django|Pytest|Vagrant|docker|TravisCI|Bootstrap|Gulp|LESS|
-|:--------------|------|------|------|-------|------|--------|---------|----|----|
-|Victor Arnaud|:relieved:|:relieved:|:relieved:|:relieved:|:relieved:|:neutral_face:|:sunglasses:|:worried:|:worried:|
+|Nome/Tecnologia|Python|Django|Pytest|Vagrant|docker|TravisCI|Bootstrap|Javascript|
+|:--------------|------|------|------|-------|------|--------|---------|----------|
+|Victor Arnaud|:sunglasses:|:relieved:|:relieved:|:relieved:|:relieved:|:relieved:|:sunglasses:|:confused:|
 
 #### 6.5.1 Resultados
 
