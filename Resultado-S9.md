@@ -99,11 +99,11 @@ Qualidade geral do projeto e sua nota de certificação. Vai de A (ótimo) até 
 
 #### 6.2.1 Resultado
 
-Como foi observado o projeto ta com certificação A, ou seja, sua qualidade ta excelente, temos XX% de cobertura de código o que é positivo em relação a métrica de cobertura.
+Como foi observado o projeto ta com certificação A, ou seja, sua qualidade ta excelente, temos 79% de cobertura de código o que é positivo em relação a métrica de cobertura.
 
 #### 6.2.2 Pontos a melhorar
 
-Manter a qualidade estável e melhorar a complexidade ciclomática que está a 25%
+Manter a qualidade estável e melhorar a complexidade ciclomática
 
 ### 6.3 Conhecimento
 
