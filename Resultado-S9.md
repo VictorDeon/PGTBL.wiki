@@ -79,7 +79,7 @@ O escopo da história aumentou, porém por opção do desenvolvedor.
 * **Compatibility**: - Garante compatibilidade com versões anteriores do seu código
 * **Performance**: - Problemas que podem ter um impacto no desempenho em seu código
 
-IMAGEM ISSUES
+![issues](https://user-images.githubusercontent.com/14116020/50354858-f85fa700-0533-11e9-9cdd-c6423e232ccc.png)
 
 #### 6.1.1 Resultado
 
@@ -93,9 +93,9 @@ Zerar todas as issues.
 
 Qualidade geral do projeto e sua nota de certificação. Vai de A (ótimo) até F (péssimo)
 
-IMAGEM CERTIFICACAO
+![certificate](https://user-images.githubusercontent.com/14116020/50354855-f85fa700-0533-11e9-8144-fcfdf120ea3e.png)
 
-IMAGEM COVERAGE
+![coverage](https://user-images.githubusercontent.com/14116020/50354857-f85fa700-0533-11e9-8b49-d7e7864e042c.png)
 
 #### 6.2.1 Resultado
 
