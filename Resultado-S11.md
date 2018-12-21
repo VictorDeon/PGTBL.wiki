@@ -27,8 +27,8 @@ Não há dívidas técnicas
 
 ### 2.3 Pontuação
 
-* **Pontuação total**: N/A
-* **Pontos Concluídos**: N/A
+* **Pontuação total**: 68
+* **Pontos Concluídos**: 
 
 <a name="burndown" /></a>
 ## 3. Burndown Chart
