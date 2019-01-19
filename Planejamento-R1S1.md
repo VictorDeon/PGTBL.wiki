@@ -55,4 +55,4 @@ A milestone correspondente a esta sprint se encontra [aqui](../milestone/1).
 
 |Nome/Tecnologia|Python|Django|Pytest|Vagrant|docker|TravisCI|Bootstrap|Javascript|
 |:--------------|------|------|------|-------|------|--------|---------|----------|
-|Victor Arnaud|:sunglasses:|:relieved:|:relieved:|:relieved:|:relieved:|:relieved:|:sunglasses:|:confused:|
+|Victor Arnaud|:sunglasses:|:relieved:|:neutral_face:|:neutral_face:|:neutral_face:|:neutral_face:|:sunglasses:|:confused:|
