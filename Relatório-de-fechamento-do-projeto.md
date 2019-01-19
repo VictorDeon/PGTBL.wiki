@@ -11,9 +11,9 @@ Teve como orientadores os professores:
 
 Link para o TCC:
 
-[TCC1](https://github.com/VictorArnaud/TCC)
+* [TCC1](https://github.com/VictorArnaud/TCC)
 
-[TCC2](https://github.com/VictorArnaud/TCC2)
+* [TCC2](https://github.com/VictorArnaud/TCC2)
 
 Entregas: https://github.com/VictorArnaud/PGTBL/releases
 
