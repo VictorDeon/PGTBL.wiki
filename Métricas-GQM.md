@@ -90,3 +90,17 @@ O resultado desta métrica será dado em um valor de porcentagem que variará en
 
 #### 1. Quadro de conhecimento
 
+O resultado desta métrica será dado no quadro de conhecimento, na qual o eixo x será as tecnologias empregadas no projeto e o eixo y será o nome dos integrantes da equipe, teŕa seis rostos que dirá se o integrante tem domínio da tecnologia (:sunglasses: e :relieved:), está aprendendo e consegue se virar sozinho (:neutral_face:), está tendo dificuldades na tecnologia (:confused: e :worried:) ou se desistiu da tecnologia (:trollface:)
+
+**Procedimentos**: Verificar como está o quadro de conhecimento a cada sprint e identificar as tecnologias que os desenvolvedores estão tendo mais dificuldade de aprender.
+
+![img](https://user-images.githubusercontent.com/14116020/51421803-501d1c80-1b8b-11e9-89e2-6c6966fc75dd.png)
+
+**Análise**:
+
+* **Valor aceitável**: :neutral_face:, Estudar a tecnologia sempre que houver tempo.
+* **Valor ótimo**: :sunglasses: e :relieved:, Tem domínio sobre a tecnologia.
+* **Valor preocupante**: :confused: e :worried:, Criar dojos e estudar a tecnologia mais a fundo com a equipe.
+* **Desistência**: :trollface:, Encontrar outra tecnologia para substituí-la na função que ela ia desempenhar.
+
+**Resultado**: Ao final do projeto o desenvolvedor teve um valor ótimo de domínio das tecnologias utilizadas, ocasionando na finalização do software.
