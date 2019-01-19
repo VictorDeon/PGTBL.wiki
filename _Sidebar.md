@@ -56,7 +56,6 @@
           <li>[[Planejamento R1S5]]</li>
           <li>[[Resultado R1S5]]</li>
         </ul>
-        <li>[[Métricas R1]]</li>
       </ul>
     </details>
 <details>
@@ -92,9 +91,9 @@
           <li>[[Planejamento S11]]</li>
           <li>[[Resultado S11]]</li>
         </ul>
-        <li>[[Métricas R2]]</li>
       </ul>
     </details>
   </li>
+  <li>[[Métricas GQM]]</li>
   <li>[[Relatório de fechamento do projeto]]</li>
 </ul>
