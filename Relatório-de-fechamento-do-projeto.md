@@ -1,5 +1,7 @@
 ## Fechamento do projeto
 
+![logo](https://user-images.githubusercontent.com/14116020/48957651-17711600-ef41-11e8-9500-59c0c95fb089.png)
+
 O projeto é um trabalho de conclusão de curso de engenharia de software na UnB do aluno [Victor Arnaud](https://github.com/VictorArnaud/) focado na parte de desenvolvimento e pesquisa.
 
 Teve como orientadores os professores:
