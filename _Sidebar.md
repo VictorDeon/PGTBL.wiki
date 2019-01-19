@@ -96,4 +96,5 @@
   </li>
   <li>[[Métricas GQM]]</li>
   <li>[[Relatório de fechamento do projeto]]</li>
+  <li>[[Fotos]]</li>
 </ul>
