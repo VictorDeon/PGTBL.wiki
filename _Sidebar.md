@@ -56,7 +56,6 @@
           <li>[[Planejamento R1S5]]</li>
           <li>[[Resultado R1S5]]</li>
         </ul>
-        <li>[[EVM Agile R1]]</li>
         <li>[[Métricas R1]]</li>
       </ul>
     </details>
@@ -93,7 +92,6 @@
           <li>[[Planejamento S11]]</li>
           <li>[[Resultado S11]]</li>
         </ul>
-        <li>[[EVM Agile R2]]</li>
         <li>[[Métricas R2]]</li>
       </ul>
     </details>
