@@ -15,7 +15,6 @@ O objetivo dessa sprint é:
 
 * Finalizar Dívidas Técnicas
 * Finalizar Documentação
-* Colocar o Software em produção
 * Tradução e icone de tradução
 * Inserir javascript para melhorar usabilidade
 
